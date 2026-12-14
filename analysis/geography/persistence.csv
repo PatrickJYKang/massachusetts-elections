@@ -1,0 +1,13 @@
+series,period,party,elections,distance_of_mean_maps,mean_distance,offset_across_years
+Presidential,early,Democratic,2,7.72445811,8.10921987,0.384761769
+Presidential,early,Republican,2,13.784299,15.0956206,1.31132161
+Presidential,late,Democratic,2,4.68073657,5.11184143,0.431104862
+Presidential,late,Republican,2,9.40720562,9.88475643,0.47755081
+Presidential,middle,Democratic,3,5.30489588,6.35629881,1.05140292
+Presidential,middle,Republican,3,7.32253102,7.69482084,0.372289814
+State,early,Democratic,4,11.9218538,16.6076509,4.68579704
+State,early,Republican,4,13.1950887,17.5299412,4.33485245
+State,late,Democratic,4,4.23612885,5.53352927,1.29740042
+State,late,Republican,4,6.43649058,7.43923255,1.00274197
+State,middle,Democratic,6,8.10157773,14.2501132,6.14853547
+State,middle,Republican,6,12.1279588,16.6717071,4.54374827

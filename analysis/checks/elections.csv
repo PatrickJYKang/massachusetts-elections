@@ -1,0 +1,581 @@
+election_id,year,office,district,stage,office_id,district_id,is_special,is_vacancy,n_seats,party_primary,runoff,date_pd43,n_total_votes,n_blank_votes,n_no_preference_votes,n_all_other_votes,status,date,date_corrected,n_towns,precinct_level_available,n_candidates,municipal_sum_eq_file_totals,municipal_sum_eq_official_search_totals,precinct_sum_eq_municipal,row_components_sum_to_total,statewide_has_351_towns,total_votes_eq_view_metadata,town_total_votes_eq_same_ballot_offices,all_checks_pass,contest5,contest10,exact_difference
+98836,2000,President,Statewide,Democratic Primary,1,,,,1,Democratic,,2000-11-07,580921,9394,11281,4073,published,2000-03-07,True,351,False,3,False,False,,False,True,True,,False,True,True,0
+99006,2000,President,Statewide,General Election,1,,,,1,,,2000-11-07,2734006,31022,,3990,published,2000-11-07,False,351,False,7,True,True,,True,True,True,True,True,True,True,0
+98917,2000,President,Statewide,Republican Primary,1,,,,1,Republican,,2000-03-07,505636,2704,1295,440,published,2000-03-07,False,351,False,6,False,False,,True,True,True,,False,True,True,0
+99039,2000,U.S. House,10th Congressional,Democratic Primary,5,58693,,,1,Democratic,,2000-11-07,37087,7069,,132,published,2000-09-19,True,41,False,1,True,True,,True,,True,,True,False,False,0
+99041,2000,U.S. House,10th Congressional,General Election,5,58693,,,1,,,2000-11-07,332791,16227,,697,published,2000-11-07,False,41,False,2,True,True,,True,,True,,True,True,True,0
+99040,2000,U.S. House,10th Congressional,Republican Primary,5,58693,,,1,Republican,,2000-11-07,13963,4062,,93,published,2000-09-19,True,41,False,1,True,True,,True,,True,,True,False,False,0
+99011,2000,U.S. House,1st Congressional,Democratic Primary,5,58684,,,1,Democratic,,2000-11-07,13999,3227,,57,published,2000-09-19,True,105,False,1,True,True,,True,,True,,True,False,False,0
+99013,2000,U.S. House,1st Congressional,General Election,5,58684,,,1,,,2000-11-07,259300,11099,,89,published,2000-11-07,False,105,False,3,True,True,,True,,True,,True,True,True,0
+99012,2000,U.S. House,1st Congressional,Republican Primary,5,58684,,,1,Republican,,2000-11-07,3999,758,,18,published,2000-09-19,True,105,False,1,True,True,,True,,True,,True,False,False,0
+99014,2000,U.S. House,2nd Congressional,Democratic Primary,5,58685,,,1,Democratic,,2000-11-07,25984,2556,,26,published,2000-09-19,True,39,False,2,True,True,,True,,True,,True,True,True,0
+99016,2000,U.S. House,2nd Congressional,General Election,5,58685,,,1,,,2000-11-07,253867,55021,,2176,published,2000-11-07,False,39,False,1,True,True,,True,,True,,True,False,False,0
+99015,2000,U.S. House,2nd Congressional,Republican Primary,5,58685,,,1,Republican,,2000-11-07,3558,3347,,211,published,2000-09-19,True,39,False,0,True,True,,True,,True,,True,False,False,0
+99017,2000,U.S. House,3rd Congressional,Democratic Primary,5,58686,,,1,Democratic,,2000-11-07,46734,9739,,290,published,2000-09-19,True,34,False,1,True,True,,True,,True,,True,False,False,0
+99019,2000,U.S. House,3rd Congressional,General Election,5,58686,,,1,,,2000-11-07,278570,63009,,2496,published,2000-11-07,False,34,False,1,True,True,,True,,True,,True,False,False,0
+99018,2000,U.S. House,3rd Congressional,Republican Primary,5,58686,,,1,Republican,,2000-11-07,8219,7554,,665,published,2000-09-19,True,34,False,0,True,True,,True,,True,,True,False,False,0
+99020,2000,U.S. House,4th Congressional,Democratic Primary,5,58687,,,1,Democratic,,2000-11-07,33121,5275,,118,published,2000-09-19,True,36,False,1,True,True,,True,,True,,True,False,False,0
+99023,2000,U.S. House,4th Congressional,General Election,5,58687,,,1,,,2000-11-07,283381,15501,,136,published,2000-11-07,False,36,False,2,True,True,,False,,True,,False,False,False,0
+99021,2000,U.S. House,4th Congressional,Republican Primary,5,58687,,,1,Republican,,2000-11-07,8207,2266,,91,published,2000-09-19,True,36,False,1,True,True,,True,,True,,True,False,False,0
+99024,2000,U.S. House,5th Congressional,Democratic Primary,5,58688,,,1,Democratic,,2000-11-07,24703,2241,,128,published,2000-09-19,True,33,False,3,True,True,,True,,True,,True,True,True,0
+99026,2000,U.S. House,5th Congressional,General Election,5,58688,,,1,,,2000-11-07,268461,64820,,4040,published,2000-11-07,False,33,False,1,True,True,,True,,True,,True,False,False,0
+99025,2000,U.S. House,5th Congressional,Republican Primary,5,58688,,,1,Republican,,2000-11-07,6580,4659,,1921,published,2000-09-19,True,33,False,0,True,True,,True,,True,,True,False,False,0
+99027,2000,U.S. House,6th Congressional,Democratic Primary,5,58689,,,1,Democratic,,2000-11-07,31194,6212,,109,published,2000-09-19,True,36,False,1,True,True,,True,,True,,True,False,False,0
+99029,2000,U.S. House,6th Congressional,General Election,5,58689,,,1,,,2000-11-07,303845,14802,,218,published,2000-11-07,False,36,False,2,True,True,,True,,True,,True,True,True,0
+99028,2000,U.S. House,6th Congressional,Republican Primary,5,58689,,,1,Republican,,2000-11-07,9298,1250,,57,published,2000-09-19,True,36,False,2,True,True,,True,,True,,True,True,True,0
+99030,2000,U.S. House,7th Congressional,Democratic Primary,5,58690,,,1,Democratic,,2000-11-07,34887,7880,,222,published,2000-09-19,True,18,False,1,True,True,,True,,True,,True,False,False,0
+99032,2000,U.S. House,7th Congressional,General Election,5,58690,,,1,,,2000-11-07,279965,66154,,2268,published,2000-11-07,False,18,False,1,True,True,,True,,True,,True,False,False,0
+99031,2000,U.S. House,7th Congressional,Republican Primary,5,58690,,,1,Republican,,2000-11-07,5694,5269,,425,published,2000-09-19,True,18,False,0,True,True,,True,,True,,True,False,False,0
+99033,2000,U.S. House,8th Congressional,Democratic Primary,5,58691,,,1,Democratic,,2000-11-07,21191,6135,,106,published,2000-09-19,True,6,False,1,True,True,,True,,True,,True,False,False,0
+99035,2000,U.S. House,8th Congressional,General Election,5,58691,,,1,,,2000-11-07,202723,57651,,1041,published,2000-11-07,False,6,False,1,True,True,,True,,True,,True,False,False,0
+99034,2000,U.S. House,8th Congressional,Republican Primary,5,58691,,,1,Republican,,2000-11-07,1652,1530,,122,published,2000-09-19,True,6,False,0,True,True,,True,,True,,True,False,False,0
+99036,2000,U.S. House,9th Congressional,Democratic Primary,5,58692,,,1,Democratic,,2000-11-07,24109,4697,,70,published,2000-09-19,True,15,False,1,True,True,,True,,True,,True,False,False,0
+99038,2000,U.S. House,9th Congressional,General Election,5,58692,,,1,,,2000-11-07,271069,22313,,66,published,2000-11-07,False,15,False,3,True,True,,True,,True,,True,True,True,0
+99037,2000,U.S. House,9th Congressional,Republican Primary,5,58692,,,1,Republican,,2000-11-07,4673,932,,36,published,2000-09-19,True,15,False,1,True,True,,True,,True,,True,False,False,0
+99007,2000,U.S. Senate,Statewide,Democratic Primary,6,,,,1,Democratic,,2000-11-07,293005,53663,,2467,published,2000-09-19,True,351,False,1,True,True,,True,True,True,,True,False,False,0
+102504,2000,U.S. Senate,Statewide,General Election,6,,,,1,,,2000-11-07,2734006,134586,,2473,published,2000-11-07,False,351,False,6,True,True,,True,True,True,True,True,True,True,0
+99008,2000,U.S. Senate,Statewide,Republican Primary,6,,,,1,Republican,,2000-11-07,65812,22060,,1489,published,2000-09-19,True,351,False,1,True,True,,True,True,True,,True,False,False,0
+106100,2001,U.S. House,9th Congressional,Special Democratic Primary,5,58692,1,1,1,Democratic,,2001-10-16,114911,1062,,54,published,2001-10-16,False,15,False,7,True,True,,True,,True,,True,True,True,0
+106102,2001,U.S. House,9th Congressional,Special General Election,5,58692,1,1,1,,,2001-10-16,69730,552,,253,published,2001-10-16,False,15,False,4,True,True,,True,,True,,True,True,True,0
+106101,2001,U.S. House,9th Congressional,Special Republican Primary,5,58692,1,1,1,Republican,,2001-10-16,13454,387,,265,published,2001-10-16,False,15,False,2,True,True,,True,,True,,True,True,True,0
+109101,2002,Attorney General,Statewide,Democratic Primary,12,,,,1,Democratic,,2002-09-17,767226,202194,0,2244,published,2002-09-17,False,351,True,1,True,True,True,True,True,True,True,True,False,False,0
+110145,2002,Attorney General,Statewide,General Election,12,,,,1,,,2002-11-05,2220301,605158,0,12326,published,2002-11-05,False,351,True,1,True,True,True,True,True,True,True,True,False,False,0
+109104,2002,Attorney General,Statewide,Republican Primary,12,,,,1,Republican,,2002-09-17,254398,246354,0,8044,published,2002-09-17,False,351,True,0,True,True,True,True,True,True,True,True,False,False,0
+109105,2002,Auditor,Statewide,Democratic Primary,90,,,,1,Democratic,,2002-09-17,767226,250349,0,1557,published,2002-09-17,False,351,True,1,True,True,True,True,True,True,True,True,False,False,0
+110146,2002,Auditor,Statewide,General Election,90,,,,1,,,2002-11-05,2220301,349385,0,2065,published,2002-11-05,False,351,True,3,True,True,True,True,True,True,True,True,True,True,0
+109108,2002,Auditor,Statewide,Republican Primary,90,,,,1,Republican,,2002-09-17,254398,249175,0,5223,published,2002-09-17,False,351,True,0,True,True,True,True,True,True,True,True,False,False,0
+109125,2002,Governor,Statewide,Democratic Primary,3,,,,1,Democratic,,2002-09-17,767226,19923,0,1113,published,2002-09-17,False,351,True,5,True,True,False,True,True,True,True,False,True,True,0
+110151,2002,Governor,Statewide,General Election,3,,,,1,,,2002-11-05,2220301,26122,0,1301,published,2002-11-05,False,351,True,5,True,True,True,True,True,True,True,True,True,True,0
+109128,2002,Governor,Statewide,Republican Primary,3,,,,1,Republican,,2002-09-17,254398,24604,0,1834,published,2002-09-17,False,351,True,1,True,True,True,True,True,True,True,True,False,False,0
+109129,2002,Lieutenant Governor,Statewide,Democratic Primary,4,,,,1,Democratic,,2002-09-17,767226,104477,0,1185,published,2002-09-17,False,351,True,3,True,True,True,True,True,True,True,True,True,True,0
+109132,2002,Lieutenant Governor,Statewide,Republican Primary,4,,,,1,Republican,,2002-09-17,254398,6429,0,241,published,2002-09-17,False,351,True,2,True,True,True,True,True,True,True,True,True,True,0
+109145,2002,Secretary of the Commonwealth,Statewide,Democratic Primary,45,,,,1,Democratic,,2002-09-17,767226,226810,0,1376,published,2002-09-17,False,351,True,1,True,True,True,True,True,True,True,True,False,False,0
+110155,2002,Secretary of the Commonwealth,Statewide,General Election,45,,,,1,,,2002-11-05,2220301,229647,0,1832,published,2002-11-05,False,351,True,2,True,True,True,True,True,True,True,True,True,True,0
+109148,2002,Secretary of the Commonwealth,Statewide,Republican Primary,45,,,,1,Republican,,2002-09-17,254398,123224,0,898,published,2002-09-17,False,351,True,1,True,True,True,True,True,True,True,True,False,False,0
+109157,2002,Treasurer,Statewide,Democratic Primary,53,,,,1,Democratic,,2002-09-17,767226,133518,0,914,published,2002-09-17,False,351,True,4,True,True,True,True,True,True,True,True,True,True,0
+110158,2002,Treasurer,Statewide,General Election,53,,,,1,,,2002-11-05,2220301,166727,0,830,published,2002-11-05,False,351,True,3,True,True,True,True,True,True,True,True,True,True,0
+109160,2002,Treasurer,Statewide,Republican Primary,53,,,,1,Republican,,2002-09-17,254398,46297,0,560,published,2002-09-17,False,351,True,2,True,True,False,True,True,True,True,False,True,True,0
+109137,2002,U.S. House,10th Congressional,Democratic Primary,5,58693,,,1,Democratic,,2002-09-17,80082,15206,0,190,published,2002-09-17,False,41,True,1,True,True,True,True,,True,,True,False,False,0
+110153,2002,U.S. House,10th Congressional,General Election,5,58693,,,1,,,2002-11-05,272027,13025,0,140,published,2002-11-05,False,41,True,2,True,True,True,True,,True,,True,True,True,0
+109140,2002,U.S. House,10th Congressional,Republican Primary,5,58693,,,1,Republican,,2002-09-17,42906,17931,0,124,published,2002-09-17,False,41,True,1,True,True,True,True,,True,,True,False,False,0
+109233,2002,U.S. House,1st Congressional,Democratic Primary,5,58684,,,1,Democratic,,2002-09-17,62498,12423,0,168,published,2002-09-17,False,107,True,1,True,True,True,True,,True,,True,False,False,0
+110177,2002,U.S. House,1st Congressional,General Election,5,58684,,,1,,,2002-11-05,212216,8197,0,117,published,2002-11-05,False,107,True,2,True,True,True,True,,True,,True,True,True,0
+109236,2002,U.S. House,1st Congressional,Republican Primary,5,58684,,,1,Republican,,2002-09-17,21060,7225,0,55,published,2002-09-17,False,107,True,1,True,True,True,True,,True,,True,False,False,0
+109253,2002,U.S. House,2nd Congressional,Democratic Primary,5,58685,,,1,Democratic,,2002-09-17,61610,13981,0,260,published,2002-09-17,False,41,True,1,True,True,True,True,,True,,True,False,False,0
+110182,2002,U.S. House,2nd Congressional,General Election,5,58685,,,1,,,2002-11-05,208498,53770,0,1341,published,2002-11-05,False,41,True,1,True,True,True,True,,True,,True,False,False,0
+109256,2002,U.S. House,2nd Congressional,Republican Primary,5,58685,,,1,Republican,,2002-09-17,20181,19657,0,524,published,2002-09-17,False,41,True,0,True,True,True,True,,True,,True,False,False,0
+109409,2002,U.S. House,3rd Congressional,Democratic Primary,5,58686,,,1,Democratic,,2002-09-17,55740,11037,0,188,published,2002-09-17,False,28,True,1,True,True,True,True,,True,,True,False,False,0
+110224,2002,U.S. House,3rd Congressional,General Election,5,58686,,,1,,,2002-11-05,212304,54759,0,1848,published,2002-11-05,False,28,True,1,True,True,True,True,,True,,True,False,False,0
+109412,2002,U.S. House,3rd Congressional,Republican Primary,5,58686,,,1,Republican,,2002-09-17,25092,24371,0,721,published,2002-09-17,False,28,True,0,True,True,True,True,,True,,True,False,False,0
+109209,2002,U.S. House,4th Congressional,Democratic Primary,5,58687,,,1,Democratic,,2002-09-17,80061,13835,0,169,published,2002-09-17,False,29,True,1,True,True,True,True,,True,,True,False,False,0
+110171,2002,U.S. House,4th Congressional,General Election,5,58687,,,1,,,2002-11-05,221209,53393,0,1691,published,2002-11-05,False,29,True,1,True,True,True,True,,True,,True,False,False,0
+109212,2002,U.S. House,4th Congressional,Republican Primary,5,58687,,,1,Republican,,2002-09-17,21945,21460,0,485,published,2002-09-17,False,29,True,0,True,True,True,True,,True,,True,False,False,0
+109173,2002,U.S. House,5th Congressional,Democratic Primary,5,58688,,,1,Democratic,,2002-09-17,64113,14811,0,261,published,2002-09-17,False,29,True,1,True,True,True,True,,True,,True,False,False,0
+110162,2002,U.S. House,5th Congressional,General Election,5,58688,,,1,,,2002-11-05,214022,10245,0,149,published,2002-11-05,False,29,True,3,True,True,True,True,,True,,True,True,True,0
+109176,2002,U.S. House,5th Congressional,Republican Primary,5,58688,,,1,Republican,,2002-09-17,28145,4985,0,46,published,2002-09-17,False,29,True,2,True,True,True,True,,True,,True,True,True,0
+109281,2002,U.S. House,6th Congressional,Democratic Primary,5,58689,,,1,Democratic,,2002-09-17,89181,19967,0,222,published,2002-09-17,False,36,True,1,True,True,True,True,,True,,True,False,False,0
+110189,2002,U.S. House,6th Congressional,General Election,5,58689,,,1,,,2002-11-05,252867,14252,0,253,published,2002-11-05,False,36,True,2,True,True,True,True,,True,,True,True,True,0
+109284,2002,U.S. House,6th Congressional,Republican Primary,5,58689,,,1,Republican,,2002-09-17,36062,13817,0,128,published,2002-09-17,False,36,True,1,True,True,True,True,,True,,True,False,False,0
+109349,2002,U.S. House,7th Congressional,Democratic Primary,5,58690,,,1,Democratic,,2002-09-17,97303,11259,0,66,published,2002-09-17,False,19,True,2,True,True,True,True,,True,,True,True,True,0
+110208,2002,U.S. House,7th Congressional,General Election,5,58690,,,1,,,2002-11-05,236013,61976,0,2206,published,2002-11-05,False,19,True,2,True,True,True,True,,True,,True,False,False,0
+109352,2002,U.S. House,7th Congressional,Republican Primary,5,58690,,,1,Republican,,2002-09-17,26680,25694,0,986,published,2002-09-17,False,19,True,0,True,True,True,True,,True,,True,False,False,0
+109589,2002,U.S. House,8th Congressional,Democratic Primary,5,58691,,,1,Democratic,,2002-09-17,75072,25477,0,144,published,2002-09-17,False,4,True,1,True,True,True,True,,True,,True,False,False,0
+110271,2002,U.S. House,8th Congressional,General Election,5,58691,,,1,,,2002-11-05,155279,42923,0,495,published,2002-11-05,False,4,True,1,True,True,True,True,,True,,True,False,False,0
+109592,2002,U.S. House,8th Congressional,Republican Primary,5,58691,,,1,Republican,,2002-09-17,6665,6578,0,87,published,2002-09-17,False,4,True,0,True,True,True,True,,True,,True,False,False,0
+109465,2002,U.S. House,9th Congressional,Democratic Primary,5,58692,,,1,Democratic,,2002-09-17,101566,15625,0,54,published,2002-09-17,False,21,True,2,True,True,True,True,,True,,True,True,True,0
+110238,2002,U.S. House,9th Congressional,General Election,5,58692,,,1,,,2002-11-05,235866,66890,0,921,published,2002-11-05,False,21,True,1,True,True,True,True,,True,,True,False,False,0
+109468,2002,U.S. House,9th Congressional,Republican Primary,5,58692,,,1,Republican,,2002-09-17,25662,25117,0,545,published,2002-09-17,False,21,True,0,True,True,True,True,,True,,True,False,False,0
+109149,2002,U.S. Senate,Statewide,Democratic Primary,6,,,,1,Democratic,,2002-09-17,767226,147730,0,3979,published,2002-09-17,False,351,True,1,True,True,True,True,True,True,True,True,False,False,0
+110156,2002,U.S. Senate,Statewide,General Election,6,,,,1,,,2002-11-05,2220301,213543,0,6077,published,2002-11-05,False,351,True,3,True,True,True,True,True,True,True,True,True,True,0
+109152,2002,U.S. Senate,Statewide,Republican Primary,6,,,,1,Republican,,2002-09-17,254398,241453,0,11504,published,2002-09-17,False,351,True,1,True,True,True,True,True,True,True,True,False,False,0
+110411,2004,President,Statewide,Democratic Primary,1,,,,1,Democratic,,2004-03-02,620597,5407,4451,1340,published,2004-03-02,False,351,True,10,True,True,True,False,True,True,,False,True,True,0
+111693,2004,President,Statewide,General Election,1,,,,1,,,2004-11-02,2927455,15067,0,7028,published,2004-11-02,False,351,True,5,True,True,True,True,True,True,,True,True,True,0
+110414,2004,President,Statewide,Republican Primary,1,,,,1,Republican,,2004-03-02,73793,3144,6050,1826,published,2004-03-02,False,351,True,1,True,True,True,True,True,True,,True,False,False,0
+110743,2004,U.S. House,10th Congressional,Democratic Primary,5,58693,,,1,Democratic,,2004-09-14,30104,3975,0,190,published,2004-09-14,False,41,True,1,True,True,True,True,,True,,True,False,False,0
+111694,2004,U.S. House,10th Congressional,General Election,5,58693,,,1,,,2004-11-02,350738,13668,0,178,published,2004-11-02,False,41,True,2,True,True,True,True,,True,,True,True,True,0
+110746,2004,U.S. House,10th Congressional,Republican Primary,5,58693,,,1,Republican,,2004-09-14,15306,3356,0,94,published,2004-09-14,False,41,True,1,True,True,True,True,,True,,True,False,False,0
+110815,2004,U.S. House,1st Congressional,Democratic Primary,5,58684,,,1,Democratic,,2004-09-14,42068,6772,0,259,published,2004-09-14,False,107,True,1,True,True,True,True,,True,,True,False,False,0
+111711,2004,U.S. House,1st Congressional,General Election,5,58684,,,1,,,2004-11-02,295208,63461,0,2282,published,2004-11-02,False,107,True,1,True,True,True,True,,True,,True,False,False,0
+110818,2004,U.S. House,1st Congressional,Republican Primary,5,58684,,,1,Republican,,2004-09-14,6983,5648,0,675,published,2004-09-14,False,107,True,1,True,True,True,True,,True,,True,False,False,0
+110831,2004,U.S. House,2nd Congressional,Democratic Primary,5,58685,,,1,Democratic,,2004-09-14,37153,7187,0,259,published,2004-09-14,False,41,True,1,True,True,True,True,,True,,True,False,False,0
+111715,2004,U.S. House,2nd Congressional,General Election,5,58685,,,1,,,2004-11-02,287871,67387,0,2802,published,2004-11-02,False,41,True,1,True,True,True,True,,True,,True,False,False,0
+110834,2004,U.S. House,2nd Congressional,Republican Primary,5,58685,,,1,Republican,,2004-09-14,5639,5016,0,623,published,2004-09-14,False,41,True,0,True,True,True,True,,True,,True,False,False,0
+110967,2004,U.S. House,3rd Congressional,Democratic Primary,5,58686,,,1,Democratic,,2004-09-14,46824,7488,0,322,published,2004-09-14,False,28,True,1,True,True,True,True,,True,,True,False,False,0
+111750,2004,U.S. House,3rd Congressional,General Election,5,58686,,,1,,,2004-11-02,285996,13584,0,179,published,2004-11-02,False,28,True,2,True,True,True,True,,True,,True,True,True,0
+110970,2004,U.S. House,3rd Congressional,Republican Primary,5,58686,,,1,Republican,,2004-09-14,10830,2288,0,99,published,2004-09-14,False,28,True,1,True,True,True,True,,True,,True,False,False,0
+110791,2004,U.S. House,4th Congressional,Democratic Primary,5,58687,,,1,Democratic,,2004-09-14,25551,3379,0,153,published,2004-09-14,False,29,True,1,True,True,True,True,,True,,True,False,False,0
+111706,2004,U.S. House,4th Congressional,General Election,5,58687,,,1,,,2004-11-02,299783,17744,0,486,published,2004-11-02,False,29,True,2,True,True,True,True,,True,,True,True,True,0
+110794,2004,U.S. House,4th Congressional,Republican Primary,5,58687,,,1,Republican,,2004-09-14,7109,6574,0,535,published,2004-09-14,False,29,True,0,True,True,True,True,,True,,True,False,False,0
+110763,2004,U.S. House,5th Congressional,Democratic Primary,5,58688,,,1,Democratic,,2004-09-14,23874,4179,0,277,published,2004-09-14,False,29,True,1,True,True,True,True,,True,,True,False,False,0
+111699,2004,U.S. House,5th Congressional,General Election,5,58688,,,1,,,2004-11-02,280310,12121,0,305,published,2004-11-02,False,29,True,2,True,True,True,True,,True,,True,True,True,0
+110766,2004,U.S. House,5th Congressional,Republican Primary,5,58688,,,1,Republican,,2004-09-14,8253,586,0,38,published,2004-09-14,False,29,True,2,True,True,True,True,,True,,True,True,True,0
+110855,2004,U.S. House,6th Congressional,Democratic Primary,5,58689,,,1,Democratic,,2004-09-14,32910,5072,0,178,published,2004-09-14,False,36,True,1,True,True,True,True,,True,,True,False,False,0
+111721,2004,U.S. House,6th Congressional,General Election,5,58689,,,1,,,2004-11-02,321736,16214,0,467,published,2004-11-02,False,36,True,2,True,True,True,True,,True,,True,True,True,0
+110858,2004,U.S. House,6th Congressional,Republican Primary,5,58689,,,1,Republican,,2004-09-14,7879,1551,0,124,published,2004-09-14,False,36,True,1,True,True,True,True,,True,,True,False,False,0
+110915,2004,U.S. House,7th Congressional,Democratic Primary,5,58690,,,1,Democratic,,2004-09-14,48057,9064,0,410,published,2004-09-14,False,19,True,1,True,True,True,True,,True,,True,False,False,0
+111736,2004,U.S. House,7th Congressional,General Election,5,58690,,,1,,,2004-11-02,292187,17088,0,227,published,2004-11-02,False,19,True,3,True,True,True,True,,True,,True,True,True,0
+110918,2004,U.S. House,7th Congressional,Republican Primary,5,58690,,,1,Republican,,2004-09-14,6022,957,0,137,published,2004-09-14,False,19,True,1,True,True,True,True,,True,,True,False,False,0
+111131,2004,U.S. House,8th Congressional,Democratic Primary,5,58691,,,1,Democratic,,2004-09-14,44546,11375,0,523,published,2004-09-14,False,4,True,1,True,True,True,True,,True,,True,False,False,0
+111790,2004,U.S. House,8th Congressional,General Election,5,58691,,,1,,,2004-11-02,215800,47719,0,2229,published,2004-11-02,False,4,True,1,True,True,True,True,,True,,True,False,False,0
+111134,2004,U.S. House,8th Congressional,Republican Primary,5,58691,,,1,Republican,,2004-09-14,1566,1163,0,403,published,2004-09-14,False,4,True,0,True,True,True,True,,True,,True,False,False,0
+111015,2004,U.S. House,9th Congressional,Democratic Primary,5,58692,,,1,Democratic,,2004-09-14,47337,9862,0,440,published,2004-09-14,False,21,True,1,True,True,True,True,,True,,True,False,False,0
+111761,2004,U.S. House,9th Congressional,General Election,5,58692,,,1,,,2004-11-02,297826,77514,0,2145,published,2004-11-02,False,21,True,1,True,True,True,True,,True,,True,False,False,0
+111018,2004,U.S. House,9th Congressional,Republican Primary,5,58692,,,1,Republican,,2004-09-14,5918,5267,0,651,published,2004-09-14,False,21,True,0,True,True,True,True,,True,,True,False,False,0
+102526,2006,Attorney General,Statewide,Democratic Primary,12,,,,1,Democratic,,2006-09-19,926402,254580,,4511,published,2006-09-19,False,351,True,1,True,True,False,True,True,True,True,False,False,False,0
+103143,2006,Attorney General,Statewide,General Election,12,,,,1,,,2006-11-07,2243835,121025,,1840,published,2006-11-07,False,351,True,2,True,True,True,True,True,True,True,True,True,True,0
+102527,2006,Attorney General,Statewide,Republican Primary,12,,,,1,Republican,,2006-09-19,85770,24627,,554,published,2006-09-19,False,351,True,1,True,True,False,True,True,True,True,False,False,False,0
+102528,2006,Auditor,Statewide,Democratic Primary,90,,,,1,Democratic,,2006-09-19,926402,293678,,3929,published,2006-09-19,False,351,True,1,True,True,False,True,True,True,True,False,False,False,0
+103144,2006,Auditor,Statewide,General Election,90,,,,1,,,2006-11-07,2243835,307930,,4066,published,2006-11-07,False,351,True,2,True,True,True,True,True,True,True,True,True,True,0
+102529,2006,Auditor,Statewide,Republican Primary,90,,,,1,Republican,,2006-09-19,85770,82925,,2845,published,2006-09-19,False,351,True,0,True,True,False,True,True,True,True,False,False,False,0
+102538,2006,Governor,Statewide,Democratic Primary,3,,,,1,Democratic,,2006-09-19,926402,14054,,787,published,2006-09-19,False,351,True,3,False,False,True,True,True,True,True,False,True,True,0
+103149,2006,Governor,Statewide,General Election,3,,,,1,,,2006-11-07,2243835,24056,,2632,published,2006-11-07,False,351,True,4,True,True,True,True,True,True,True,True,True,True,0
+102539,2006,Governor,Statewide,Republican Primary,3,,,,1,Republican,,2006-09-19,85770,14340,,2631,published,2006-09-19,False,351,True,1,True,True,False,True,True,True,True,False,False,False,0
+102540,2006,Lieutenant Governor,Statewide,Democratic Primary,4,,,,1,Democratic,,2006-09-19,926402,102393,,1591,published,2006-09-19,False,351,True,3,True,True,False,True,True,True,True,False,True,True,0
+102541,2006,Lieutenant Governor,Statewide,Republican Primary,4,,,,1,Republican,,2006-09-19,85770,21698,,940,published,2006-09-19,False,351,True,1,True,True,False,True,True,True,True,False,False,False,0
+102548,2006,Secretary of the Commonwealth,Statewide,Democratic Primary,45,,,,1,Democratic,,2006-09-19,926402,162358,,1997,published,2006-09-19,False,351,True,2,True,True,False,True,True,True,True,False,True,True,0
+103153,2006,Secretary of the Commonwealth,Statewide,General Election,45,,,,1,,,2006-11-07,2243835,245975,,5715,published,2006-11-07,False,351,True,2,True,True,True,True,True,True,True,True,True,True,0
+102549,2006,Secretary of the Commonwealth,Statewide,Republican Primary,45,,,,1,Republican,,2006-09-19,85770,82135,,3635,published,2006-09-19,False,351,True,0,True,True,False,True,True,True,True,False,False,False,0
+102554,2006,Treasurer,Statewide,Democratic Primary,53,,,,1,Democratic,,2006-09-19,926402,265544,,4264,published,2006-09-19,False,351,True,1,True,True,True,True,True,True,True,True,False,False,0
+103156,2006,Treasurer,Statewide,General Election,53,,,,1,,,2006-11-07,2243835,271318,,4590,published,2006-11-07,False,351,True,2,True,True,True,True,True,True,True,True,True,True,0
+102555,2006,Treasurer,Statewide,Republican Primary,53,,,,1,Republican,,2006-09-19,85770,82694,,3076,published,2006-09-19,False,351,True,0,True,True,True,True,True,True,True,True,False,False,0
+102544,2006,U.S. House,10th Congressional,Democratic Primary,5,58693,,,1,Democratic,,2006-09-19,105128,22658,,450,published,2006-09-19,False,41,True,1,True,True,True,True,,True,,True,False,False,0
+103151,2006,U.S. House,10th Congressional,General Election,5,58693,,,1,,,2006-11-07,276773,9571,,143,published,2006-11-07,False,41,True,3,True,True,True,True,,True,,True,True,True,0
+102545,2006,U.S. House,10th Congressional,Republican Primary,5,58693,,,1,Republican,,2006-09-19,19624,5827,,255,published,2006-09-19,False,41,True,1,True,True,True,True,,True,,True,False,False,0
+102596,2006,U.S. House,1st Congressional,Democratic Primary,5,58684,,,1,Democratic,,2006-09-19,79628,15542,,211,published,2006-09-19,False,107,True,1,True,True,True,True,,True,,True,False,False,0
+103177,2006,U.S. House,1st Congressional,General Election,5,58684,,,1,,,2006-11-07,219932,13048,,253,published,2006-11-07,False,107,True,2,True,True,True,True,,True,,True,True,True,0
+102597,2006,U.S. House,1st Congressional,Republican Primary,5,58684,,,1,Republican,,2006-09-19,7688,7553,,135,published,2006-09-19,False,107,True,0,True,True,True,True,,True,,True,False,False,0
+102608,2006,U.S. House,2nd Congressional,Democratic Primary,5,58685,,,1,Democratic,,2006-09-19,80575,19176,,446,published,2006-09-19,False,41,True,1,True,True,True,True,,True,,True,False,False,0
+103183,2006,U.S. House,2nd Congressional,General Election,5,58685,,,1,,,2006-11-07,214939,47746,,2254,published,2006-11-07,False,41,True,1,True,True,True,True,,True,,True,False,False,0
+102609,2006,U.S. House,2nd Congressional,Republican Primary,5,58685,,,1,Republican,,2006-09-19,10420,10025,,395,published,2006-09-19,False,41,True,0,True,True,True,True,,True,,True,False,False,0
+102749,2006,U.S. House,3rd Congressional,Democratic Primary,5,58686,,,1,Democratic,,2006-09-19,82286,17160,,370,published,2006-09-19,False,28,True,1,True,True,True,True,,True,,True,False,False,0
+103229,2006,U.S. House,3rd Congressional,General Election,5,58686,,,1,,,2006-11-07,215101,46145,,1983,published,2006-11-07,False,28,True,1,True,True,True,True,,True,,True,False,False,0
+102750,2006,U.S. House,3rd Congressional,Republican Primary,5,58686,,,1,Republican,,2006-09-19,7821,7599,,222,published,2006-09-19,False,28,True,0,True,True,True,True,,True,,True,False,False,0
+102582,2006,U.S. House,4th Congressional,Democratic Primary,5,58687,,,1,Democratic,,2006-09-19,98810,18371,,373,published,2006-09-19,False,29,True,1,True,True,True,True,,True,,True,False,False,0
+103170,2006,U.S. House,4th Congressional,General Election,5,58687,,,1,,,2006-11-07,226914,47671,,2730,published,2006-11-07,False,29,True,1,True,True,True,True,,True,,True,False,False,0
+102583,2006,U.S. House,4th Congressional,Republican Primary,5,58687,,,1,Republican,,2006-09-19,7632,7187,,300,published,2006-09-19,False,29,True,1,True,True,True,True,,True,,True,False,False,0
+102564,2006,U.S. House,5th Congressional,Democratic Primary,5,58688,,,1,Democratic,,2006-09-19,81711,19237,,422,published,2006-09-19,False,29,True,1,True,True,True,True,,True,,True,False,False,0
+103161,2006,U.S. House,5th Congressional,General Election,5,58688,,,1,,,2006-11-07,216832,54560,,3152,published,2006-11-07,False,29,True,1,True,True,True,True,,True,,True,False,False,0
+102565,2006,U.S. House,5th Congressional,Republican Primary,5,58688,,,1,Republican,,2006-09-19,7318,6565,,753,published,2006-09-19,False,29,True,0,True,True,True,True,,True,,True,False,False,0
+102626,2006,U.S. House,6th Congressional,Democratic Primary,5,58689,,,1,Democratic,,2006-09-19,95903,23489,,884,published,2006-09-19,False,36,True,1,False,False,True,True,,True,,False,False,False,0
+103192,2006,U.S. House,6th Congressional,General Election,5,58689,,,1,,,2006-11-07,253284,11659,,572,published,2006-11-07,False,36,True,2,True,True,True,True,,True,,True,True,True,0
+102627,2006,U.S. House,6th Congressional,Republican Primary,5,58689,,,1,Republican,,2006-09-19,8846,2715,,80,published,2006-09-19,False,36,True,1,False,False,True,True,,True,,False,False,False,0
+102664,2006,U.S. House,7th Congressional,Democratic Primary,5,58690,,,1,Democratic,,2006-09-19,107128,25667,,560,published,2006-09-19,False,19,True,1,True,True,True,True,,True,,True,False,False,0
+103212,2006,U.S. House,7th Congressional,General Election,5,58690,,,1,,,2006-11-07,226130,51339,,2889,published,2006-11-07,False,19,True,1,True,True,True,True,,True,,True,False,False,0
+102665,2006,U.S. House,7th Congressional,Republican Primary,5,58690,,,1,Republican,,2006-09-19,6989,6639,,350,published,2006-09-19,False,19,True,0,True,True,True,True,,True,,True,False,False,0
+102855,2006,U.S. House,8th Congressional,Democratic Primary,5,58691,,,1,Democratic,,2006-09-19,85051,27924,,645,published,2006-09-19,False,4,True,1,True,True,True,True,,True,,True,False,False,0
+103281,2006,U.S. House,8th Congressional,General Election,5,58691,,,1,,,2006-11-07,159425,20970,,491,published,2006-11-07,False,4,True,2,True,True,True,True,,True,,True,True,False,0
+102856,2006,U.S. House,8th Congressional,Republican Primary,5,58691,,,1,Republican,,2006-09-19,2304,2103,,201,published,2006-09-19,False,4,True,0,True,True,True,True,,True,,True,False,False,0
+102773,2006,U.S. House,9th Congressional,Democratic Primary,5,58692,,,1,Democratic,,2006-09-19,110182,12524,,287,published,2006-09-19,False,21,True,2,True,True,True,True,,True,,True,True,True,0
+103245,2006,U.S. House,9th Congressional,General Election,5,58692,,,1,,,2006-11-07,234505,17469,,502,published,2006-11-07,False,21,True,2,True,True,True,True,,True,,True,True,True,0
+102774,2006,U.S. House,9th Congressional,Republican Primary,5,58692,,,1,Republican,,2006-09-19,7128,2667,,52,published,2006-09-19,False,21,True,1,True,True,True,True,,True,,True,False,False,0
+102550,2006,U.S. Senate,Statewide,Democratic Primary,6,,,,1,Democratic,,2006-09-19,926402,187116,,10149,published,2006-09-19,False,351,True,1,True,True,False,True,True,True,True,False,False,False,0
+103154,2006,U.S. Senate,Statewide,General Election,6,,,,1,,,2006-11-07,2243835,78345,,3220,published,2006-11-07,False,351,True,2,True,True,True,True,True,True,True,True,True,True,0
+102551,2006,U.S. Senate,Statewide,Republican Primary,6,,,,1,Republican,,2006-09-19,85770,15363,,550,published,2006-09-19,False,351,True,2,True,True,True,True,True,True,True,True,True,True,0
+103437,2007,U.S. House,5th Congressional,Special Democratic Primary,5,58688,1,,1,Democratic,,2007-09-04,55804,160,,100,published,2007-09-04,False,29,True,7,True,True,False,False,,True,,False,True,True,0
+103450,2007,U.S. House,5th Congressional,Special General Election,5,58688,1,,1,,,2007-10-16,106063,127,,103,published,2007-10-16,False,29,True,6,True,True,False,False,,True,,False,True,True,0
+103439,2007,U.S. House,5th Congressional,Special Republican Primary,5,58688,1,,1,Republican,,2007-09-04,13659,70,,96,published,2007-09-04,False,29,True,5,True,True,False,False,,True,,False,True,True,0
+105767,2008,President,Statewide,Democratic Primary,1,,,,1,Democratic,,2008-02-05,1263764,4841,8041,3279,published,2008-02-05,False,351,True,8,True,True,True,False,True,True,,False,True,True,2
+104457,2008,President,Statewide,General Election,1,,,,1,,,2008-11-04,3102995,22010,,14483,published,2008-11-04,False,351,True,6,True,True,True,True,True,True,True,True,False,False,0
+105769,2008,President,Statewide,Republican Primary,1,,,,1,Republican,,2008-02-05,501997,1447,1959,1532,published,2008-02-05,False,351,True,8,True,True,True,True,True,True,,True,True,True,0
+103497,2008,U.S. House,10th Congressional,Democratic Primary,5,58693,,,1,Democratic,,2008-09-16,58621,12312,,722,published,2008-09-16,False,41,True,1,True,True,True,True,,True,,True,False,False,0
+104459,2008,U.S. House,10th Congressional,General Election,5,58693,,,1,,,2008-11-04,363751,87078,,3774,published,2008-11-04,False,41,True,1,True,True,True,True,,True,,True,False,False,0
+103499,2008,U.S. House,10th Congressional,Republican Primary,5,58693,,,1,Republican,,2008-09-16,15057,14201,,856,published,2008-09-16,False,41,True,0,True,True,True,True,,True,,True,False,False,0
+103573,2008,U.S. House,1st Congressional,Democratic Primary,5,58684,,,1,Democratic,,2008-09-16,44201,1889,,34,published,2008-09-16,False,107,True,2,True,True,True,True,,True,,True,True,True,0
+104478,2008,U.S. House,1st Congressional,General Election,5,58684,,,1,,,2008-11-04,309617,13518,,336,published,2008-11-04,False,107,True,2,True,True,True,True,,True,,True,True,True,0
+103575,2008,U.S. House,1st Congressional,Republican Primary,5,58684,,,1,Republican,,2008-09-16,4122,421,,42,published,2008-09-16,False,107,True,1,True,True,True,True,,True,,True,False,False,0
+103589,2008,U.S. House,2nd Congressional,Democratic Primary,5,58685,,,1,Democratic,,2008-09-16,38443,8066,,360,published,2008-09-16,False,41,True,1,True,True,True,True,,True,,True,False,False,0
+104482,2008,U.S. House,2nd Congressional,General Election,5,58685,,,1,,,2008-11-04,306820,68820,,3631,published,2008-11-04,False,41,True,1,True,True,True,True,,True,,True,False,False,0
+103591,2008,U.S. House,2nd Congressional,Republican Primary,5,58685,,,1,Republican,,2008-09-16,3770,3380,,390,published,2008-09-16,False,41,True,0,True,True,True,True,,True,,True,False,False,0
+103725,2008,U.S. House,3rd Congressional,Democratic Primary,5,58686,,,1,Democratic,,2008-09-16,46052,8727,,284,published,2008-09-16,False,28,True,1,True,True,True,True,,True,,True,False,False,0
+104520,2008,U.S. House,3rd Congressional,General Election,5,58686,,,1,,,2008-11-04,303315,72208,,3488,published,2008-11-04,False,28,True,1,True,True,True,True,,True,,True,False,False,0
+103727,2008,U.S. House,3rd Congressional,Republican Primary,5,58686,,,1,Republican,,2008-09-16,6337,5789,,548,published,2008-09-16,False,28,True,0,True,True,True,True,,True,,True,False,False,0
+103553,2008,U.S. House,4th Congressional,Democratic Primary,5,58687,,,1,Democratic,,2008-09-16,47068,8045,,381,published,2008-09-16,False,29,True,1,True,True,True,True,,True,,True,False,False,0
+104473,2008,U.S. House,4th Congressional,General Election,5,58687,,,1,,,2008-11-04,315734,16946,,337,published,2008-11-04,False,29,True,3,True,True,True,True,,True,,True,True,True,0
+103555,2008,U.S. House,4th Congressional,Republican Primary,5,58687,,,1,Republican,,2008-09-16,4861,733,,41,published,2008-09-16,False,29,True,1,True,True,True,True,,True,,True,False,False,0
+103521,2008,U.S. House,5th Congressional,Democratic Primary,5,58688,,,1,Democratic,,2008-09-16,51248,10479,,521,published,2008-09-16,False,29,True,1,True,True,True,True,,True,,True,False,False,0
+104465,2008,U.S. House,5th Congressional,General Election,5,58688,,,1,,,2008-11-04,302397,73490,,2960,published,2008-11-04,False,29,True,1,True,True,True,True,,True,,True,False,False,0
+103523,2008,U.S. House,5th Congressional,Republican Primary,5,58688,,,1,Republican,,2008-09-16,7985,7253,,618,published,2008-09-16,False,29,True,1,True,True,True,True,,True,,True,False,False,0
+103613,2008,U.S. House,6th Congressional,Democratic Primary,5,58689,,,1,Democratic,,2008-09-16,47032,9908,,478,published,2008-09-16,False,36,True,1,True,True,True,True,,True,,True,False,False,0
+104488,2008,U.S. House,6th Congressional,General Election,5,58689,,,1,,,2008-11-04,338718,17406,,251,published,2008-11-04,False,36,True,2,True,True,True,True,,True,,True,True,True,0
+103615,2008,U.S. House,6th Congressional,Republican Primary,5,58689,,,1,Republican,,2008-09-16,6068,859,,49,published,2008-09-16,False,36,True,1,True,True,True,True,,True,,True,False,False,0
+103673,2008,U.S. House,7th Congressional,Democratic Primary,5,58690,,,1,Democratic,,2008-09-16,72570,15555,,805,published,2008-09-16,False,19,True,1,True,True,True,True,,True,,True,False,False,0
+104506,2008,U.S. House,7th Congressional,General Election,5,58690,,,1,,,2008-11-04,301210,20528,,400,published,2008-11-04,False,19,True,2,True,True,True,True,,True,,True,True,True,0
+103675,2008,U.S. House,7th Congressional,Republican Primary,5,58690,,,1,Republican,,2008-09-16,5786,866,,95,published,2008-09-16,False,19,True,1,True,True,True,True,,True,,True,False,False,0
+103897,2008,U.S. House,8th Congressional,Democratic Primary,5,58691,,,1,Democratic,,2008-09-16,48026,12340,,497,published,2008-09-16,False,4,True,1,True,True,True,True,,True,,True,False,False,0
+104563,2008,U.S. House,8th Congressional,General Election,5,58691,,,1,,,2008-11-04,244013,55761,,2722,published,2008-11-04,False,4,True,1,True,True,True,True,,True,,True,False,False,0
+103899,2008,U.S. House,8th Congressional,Republican Primary,5,58691,,,1,Republican,,2008-09-16,1414,1112,,302,published,2008-09-16,False,4,True,0,True,True,True,True,,True,,True,False,False,0
+103781,2008,U.S. House,9th Congressional,Democratic Primary,5,58692,,,1,Democratic,,2008-09-16,52926,12126,,468,published,2008-09-16,False,21,True,1,True,True,True,True,,True,,True,False,False,0
+104534,2008,U.S. House,9th Congressional,General Election,5,58692,,,1,,,2008-11-04,317420,72126,,3128,published,2008-11-04,False,21,True,1,True,True,True,True,,True,,True,False,False,0
+103783,2008,U.S. House,9th Congressional,Republican Primary,5,58692,,,1,Republican,,2008-09-16,4804,4217,,587,published,2008-09-16,False,21,True,0,True,True,True,True,,True,,True,False,False,0
+103505,2008,U.S. Senate,Statewide,Democratic Primary,6,,,,1,Democratic,,2008-09-16,506187,8808,,538,published,2008-09-16,False,351,True,2,True,True,True,True,True,True,,True,True,True,0
+104461,2008,U.S. Senate,Statewide,General Election,6,,,,1,,,2008-11-04,3102995,108748,,2516,published,2008-11-04,False,351,True,3,True,True,False,True,True,True,True,False,True,True,0
+103507,2008,U.S. Senate,Statewide,Republican Primary,6,,,,1,Republican,,2008-09-16,60204,7373,,1043,published,2008-09-16,False,351,True,1,True,True,True,True,True,True,,True,False,False,0
+104708,2009,U.S. Senate,Statewide,Special Democratic Primary,6,,1,,1,Democratic,,2009-12-08,668926,910,,1800,published,2009-12-08,False,351,True,4,True,True,True,True,True,True,,True,True,True,0
+104710,2009,U.S. Senate,Statewide,Special Republican Primary,6,,1,,1,Republican,,2009-12-08,165007,467,,1139,published,2009-12-08,False,351,True,2,True,True,True,True,True,True,,True,True,True,0
+104724,2010,Attorney General,Statewide,Democratic Primary,12,,,,1,Democratic,,2010-09-14,487817,129221,,5630,published,2010-09-14,False,351,True,1,True,True,False,True,True,True,True,False,False,False,0
+105486,2010,Attorney General,Statewide,General Election,12,,,,1,,,2010-11-02,2319963,61170,,1981,published,2010-11-02,False,351,True,2,True,True,False,True,True,True,True,False,True,True,0
+104726,2010,Attorney General,Statewide,Republican Primary,12,,,,1,Republican,,2010-09-14,241070,190120,,13733,published,2010-09-14,False,351,True,2,True,True,False,True,True,True,True,False,True,True,0
+104727,2010,Auditor,Statewide,Democratic Primary,90,,,,1,Democratic,,2010-09-14,487817,85067,,1028,published,2010-09-14,False,351,True,3,True,True,False,True,True,True,True,False,True,True,0
+105487,2010,Auditor,Statewide,General Election,90,,,,1,,,2010-11-02,2319963,198957,,2186,published,2010-11-02,False,351,True,3,True,True,False,True,True,True,True,False,True,True,0
+104729,2010,Auditor,Statewide,Republican Primary,90,,,,1,Republican,,2010-09-14,241070,36341,,848,published,2010-09-14,False,351,True,2,True,True,False,True,True,True,True,False,True,True,0
+104739,2010,Governor,Statewide,Democratic Primary,3,,,,1,Democratic,,2010-09-14,487817,129671,,9712,published,2010-09-14,False,351,True,2,True,True,False,True,True,True,True,False,False,False,0
+105493,2010,Governor,Statewide,General Election,3,,,,1,,,2010-11-02,2319963,22924,,2600,published,2010-11-02,False,351,True,4,True,True,False,True,True,True,True,False,True,True,0
+104741,2010,Governor,Statewide,Republican Primary,3,,,,1,Republican,,2010-09-14,241070,22414,,2179,published,2010-09-14,False,351,True,3,True,True,False,True,True,True,True,False,False,False,0
+104742,2010,Lieutenant Governor,Statewide,Democratic Primary,4,,,,1,Democratic,,2010-09-14,487817,135526,,3660,published,2010-09-14,False,351,True,1,True,True,True,False,True,True,True,False,False,False,0
+104744,2010,Lieutenant Governor,Statewide,Republican Primary,4,,,,1,Republican,,2010-09-14,241070,45877,,1826,published,2010-09-14,False,351,True,2,True,True,False,True,True,True,True,False,False,False,0
+104751,2010,Secretary of the Commonwealth,Statewide,Democratic Primary,45,,,,1,Democratic,,2010-09-14,487817,133153,,2307,published,2010-09-14,False,351,True,1,True,True,True,True,True,True,True,True,False,False,0
+105496,2010,Secretary of the Commonwealth,Statewide,General Election,45,,,,1,,,2010-11-02,2319963,115279,,1424,published,2010-11-02,False,351,True,3,True,True,False,True,True,True,True,False,True,True,0
+104753,2010,Secretary of the Commonwealth,Statewide,Republican Primary,45,,,,1,Republican,,2010-09-14,241070,61738,,972,published,2010-09-14,False,351,True,1,True,True,False,True,True,True,True,False,False,False,0
+104760,2010,Treasurer,Statewide,Democratic Primary,53,,,,1,Democratic,,2010-09-14,487817,84075,,1071,published,2010-09-14,False,351,True,2,True,True,True,True,True,True,True,True,True,True,0
+105499,2010,Treasurer,Statewide,General Election,53,,,,1,,,2010-11-02,2319963,116954,,1784,published,2010-11-02,False,351,True,2,True,True,False,True,True,True,True,False,True,True,0
+104762,2010,Treasurer,Statewide,Republican Primary,53,,,,1,Republican,,2010-09-14,241070,55386,,1121,published,2010-09-14,False,351,True,1,True,True,False,True,True,True,True,False,False,False,0
+104745,2010,U.S. House,10th Congressional,Democratic Primary,5,58693,,,1,Democratic,,2010-09-14,61969,3152,,208,published,2010-09-14,False,41,True,2,True,True,True,True,,True,,True,True,True,0
+105494,2010,U.S. House,10th Congressional,General Election,5,58693,,,1,,,2010-11-02,290532,7335,,191,published,2010-11-02,False,41,True,5,True,True,True,True,,True,,True,True,True,0
+104747,2010,U.S. House,10th Congressional,Republican Primary,5,58693,,,1,Republican,,2010-09-14,53535,941,,82,published,2010-09-14,False,41,True,4,True,True,True,True,,True,,True,True,True,0
+104811,2010,U.S. House,1st Congressional,Democratic Primary,5,58684,,,1,Democratic,,2010-09-14,56091,12529,,199,published,2010-09-14,False,107,True,1,True,True,True,True,,True,,True,False,False,0
+105516,2010,U.S. House,1st Congressional,General Election,5,58684,,,1,,,2010-11-02,218856,5492,,55,published,2010-11-02,False,107,True,3,True,True,True,True,,True,,True,True,True,0
+104813,2010,U.S. House,1st Congressional,Republican Primary,5,58684,,,1,Republican,,2010-09-14,16245,2822,,69,published,2010-09-14,False,107,True,1,True,True,True,True,,True,,True,False,False,0
+104826,2010,U.S. House,2nd Congressional,Democratic Primary,5,58685,,,1,Democratic,,2010-09-14,41895,10426,,416,published,2010-09-14,False,41,True,1,True,True,True,True,,True,,True,False,False,0
+105521,2010,U.S. House,2nd Congressional,General Election,5,58685,,,1,,,2010-11-02,220424,6300,,164,published,2010-11-02,False,41,True,2,True,True,False,True,,True,,False,True,True,0
+104828,2010,U.S. House,2nd Congressional,Republican Primary,5,58685,,,1,Republican,,2010-09-14,20754,1531,,40,published,2010-09-14,False,41,True,2,True,True,True,True,,True,,True,True,True,0
+104940,2010,U.S. House,3rd Congressional,Democratic Primary,5,58686,,,1,Democratic,,2010-09-14,40680,8297,,275,published,2010-09-14,False,28,True,1,True,True,True,True,,True,,True,False,False,0
+105561,2010,U.S. House,3rd Congressional,General Election,5,58686,,,1,,,2010-11-02,224103,6751,,132,published,2010-11-02,False,28,True,3,True,True,True,True,,True,,True,True,True,0
+104942,2010,U.S. House,3rd Congressional,Republican Primary,5,58686,,,1,Republican,,2010-09-14,24832,2456,,125,published,2010-09-14,False,28,True,5,True,True,True,True,,True,,True,True,True,0
+104793,2010,U.S. House,4th Congressional,Democratic Primary,5,58687,,,1,Democratic,,2010-09-14,52805,2459,,83,published,2010-09-14,False,29,True,2,True,True,True,True,,True,,True,True,True,0
+105510,2010,U.S. House,4th Congressional,General Election,5,58687,,,1,,,2010-11-02,238359,4232,,98,published,2010-11-02,False,29,True,4,True,True,True,True,,True,,True,True,True,0
+104795,2010,U.S. House,4th Congressional,Republican Primary,5,58687,,,1,Republican,,2010-09-14,21492,1834,,79,published,2010-09-14,False,29,True,2,True,True,True,True,,True,,True,True,True,0
+104769,2010,U.S. House,5th Congressional,Democratic Primary,5,58688,,,1,Democratic,,2010-09-14,39563,9464,,326,published,2010-09-14,False,29,True,1,True,True,True,True,,True,,True,False,False,0
+105502,2010,U.S. House,5th Congressional,General Election,5,58688,,,1,,,2010-11-02,229647,5618,,147,published,2010-11-02,False,29,True,4,True,True,True,True,,True,,True,True,True,0
+104771,2010,U.S. House,5th Congressional,Republican Primary,5,58688,,,1,Republican,,2010-09-14,31208,1679,,50,published,2010-09-14,False,29,True,4,True,True,True,True,,True,,True,True,True,0
+104847,2010,U.S. House,6th Congressional,Democratic Primary,5,58689,,,1,Democratic,,2010-09-14,36327,7661,,530,published,2010-09-14,False,36,True,1,True,True,True,True,,True,,True,False,False,0
+105528,2010,U.S. House,6th Congressional,General Election,5,58689,,,1,,,2010-11-02,260618,9537,,419,published,2010-11-02,False,36,True,2,True,True,True,True,,True,,True,True,True,0
+104849,2010,U.S. House,6th Congressional,Republican Primary,5,58689,,,1,Republican,,2010-09-14,29291,2072,,109,published,2010-09-14,False,36,True,2,True,True,True,True,,True,,True,True,True,0
+104898,2010,U.S. House,7th Congressional,Democratic Primary,5,58690,,,1,Democratic,,2010-09-14,46763,10755,,435,published,2010-09-14,False,19,True,1,True,True,True,True,,True,,True,False,False,0
+105546,2010,U.S. House,7th Congressional,General Election,5,58690,,,1,,,2010-11-02,228430,9073,,194,published,2010-11-02,False,19,True,2,True,True,True,True,,True,,True,True,True,0
+104900,2010,U.S. House,7th Congressional,Republican Primary,5,58690,,,1,Republican,,2010-09-14,19164,2405,,75,published,2010-09-14,False,19,True,2,True,True,False,True,,True,,False,True,True,0
+105066,2010,U.S. House,8th Congressional,Democratic Primary,5,58691,,,1,Democratic,,2010-09-14,42342,9799,,345,published,2010-09-14,False,4,True,1,True,True,True,True,,True,,True,False,False,0
+105603,2010,U.S. House,8th Congressional,General Election,5,58691,,,1,,,2010-11-02,165933,28273,,2686,published,2010-11-02,False,4,True,1,True,True,True,True,,True,,True,False,False,0
+105068,2010,U.S. House,8th Congressional,Republican Primary,5,58691,,,1,Republican,,2010-09-14,4098,3270,,650,published,2010-09-14,False,4,True,1,True,True,True,True,,True,,True,False,False,0
+104976,2010,U.S. House,9th Congressional,Democratic Primary,5,58692,,,1,Democratic,,2010-09-14,69382,3658,,88,published,2010-09-14,False,21,True,2,True,True,True,True,,True,,True,True,True,0
+105573,2010,U.S. House,9th Congressional,General Election,5,58692,,,1,,,2010-11-02,243061,13097,,356,published,2010-11-02,False,21,True,3,True,True,True,True,,True,,True,True,True,0
+104978,2010,U.S. House,9th Congressional,Republican Primary,5,58692,,,1,Republican,,2010-09-14,20451,4029,,135,published,2010-09-14,False,21,True,2,True,True,True,True,,True,,True,True,True,0
+104711,2010,U.S. Senate,Statewide,Special General Election,6,,1,,1,,,2010-01-19,2253727,1145,,1155,published,2010-01-19,False,351,True,3,True,True,True,True,True,True,,True,True,True,0
+108858,2012,President,Statewide,Democratic Primary,1,,,,1,Democratic,,2012-03-06,157563,9690,16075,3889,published,2012-03-06,False,351,True,1,True,True,True,True,True,True,,True,False,False,0
+112698,2012,President,Statewide,General Election,1,,,,1,,,2012-11-06,3184196,16429,0,6552,published,2012-11-06,False,351,True,4,True,True,True,True,True,True,True,True,True,True,0
+108860,2012,President,Statewide,Republican Primary,1,,,,1,Republican,,2012-03-06,370425,808,1793,613,published,2012-03-06,False,351,True,7,True,True,True,True,True,True,,True,True,True,0
+113043,2012,U.S. House,1st Congressional,Democratic Primary,5,58684,,,1,Democratic,,2012-09-06,63372,1826,0,33,published,2012-09-06,False,87,True,3,True,True,True,True,,True,,True,True,True,0
+112723,2012,U.S. House,1st Congressional,General Election,5,58684,,,1,,,2012-11-06,336555,70422,0,4197,published,2012-11-06,False,87,True,1,True,True,True,True,,True,,True,False,False,0
+113045,2012,U.S. House,1st Congressional,Republican Primary,5,58684,,,1,Republican,,2012-09-06,12625,11604,0,1021,published,2012-09-06,False,87,True,0,True,True,True,True,,True,,True,False,False,0
+113097,2012,U.S. House,2nd Congressional,Democratic Primary,5,58685,,,1,Democratic,,2012-09-06,30052,3368,0,44,published,2012-09-06,False,63,True,2,True,True,True,True,,True,,True,True,False,0
+112741,2012,U.S. House,2nd Congressional,General Election,5,58685,,,1,,,2012-11-06,342736,79401,0,4078,published,2012-11-06,False,63,True,1,True,True,True,True,,True,,True,False,False,0
+113099,2012,U.S. House,2nd Congressional,Republican Primary,5,58685,,,1,Republican,,2012-09-06,9120,8551,0,569,published,2012-09-06,False,63,True,0,True,True,True,True,,True,,True,False,False,0
+112995,2012,U.S. House,3rd Congressional,Democratic Primary,5,58686,,,1,Democratic,,2012-09-06,28334,4033,0,196,published,2012-09-06,False,37,True,1,True,True,True,True,,True,,True,False,False,0
+112707,2012,U.S. House,3rd Congressional,General Election,5,58686,,,1,,,2012-11-06,335111,13358,0,262,published,2012-11-06,False,37,True,2,True,True,True,True,,True,,True,True,True,0
+112997,2012,U.S. House,3rd Congressional,Republican Primary,5,58686,,,1,Republican,,2012-09-06,21277,1784,0,38,published,2012-09-06,False,37,True,2,True,True,True,True,,True,,True,True,True,0
+113190,2012,U.S. House,4th Congressional,Democratic Primary,5,58687,,,1,Democratic,,2012-09-06,42295,1657,0,73,published,2012-09-06,False,34,True,3,True,True,True,True,,True,,True,True,False,0
+112774,2012,U.S. House,4th Congressional,General Election,5,58687,,,1,,,2012-11-06,373114,10869,0,265,published,2012-11-06,False,34,True,3,True,True,True,True,,True,,True,True,True,0
+113192,2012,U.S. House,4th Congressional,Republican Primary,5,58687,,,1,Republican,,2012-09-06,21189,926,0,25,published,2012-09-06,False,34,True,3,True,True,True,True,,True,,True,True,True,0
+113133,2012,U.S. House,5th Congressional,Democratic Primary,5,58688,,,1,Democratic,,2012-09-06,45411,6899,0,316,published,2012-09-06,False,24,True,1,True,True,True,True,,True,,True,False,False,0
+112754,2012,U.S. House,5th Congressional,General Election,5,58688,,,1,,,2012-11-06,364201,23092,0,675,published,2012-11-06,False,24,True,2,True,True,True,True,,True,,True,True,True,0
+113135,2012,U.S. House,5th Congressional,Republican Primary,5,58688,,,1,Republican,,2012-09-06,13175,1540,0,65,published,2012-09-06,False,24,True,3,True,True,True,True,,True,,True,True,True,0
+113079,2012,U.S. House,6th Congressional,Democratic Primary,5,58689,,,1,Democratic,,2012-09-06,37773,8861,0,517,published,2012-09-06,False,39,True,1,True,True,True,True,,True,,True,False,False,0
+112735,2012,U.S. House,6th Congressional,General Election,5,58689,,,1,,,2012-11-06,389852,15045,0,514,published,2012-11-06,False,39,True,3,True,True,True,True,,True,,True,True,True,0
+113081,2012,U.S. House,6th Congressional,Republican Primary,5,58689,,,1,Republican,,2012-09-06,20601,2084,0,186,published,2012-09-06,False,39,True,1,True,True,True,True,,True,,True,False,False,0
+113319,2012,U.S. House,7th Congressional,Democratic Primary,5,58690,,,1,Democratic,,2012-09-06,41162,8271,0,446,published,2012-09-06,False,7,True,1,True,True,True,True,,True,,True,False,False,0
+112817,2012,U.S. House,7th Congressional,General Election,5,58690,,,1,,,2012-11-06,285134,32298,0,843,published,2012-11-06,False,7,True,2,True,True,True,True,,True,,True,True,True,0
+113321,2012,U.S. House,7th Congressional,Republican Primary,5,58690,,,1,Republican,,2012-09-06,3307,2841,0,466,published,2012-09-06,False,7,True,0,True,True,True,True,,True,,True,False,False,0
+112974,2012,U.S. House,8th Congressional,Democratic Primary,5,58691,,,1,Democratic,,2012-09-06,36668,6947,0,369,published,2012-09-06,False,24,True,1,True,True,True,True,,True,,True,False,False,0
+112700,2012,U.S. House,8th Congressional,General Election,5,58691,,,1,,,2012-11-06,371694,24883,0,570,published,2012-11-06,False,24,True,2,True,True,True,True,,True,,True,True,True,0
+112976,2012,U.S. House,8th Congressional,Republican Primary,5,58691,,,1,Republican,,2012-09-06,12514,2418,0,47,published,2012-09-06,False,24,True,2,True,True,True,True,,True,,True,True,True,0
+113025,2012,U.S. House,9th Congressional,Democratic Primary,5,58692,,,1,Democratic,,2012-09-06,54893,1805,0,47,published,2012-09-06,False,46,True,2,True,True,True,True,,True,,True,True,True,0
+112717,2012,U.S. House,9th Congressional,General Election,5,58692,,,1,,,2012-11-06,385799,23394,0,465,published,2012-11-06,False,46,True,3,True,True,True,True,,True,,True,True,True,0
+113027,2012,U.S. House,9th Congressional,Republican Primary,5,58692,,,1,Republican,,2012-09-06,24722,2615,0,94,published,2012-09-06,False,46,True,2,True,True,True,True,,True,,True,True,True,0
+112980,2012,U.S. Senate,Statewide,Democratic Primary,6,,,,1,Democratic,,2012-09-06,379960,63343,0,7638,published,2012-09-06,False,351,True,1,True,True,True,True,True,True,,True,False,False,0
+112702,2012,U.S. Senate,Statewide,General Election,6,,,,1,,,2012-11-06,3184196,27643,0,2159,published,2012-11-06,False,351,True,2,True,True,True,True,True,True,True,True,True,True,0
+112982,2012,U.S. Senate,Statewide,Republican Primary,6,,,,1,Republican,,2012-09-06,138530,3937,0,733,published,2012-09-06,False,351,True,1,True,True,True,True,True,True,,True,False,False,0
+124821,2013,U.S. House,5th Congressional,Special Democratic Primary,5,58688,1,,1,Democratic,,2013-10-15,69786,67,0,104,published,2013-10-15,False,24,True,7,True,True,True,True,,True,,True,True,True,0
+124836,2013,U.S. House,5th Congressional,Special General Election,5,58688,1,,1,,,2013-12-10,61380,84,0,217,published,2013-12-10,False,24,True,4,True,True,True,True,,True,,True,True,True,0
+124822,2013,U.S. House,5th Congressional,Special Republican Primary,5,58688,1,,1,Republican,,2013-10-15,9845,37,0,113,published,2013-10-15,False,24,True,3,True,True,True,True,,True,,True,True,True,0
+124762,2013,U.S. Senate,Statewide,Special Democratic Primary,6,,1,,1,Democratic,,2013-04-30,544339,1635,0,1150,published,2013-04-30,False,351,True,2,True,True,True,True,True,True,,True,True,True,0
+124797,2013,U.S. Senate,Statewide,Special General Election,6,,1,,1,,,2013-06-25,1179781,1991,0,2504,published,2013-06-25,False,351,True,3,True,True,True,True,True,True,,True,True,True,0
+124763,2013,U.S. Senate,Statewide,Special Republican Primary,6,,1,,1,Republican,,2013-04-30,189775,482,0,628,published,2013-04-30,False,351,True,3,True,True,True,True,True,True,,True,True,True,0
+125499,2014,Attorney General,Statewide,Democratic Primary,12,,,,1,Democratic,,2014-09-09,556092,37337,0,721,published,2014-09-09,False,351,True,2,True,True,True,True,True,True,True,True,True,True,0
+126078,2014,Attorney General,Statewide,General Election,12,,,,1,,,2014-11-04,2186789,110352,0,2103,published,2014-11-04,False,351,True,2,False,False,True,True,True,True,True,False,True,True,0
+125500,2014,Attorney General,Statewide,Republican Primary,12,,,,1,Republican,,2014-09-09,159936,37854,0,671,published,2014-09-09,False,351,True,1,True,True,True,True,True,True,True,True,False,False,0
+125501,2014,Auditor,Statewide,Democratic Primary,90,,,,1,Democratic,,2014-09-09,556092,188607,0,3340,published,2014-09-09,False,351,True,1,True,True,True,True,True,True,True,True,False,False,0
+126079,2014,Auditor,Statewide,General Election,90,,,,1,,,2014-11-04,2186789,198844,0,2315,published,2014-11-04,False,351,True,3,True,True,False,True,True,True,True,False,True,True,0
+125502,2014,Auditor,Statewide,Republican Primary,90,,,,1,Republican,,2014-09-09,159936,45944,0,493,published,2014-09-09,False,351,True,1,True,True,True,True,True,True,True,True,False,False,0
+125511,2014,Governor,Statewide,Democratic Primary,3,,,,1,Democratic,,2014-09-09,556092,15359,0,995,published,2014-09-09,False,351,True,3,True,True,True,True,True,True,True,True,True,True,0
+126084,2014,Governor,Statewide,General Election,3,,,,1,,,2014-11-04,2186789,28463,0,1858,published,2014-11-04,False,351,True,5,True,True,True,True,True,True,True,True,True,True,0
+125512,2014,Governor,Statewide,Republican Primary,3,,,,1,Republican,,2014-09-09,159936,3356,0,336,published,2014-09-09,False,351,True,2,True,True,True,True,True,True,True,True,True,True,0
+125513,2014,Lieutenant Governor,Statewide,Democratic Primary,4,,,,1,Democratic,,2014-09-09,556092,117444,0,1435,published,2014-09-09,False,351,True,3,True,True,True,True,True,True,True,True,True,True,0
+125514,2014,Lieutenant Governor,Statewide,Republican Primary,4,,,,1,Republican,,2014-09-09,159936,30327,0,754,published,2014-09-09,False,351,True,1,True,True,True,True,True,True,True,True,False,False,0
+125521,2014,Secretary of the Commonwealth,Statewide,Democratic Primary,45,,,,1,Democratic,,2014-09-09,556092,142705,0,2577,published,2014-09-09,False,351,True,1,True,True,True,True,True,True,True,True,False,False,0
+126088,2014,Secretary of the Commonwealth,Statewide,General Election,45,,,,1,,,2014-11-04,2186789,117472,0,1421,published,2014-11-04,False,351,True,3,True,True,True,True,True,True,True,True,True,True,0
+125522,2014,Secretary of the Commonwealth,Statewide,Republican Primary,45,,,,1,Republican,,2014-09-09,159936,41559,0,514,published,2014-09-09,False,351,True,1,True,True,True,True,True,True,True,True,False,False,0
+125527,2014,Treasurer,Statewide,Democratic Primary,53,,,,1,Democratic,,2014-09-09,556092,78499,0,844,published,2014-09-09,False,351,True,3,False,False,True,True,True,True,True,False,True,True,0
+126091,2014,Treasurer,Statewide,General Election,53,,,,1,,,2014-11-04,2186789,154131,0,1665,published,2014-11-04,False,351,True,3,True,True,True,True,True,True,True,True,True,True,0
+125528,2014,Treasurer,Statewide,Republican Primary,53,,,,1,Republican,,2014-09-09,159936,41482,0,530,published,2014-09-09,False,351,True,1,True,True,True,True,True,True,True,True,False,False,0
+125565,2014,U.S. House,1st Congressional,Democratic Primary,5,58684,,,1,Democratic,,2014-09-09,56285,12654,0,406,published,2014-09-09,False,87,True,1,True,True,True,True,,True,,True,False,False,0
+126110,2014,U.S. House,1st Congressional,General Election,5,58684,,,1,,,2014-11-04,227075,55965,0,3498,published,2014-11-04,False,87,True,1,True,True,True,True,,True,,True,False,False,0
+125566,2014,U.S. House,1st Congressional,Republican Primary,5,58684,,,1,Republican,,2014-09-09,14850,13791,0,1059,published,2014-09-09,False,87,True,0,True,True,True,True,,True,,True,False,False,0
+125597,2014,U.S. House,2nd Congressional,Democratic Primary,5,58685,,,1,Democratic,,2014-09-09,50165,10025,0,288,published,2014-09-09,False,63,True,1,True,True,True,True,,True,,True,False,False,0
+126126,2014,U.S. House,2nd Congressional,General Election,5,58685,,,1,,,2014-11-04,235813,63068,0,3105,published,2014-11-04,False,63,True,1,True,True,True,True,,True,,True,False,False,0
+125598,2014,U.S. House,2nd Congressional,Republican Primary,5,58685,,,1,Republican,,2014-09-09,21103,19752,0,1351,published,2014-09-09,False,63,True,0,True,True,True,True,,True,,True,False,False,0
+125535,2014,U.S. House,3rd Congressional,Democratic Primary,5,58686,,,1,Democratic,,2014-09-09,51632,12078,0,402,published,2014-09-09,False,37,True,1,True,True,True,True,,True,,True,False,False,0
+126095,2014,U.S. House,3rd Congressional,General Election,5,58686,,,1,,,2014-11-04,230789,9843,0,204,published,2014-11-04,False,37,True,2,True,True,True,True,,True,,True,True,True,0
+125536,2014,U.S. House,3rd Congressional,Republican Primary,5,58686,,,1,Republican,,2014-09-09,17309,4493,0,85,published,2014-09-09,False,37,True,1,True,True,True,True,,True,,True,False,False,0
+125653,2014,U.S. House,4th Congressional,Democratic Primary,5,58687,,,1,Democratic,,2014-09-09,56304,11341,0,357,published,2014-09-09,False,34,True,1,True,True,True,True,,True,,True,False,False,0
+126155,2014,U.S. House,4th Congressional,General Election,5,58687,,,1,,,2014-11-04,255297,67199,0,3940,published,2014-11-04,False,34,True,1,True,True,True,True,,True,,True,False,False,0
+125654,2014,U.S. House,4th Congressional,Republican Primary,5,58687,,,1,Republican,,2014-09-09,16834,15762,0,1072,published,2014-09-09,False,34,True,0,True,True,True,True,,True,,True,False,False,0
+125621,2014,U.S. House,5th Congressional,Democratic Primary,5,58688,,,1,Democratic,,2014-09-09,80120,9896,0,140,published,2014-09-09,False,24,True,2,True,True,True,True,,True,,True,True,True,0
+126138,2014,U.S. House,5th Congressional,General Election,5,58688,,,1,,,2014-11-04,256486,71226,0,3159,published,2014-11-04,False,24,True,2,True,True,True,True,,True,,True,False,False,0
+125622,2014,U.S. House,5th Congressional,Republican Primary,5,58688,,,1,Republican,,2014-09-09,13936,12670,0,1266,published,2014-09-09,False,24,True,0,True,True,True,True,,True,,True,False,False,0
+125587,2014,U.S. House,6th Congressional,Democratic Primary,5,58689,,,1,Democratic,,2014-09-09,74170,2133,0,36,published,2014-09-09,False,39,True,5,True,True,True,True,,True,,True,True,True,0
+126121,2014,U.S. House,6th Congressional,General Election,5,58689,,,1,,,2014-11-04,278919,6700,0,219,published,2014-11-04,False,39,True,3,True,True,True,True,,True,,True,True,True,0
+125588,2014,U.S. House,6th Congressional,Republican Primary,5,58689,,,1,Republican,,2014-09-09,21897,3527,0,143,published,2014-09-09,False,39,True,1,True,True,True,True,,True,,True,False,False,0
+125729,2014,U.S. House,7th Congressional,Democratic Primary,5,58690,,,1,Democratic,,2014-09-09,61725,15855,0,578,published,2014-09-09,False,7,True,1,True,True,True,True,,True,,True,False,False,0
+126193,2014,U.S. House,7th Congressional,General Election,5,58690,,,1,,,2014-11-04,176077,31531,0,2413,published,2014-11-04,False,7,True,1,True,True,True,True,,True,,True,False,False,0
+125730,2014,U.S. House,7th Congressional,Republican Primary,5,58690,,,1,Republican,,2014-09-09,4486,3752,0,734,published,2014-09-09,False,7,True,0,True,True,True,True,,True,,True,False,False,0
+125517,2014,U.S. House,8th Congressional,Democratic Primary,5,58691,,,1,Democratic,,2014-09-09,68474,16898,0,499,published,2014-09-09,False,24,True,1,True,True,True,True,,True,,True,False,False,0
+126086,2014,U.S. House,8th Congressional,General Election,5,58691,,,1,,,2014-11-04,261781,58430,0,2707,published,2014-11-04,False,24,True,1,True,True,True,True,,True,,True,False,False,0
+125518,2014,U.S. House,8th Congressional,Republican Primary,5,58691,,,1,Republican,,2014-09-09,18147,16659,0,1488,published,2014-09-09,False,24,True,0,True,True,True,True,,True,,True,False,False,0
+125553,2014,U.S. House,9th Congressional,Democratic Primary,5,58692,,,1,Democratic,,2014-09-09,57217,14156,0,345,published,2014-09-09,False,46,True,1,True,True,True,True,,True,,True,False,False,0
+126104,2014,U.S. House,9th Congressional,General Election,5,58692,,,1,,,2014-11-04,264552,9011,0,157,published,2014-11-04,False,46,True,2,True,True,True,True,,True,,True,True,True,0
+125554,2014,U.S. House,9th Congressional,Republican Primary,5,58692,,,1,Republican,,2014-09-09,31374,1799,0,69,published,2014-09-09,False,46,True,4,True,True,True,True,,True,,True,True,True,0
+125523,2014,U.S. Senate,Statewide,Democratic Primary,6,,,,1,Democratic,,2014-09-09,556092,146673,0,6986,published,2014-09-09,False,351,True,1,True,True,True,True,True,True,True,True,False,False,0
+126089,2014,U.S. Senate,Statewide,General Election,6,,,,1,,,2014-11-04,2186789,101817,0,3072,published,2014-11-04,False,351,True,3,True,True,True,True,True,True,True,True,True,True,0
+125524,2014,U.S. Senate,Statewide,Republican Primary,6,,,,1,Republican,,2014-09-09,159936,41848,0,872,published,2014-09-09,False,351,True,1,True,True,True,True,True,True,True,True,False,False,0
+126693,2016,President,Statewide,Democratic Primary,1,,,,1,Democratic,,2016-03-01,1220296,4326,8090,4927,published,2016-03-01,False,351,True,4,True,True,True,True,True,True,,True,True,True,0
+130243,2016,President,Statewide,General Election,1,,,,1,,,2016-11-08,3378801,53755,0,50488,published,2016-11-08,False,351,True,9,True,True,True,True,True,True,,True,True,True,0
+126695,2016,President,Statewide,Republican Primary,1,,,,1,Republican,,2016-03-01,637703,1440,3220,2325,published,2016-03-01,False,351,True,13,True,True,True,True,True,True,,True,True,True,0
+129240,2016,U.S. House,1st Congressional,Democratic Primary,5,58684,,,1,Democratic,,2016-09-08,56728,11165,0,706,published,2016-09-08,False,87,True,1,True,True,True,True,,True,,True,False,False,0
+130262,2016,U.S. House,1st Congressional,General Election,5,58684,,,1,,,2016-11-08,349676,28137,0,721,published,2016-11-08,False,87,True,3,True,True,True,True,,True,,True,True,True,0
+129242,2016,U.S. House,1st Congressional,Republican Primary,5,58684,,,1,Republican,,2016-09-08,7245,6325,0,920,published,2016-09-08,False,87,True,0,True,True,True,True,,True,,True,False,False,0
+129292,2016,U.S. House,2nd Congressional,Democratic Primary,5,58685,,,1,Democratic,,2016-09-08,25342,3614,0,166,published,2016-09-08,False,63,True,1,True,True,True,True,,True,,True,False,False,0
+130275,2016,U.S. House,2nd Congressional,General Election,5,58685,,,1,,,2016-11-08,363197,82786,0,4924,published,2016-11-08,False,63,True,1,True,True,True,True,,True,,True,False,False,0
+129294,2016,U.S. House,2nd Congressional,Republican Primary,5,58685,,,1,Republican,,2016-09-08,6345,5744,0,601,published,2016-09-08,False,63,True,0,True,True,True,True,,True,,True,False,False,0
+129188,2016,U.S. House,3rd Congressional,Democratic Primary,5,58686,,,1,Democratic,,2016-09-08,26043,4705,0,291,published,2016-09-08,False,37,True,1,True,True,True,True,,True,,True,False,False,0
+130249,2016,U.S. House,3rd Congressional,General Election,5,58686,,,1,,,2016-11-08,360124,15532,0,360,published,2016-11-08,False,37,True,2,True,True,True,True,,True,,True,True,True,0
+129190,2016,U.S. House,3rd Congressional,Republican Primary,5,58686,,,1,Republican,,2016-09-08,6944,1116,0,54,published,2016-09-08,False,37,True,1,True,True,True,True,,True,,True,False,False,0
+129400,2016,U.S. House,4th Congressional,Democratic Primary,5,58687,,,1,Democratic,,2016-09-08,17737,1672,0,216,published,2016-09-08,False,34,True,1,True,True,True,True,,True,,True,False,False,0
+130302,2016,U.S. House,4th Congressional,General Election,5,58687,,,1,,,2016-11-08,395304,16091,0,335,published,2016-11-08,False,34,True,2,True,True,True,True,,True,,True,True,True,0
+129402,2016,U.S. House,4th Congressional,Republican Primary,5,58687,,,1,Republican,,2016-09-08,5178,792,0,87,published,2016-09-08,False,34,True,1,True,True,True,True,,True,,True,False,False,0
+129340,2016,U.S. House,5th Congressional,Democratic Primary,5,58688,,,1,Democratic,,2016-09-08,36595,6074,0,455,published,2016-09-08,False,24,True,1,True,True,True,True,,True,,True,False,False,0
+130286,2016,U.S. House,5th Congressional,General Election,5,58688,,,1,,,2016-11-08,385455,95648,0,4201,published,2016-11-08,False,24,True,1,True,True,True,True,,True,,True,False,False,0
+129342,2016,U.S. House,5th Congressional,Republican Primary,5,58688,,,1,Republican,,2016-09-08,3785,3028,0,757,published,2016-09-08,False,24,True,0,True,True,True,True,,True,,True,False,False,0
+129276,2016,U.S. House,6th Congressional,Democratic Primary,5,58689,,,1,Democratic,,2016-09-08,33979,5506,0,267,published,2016-09-08,False,39,True,1,True,True,True,True,,True,,True,False,False,0
+130271,2016,U.S. House,6th Congressional,General Election,5,58689,,,1,,,2016-11-08,415749,101694,0,5132,published,2016-11-08,False,39,True,1,True,True,True,True,,True,,True,False,False,0
+129278,2016,U.S. House,6th Congressional,Republican Primary,5,58689,,,1,Republican,,2016-09-08,10862,9752,0,1110,published,2016-09-08,False,39,True,0,True,True,True,True,,True,,True,False,False,0
+129540,2016,U.S. House,7th Congressional,Democratic Primary,5,58690,,,1,Democratic,,2016-09-08,46735,8522,0,666,published,2016-09-08,False,7,True,1,True,True,True,True,,True,,True,False,False,0
+130337,2016,U.S. House,7th Congressional,General Election,5,58690,,,1,,,2016-11-08,309645,52734,0,3557,published,2016-11-08,False,7,True,1,True,True,True,True,,True,,True,False,False,0
+129542,2016,U.S. House,7th Congressional,Republican Primary,5,58690,,,1,Republican,,2016-09-08,1429,824,0,605,published,2016-09-08,False,7,True,0,True,True,True,True,,True,,True,False,False,0
+129168,2016,U.S. House,8th Congressional,Democratic Primary,5,58691,,,1,Democratic,,2016-09-08,33974,5902,0,737,published,2016-09-08,False,24,True,1,True,True,True,True,,True,,True,False,False,0
+130244,2016,U.S. House,8th Congressional,General Election,5,58691,,,1,,,2016-11-08,396009,21744,0,502,published,2016-11-08,False,24,True,2,True,True,True,True,,True,,True,True,True,0
+129170,2016,U.S. House,8th Congressional,Republican Primary,5,58691,,,1,Republican,,2016-09-08,7518,1371,0,291,published,2016-09-08,False,24,True,1,True,True,True,True,,True,,True,False,False,0
+129220,2016,U.S. House,9th Congressional,Democratic Primary,5,58692,,,1,Democratic,,2016-09-08,36417,5128,0,215,published,2016-09-08,False,46,True,1,True,True,True,True,,True,,True,False,False,0
+130257,2016,U.S. House,9th Congressional,General Election,5,58692,,,1,,,2016-11-08,403642,23747,0,411,published,2016-11-08,False,46,True,5,True,True,True,True,,True,,True,True,True,0
+129222,2016,U.S. House,9th Congressional,Republican Primary,5,58692,,,1,Republican,,2016-09-08,21354,1200,0,55,published,2016-09-08,False,46,True,2,True,True,True,True,,True,,True,True,True,0
+131748,2018,Attorney General,Statewide,Democratic Primary,12,,,,1,Democratic,,2018-09-04,700944,99918,0,4765,published,2018-09-04,False,351,True,1,True,True,True,True,True,True,True,True,False,False,0
+131496,2018,Attorney General,Statewide,General Election,12,,,,1,,,2018-11-06,2752665,71766,0,1858,published,2018-11-06,False,351,True,2,True,True,True,True,True,True,True,True,True,True,0
+131750,2018,Attorney General,Statewide,Republican Primary,12,,,,1,Republican,,2018-09-04,278000,55386,0,937,published,2018-09-04,False,351,True,2,True,True,True,True,True,True,True,True,True,True,0
+131751,2018,Auditor,Statewide,Democratic Primary,90,,,,1,Democratic,,2018-09-04,700944,178707,0,3601,published,2018-09-04,False,351,True,1,True,True,True,True,True,True,True,True,False,False,0
+131497,2018,Auditor,Statewide,General Election,90,,,,1,,,2018-11-06,2752665,166381,0,1875,published,2018-11-06,False,351,True,4,True,True,True,True,True,True,True,True,True,True,0
+131753,2018,Auditor,Statewide,Republican Primary,90,,,,1,Republican,,2018-09-04,278000,97364,0,1099,published,2018-09-04,False,351,True,1,True,True,True,True,True,True,True,True,False,False,0
+131766,2018,Governor,Statewide,Democratic Primary,3,,,,1,Democratic,,2018-09-04,700944,149474,0,10742,published,2018-09-04,False,351,True,2,True,True,True,True,True,True,True,True,True,True,0
+131501,2018,Governor,Statewide,General Election,3,,,,1,,,2018-11-06,2752665,78050,0,7504,published,2018-11-06,False,351,True,2,True,True,True,True,True,True,True,True,True,True,0
+131768,2018,Governor,Statewide,Republican Primary,3,,,,1,Republican,,2018-09-04,278000,4989,0,464,published,2018-09-04,False,351,True,2,True,True,True,True,True,True,True,True,True,True,0
+131769,2018,Lieutenant Governor,Statewide,Democratic Primary,4,,,,1,Democratic,,2018-09-04,700944,175870,0,3755,published,2018-09-04,False,351,True,2,True,True,True,True,True,True,True,True,True,True,0
+131771,2018,Lieutenant Governor,Statewide,Republican Primary,4,,,,1,Republican,,2018-09-04,278000,70515,0,2571,published,2018-09-04,False,351,True,1,True,True,True,True,True,True,True,True,False,False,0
+131781,2018,Secretary of the Commonwealth,Statewide,Democratic Primary,45,,,,1,Democratic,,2018-09-04,700944,55584,0,1139,published,2018-09-04,False,351,True,2,True,True,True,True,True,True,True,True,True,True,0
+131504,2018,Secretary of the Commonwealth,Statewide,General Election,45,,,,1,,,2018-11-06,2752665,102141,0,1731,published,2018-11-06,False,351,True,3,True,True,True,True,True,True,True,True,True,True,0
+131783,2018,Secretary of the Commonwealth,Statewide,Republican Primary,45,,,,1,Republican,,2018-09-04,278000,89133,0,1833,published,2018-09-04,False,351,True,1,True,True,True,True,True,True,True,True,False,False,0
+131790,2018,Treasurer,Statewide,Democratic Primary,53,,,,1,Democratic,,2018-09-04,700944,167542,0,3516,published,2018-09-04,False,351,True,1,True,True,True,True,True,True,True,True,False,False,0
+131507,2018,Treasurer,Statewide,General Election,53,,,,1,,,2018-11-06,2752665,148107,0,1590,published,2018-11-06,False,351,True,3,True,True,True,True,True,True,True,True,True,True,0
+131792,2018,Treasurer,Statewide,Republican Primary,53,,,,1,Republican,,2018-09-04,278000,94192,0,1125,published,2018-09-04,False,351,True,1,True,True,True,True,True,True,True,True,False,False,0
+131853,2018,U.S. House,1st Congressional,Democratic Primary,5,58684,,,1,Democratic,,2018-09-04,73261,2907,0,93,published,2018-09-04,False,87,True,2,True,True,True,True,,True,,True,True,True,0
+131524,2018,U.S. House,1st Congressional,General Election,5,58684,,,1,,,2018-11-06,275066,58166,0,5110,published,2018-11-06,False,87,True,1,True,True,True,True,,True,,True,False,False,0
+131855,2018,U.S. House,1st Congressional,Republican Primary,5,58684,,,1,Republican,,2018-09-04,25234,23337,0,1897,published,2018-09-04,False,87,True,0,True,True,True,True,,True,,True,False,False,0
+131913,2018,U.S. House,2nd Congressional,Democratic Primary,5,58685,,,1,Democratic,,2018-09-04,62291,7995,0,448,published,2018-09-04,False,63,True,1,True,True,True,True,,True,,True,False,False,0
+131540,2018,U.S. House,2nd Congressional,General Election,5,58685,,,1,,,2018-11-06,293163,8270,0,170,published,2018-11-06,False,63,True,2,True,True,True,True,,True,,True,True,True,0
+131915,2018,U.S. House,2nd Congressional,Republican Primary,5,58685,,,1,Republican,,2018-09-04,32085,6018,0,105,published,2018-09-04,False,63,True,2,True,True,True,True,,True,,True,True,True,0
+131805,2018,U.S. House,3rd Congressional,Democratic Primary,5,58686,,,1,Democratic,,2018-09-04,88823,3154,0,102,published,2018-09-04,False,37,True,10,True,True,True,True,,True,,True,True,True,0
+131511,2018,U.S. House,3rd Congressional,General Election,5,58686,,,1,,,2018-11-06,286583,7256,0,135,published,2018-11-06,False,37,True,3,True,True,True,True,,True,,True,True,True,0
+131807,2018,U.S. House,3rd Congressional,Republican Primary,5,58686,,,1,Republican,,2018-09-04,32651,8331,0,273,published,2018-09-04,False,37,True,1,True,True,True,True,,True,,True,False,False,0
+132015,2018,U.S. House,4th Congressional,Democratic Primary,5,58687,,,1,Democratic,,2018-09-04,66425,1933,0,38,published,2018-09-04,False,34,True,2,True,True,True,True,,True,,True,True,False,0
+131568,2018,U.S. House,4th Congressional,General Election,5,58687,,,1,,,2018-11-06,322127,71111,0,5727,published,2018-11-06,False,34,True,1,True,True,True,True,,True,,True,False,False,0
+132017,2018,U.S. House,4th Congressional,Republican Primary,5,58687,,,1,Republican,,2018-09-04,30532,28602,0,1930,published,2018-09-04,False,34,True,0,True,True,True,True,,True,,True,False,False,0
+131955,2018,U.S. House,5th Congressional,Democratic Primary,5,58688,,,1,Democratic,,2018-09-04,93695,14965,0,574,published,2018-09-04,False,24,True,1,True,True,True,True,,True,,True,False,False,0
+131551,2018,U.S. House,5th Congressional,General Election,5,58688,,,1,,,2018-11-06,323836,12512,0,225,published,2018-11-06,False,24,True,2,True,True,True,True,,True,,True,True,True,0
+131957,2018,U.S. House,5th Congressional,Republican Primary,5,58688,,,1,Republican,,2018-09-04,25544,6771,0,151,published,2018-09-04,False,24,True,2,True,True,True,True,,True,,True,True,True,0
+131895,2018,U.S. House,6th Congressional,Democratic Primary,5,58689,,,1,Democratic,,2018-09-04,68728,8794,0,608,published,2018-09-04,False,39,True,1,True,True,True,True,,True,,True,False,False,0
+131535,2018,U.S. House,6th Congressional,General Election,5,58689,,,1,,,2018-11-06,343765,9790,0,165,published,2018-11-06,False,39,True,3,True,True,True,True,,True,,True,True,True,0
+131897,2018,U.S. House,6th Congressional,Republican Primary,5,58689,,,1,Republican,,2018-09-04,40846,13983,0,233,published,2018-09-04,False,39,True,2,True,True,True,True,,True,,True,False,False,0
+132150,2018,U.S. House,7th Congressional,Democratic Primary,5,58690,,,1,Democratic,,2018-09-04,106556,3908,0,172,published,2018-09-04,False,7,True,2,True,True,True,True,,True,,True,True,True,0
+131605,2018,U.S. House,7th Congressional,General Election,5,58690,,,1,,,2018-11-06,249377,28966,0,3852,published,2018-11-06,False,7,True,1,True,True,True,True,,True,,True,False,False,0
+132152,2018,U.S. House,7th Congressional,Republican Primary,5,58690,,,1,Republican,,2018-09-04,7385,6239,0,1146,published,2018-09-04,False,7,True,0,True,True,True,True,,True,,True,False,False,0
+131775,2018,U.S. House,8th Congressional,Democratic Primary,5,58691,,,1,Democratic,,2018-09-04,78712,4969,0,161,published,2018-09-04,False,24,True,3,True,True,True,True,,True,,True,True,True,0
+131502,2018,U.S. House,8th Congressional,General Election,5,58691,,,1,,,2018-11-06,327378,64071,0,4148,published,2018-11-06,False,24,True,1,True,True,True,True,,True,,True,False,False,0
+131777,2018,U.S. House,8th Congressional,Republican Primary,5,58691,,,1,Republican,,2018-09-04,35651,33554,0,2097,published,2018-09-04,False,24,True,0,True,True,True,True,,True,,True,False,False,0
+131832,2018,U.S. House,9th Congressional,Democratic Primary,5,58692,,,1,Democratic,,2018-09-04,62453,3799,0,109,published,2018-09-04,False,46,True,2,True,True,True,True,,True,,True,True,True,0
+131518,2018,U.S. House,9th Congressional,General Election,5,58692,,,1,,,2018-11-06,331370,7442,0,118,published,2018-11-06,False,46,True,2,True,True,True,True,,True,,True,True,True,0
+131834,2018,U.S. House,9th Congressional,Republican Primary,5,58692,,,1,Republican,,2018-09-04,48072,12025,0,136,published,2018-09-04,False,46,True,1,True,True,True,True,,True,,True,False,False,0
+131784,2018,U.S. Senate,Statewide,Democratic Primary,6,,,,1,Democratic,,2018-09-04,700944,98551,0,11558,published,2018-09-04,False,351,True,1,True,True,True,True,True,True,True,True,False,False,0
+131505,2018,U.S. Senate,Statewide,General Election,6,,,,1,,,2018-11-06,2752665,45575,0,2799,published,2018-11-06,False,351,True,3,True,True,True,True,True,True,True,True,True,True,0
+131786,2018,U.S. Senate,Statewide,Republican Primary,6,,,,1,Republican,,2018-09-04,278000,16830,0,798,published,2018-09-04,False,351,True,3,True,True,True,True,True,True,True,True,True,True,0
+136227,2020,President,Statewide,Democratic Primary,1,,,,1,Democratic,,2020-03-03,1418180,4061,5345,1941,published,2020-03-03,False,351,True,15,True,True,True,True,True,True,,True,True,True,0
+140751,2020,President,Statewide,General Election,1,,,,1,,,2020-11-03,3658005,26603,0,16327,published,2020-11-03,False,351,True,4,True,True,True,True,True,True,True,True,True,True,0
+136230,2020,President,Statewide,Republican Primary,1,,,,1,Republican,,2020-03-03,277002,2242,4385,2152,published,2020-03-03,False,351,True,4,True,True,True,True,True,True,,True,True,False,0
+139865,2020,U.S. House,1st Congressional,Democratic Primary,5,58684,,,1,Democratic,,2020-09-01,145136,1743,0,191,published,2020-09-01,False,87,True,2,True,True,True,True,,True,,True,True,True,0
+140772,2020,U.S. House,1st Congressional,General Election,5,58684,,,1,,,2020-11-03,372716,87384,0,8682,published,2020-11-03,False,87,True,2,True,True,True,True,,True,,True,False,False,0
+139868,2020,U.S. House,1st Congressional,Republican Primary,5,58684,,,1,Republican,,2020-09-01,30063,26886,0,3177,published,2020-09-01,False,87,True,0,True,True,False,True,,True,,False,False,False,0
+139917,2020,U.S. House,2nd Congressional,Democratic Primary,5,58685,,,1,Democratic,,2020-09-01,137267,14936,0,686,published,2020-09-01,False,63,True,1,True,True,True,True,,True,,True,False,False,0
+140785,2020,U.S. House,2nd Congressional,General Election,5,58685,,,1,,,2020-11-03,394084,11632,0,378,published,2020-11-03,False,63,True,2,True,True,True,True,,True,,True,True,True,0
+139920,2020,U.S. House,2nd Congressional,Republican Primary,5,58685,,,1,Republican,,2020-09-01,31373,4676,0,241,published,2020-09-01,False,63,True,1,True,True,True,True,,True,,True,False,False,0
+139813,2020,U.S. House,3rd Congressional,Democratic Primary,5,58686,,,1,Democratic,,2020-09-01,135189,19167,0,880,published,2020-09-01,False,37,True,1,True,True,True,True,,True,,True,False,False,0
+140759,2020,U.S. House,3rd Congressional,General Election,5,58686,,,1,,,2020-11-03,388210,94671,0,6643,published,2020-11-03,False,37,True,1,True,True,True,True,,True,,True,False,False,0
+139816,2020,U.S. House,3rd Congressional,Republican Primary,5,58686,,,1,Republican,,2020-09-01,30969,28858,0,2111,published,2020-09-01,False,37,True,0,True,True,False,True,,True,,False,False,False,0
+140021,2020,U.S. House,4th Congressional,Democratic Primary,5,58687,,,1,Democratic,,2020-09-01,167834,9996,0,242,published,2020-09-01,False,34,True,9,True,True,True,True,,True,,True,True,True,0
+140813,2020,U.S. House,4th Congressional,General Election,5,58687,,,1,,,2020-11-03,434533,21710,0,1247,published,2020-11-03,False,34,True,2,True,True,True,True,,True,,True,True,True,0
+140024,2020,U.S. House,4th Congressional,Republican Primary,5,58687,,,1,Republican,,2020-09-01,32702,1830,0,182,published,2020-09-01,False,34,True,2,True,True,True,True,,True,,True,True,True,0
+139961,2020,U.S. House,5th Congressional,Democratic Primary,5,58688,,,1,Democratic,,2020-09-01,191632,27926,0,938,published,2020-09-01,False,24,True,1,True,True,True,True,,True,,True,False,False,0
+140797,2020,U.S. House,5th Congressional,General Election,5,58688,,,1,,,2020-11-03,413371,17188,0,405,published,2020-11-03,False,24,True,2,True,True,True,True,,True,,True,True,True,0
+139964,2020,U.S. House,5th Congressional,Republican Primary,5,58688,,,1,Republican,,2020-09-01,23121,3967,0,336,published,2020-09-01,False,24,True,1,True,True,True,True,,True,,True,False,False,0
+139901,2020,U.S. House,6th Congressional,Democratic Primary,5,58689,,,1,Democratic,,2020-09-01,165595,5429,0,268,published,2020-09-01,False,39,True,3,True,True,True,True,,True,,True,True,True,0
+140781,2020,U.S. House,6th Congressional,General Election,5,58689,,,1,,,2020-11-03,452574,14897,0,605,published,2020-11-03,False,39,True,2,True,True,True,True,,True,,True,True,True,0
+139904,2020,U.S. House,6th Congressional,Republican Primary,5,58689,,,1,Republican,,2020-09-01,39629,6690,0,375,published,2020-09-01,False,39,True,1,True,True,True,True,,True,,True,False,False,0
+140169,2020,U.S. House,7th Congressional,Democratic Primary,5,58690,,,1,Democratic,,2020-09-01,160373,16286,0,1979,published,2020-09-01,False,7,True,1,True,True,True,True,,True,,True,False,False,0
+140850,2020,U.S. House,7th Congressional,General Election,5,58690,,,1,,,2020-11-03,326837,18187,0,1906,published,2020-11-03,False,7,True,5,True,True,True,True,,True,,True,True,True,0
+140172,2020,U.S. House,7th Congressional,Republican Primary,5,58690,,,1,Republican,,2020-09-01,8715,5679,0,1779,published,2020-09-01,False,7,True,2,True,True,True,True,,True,,True,False,False,0
+139789,2020,U.S. House,8th Congressional,Democratic Primary,5,58691,,,1,Democratic,,2020-09-01,175181,7198,0,222,published,2020-09-01,False,24,True,2,True,True,True,True,,True,,True,True,True,0
+140753,2020,U.S. House,8th Congressional,General Election,5,58691,,,1,,,2020-11-03,433545,48144,0,2401,published,2020-11-03,False,24,True,2,True,True,True,True,,True,,True,True,True,0
+139792,2020,U.S. House,8th Congressional,Republican Primary,5,58691,,,1,Republican,,2020-09-01,31108,27595,0,3513,published,2020-09-01,False,24,True,0,True,True,True,True,,True,,True,False,False,0
+139845,2020,U.S. House,9th Congressional,Democratic Primary,5,58692,,,1,Democratic,,2020-09-01,149661,23302,0,751,published,2020-09-01,False,46,True,1,True,True,True,True,,True,,True,False,False,0
+140767,2020,U.S. House,9th Congressional,General Election,5,58692,,,1,,,2020-11-03,442135,17534,0,361,published,2020-11-03,False,46,True,3,True,True,True,True,,True,,True,True,True,0
+139848,2020,U.S. House,9th Congressional,Republican Primary,5,58692,,,1,Republican,,2020-09-01,44969,8353,0,378,published,2020-09-01,False,46,True,1,True,True,True,True,,True,,True,False,False,0
+139797,2020,U.S. Senate,Statewide,Democratic Primary,6,,,,1,Democratic,,2020-09-01,1427868,13880,0,1935,published,2020-09-01,False,351,True,2,True,True,True,True,True,True,,True,True,True,0
+140755,2020,U.S. Senate,Statewide,General Election,6,,,,1,,,2020-11-03,3658005,93869,0,7428,published,2020-11-03,False,351,True,3,True,True,True,True,True,True,True,True,True,True,0
+152275,2022,Attorney General,Statewide,Democratic Primary,12,,,,1,Democratic,,2022-09-06,777226,47185,0,831,published,2022-09-06,False,351,True,3,True,True,True,True,True,True,True,True,True,True,0
+154333,2022,Attorney General,Statewide,General Election,12,,,,1,,,2022-11-08,2511461,61679,0,1550,published,2022-11-08,False,351,True,2,True,True,True,True,True,True,True,True,True,True,0
+152276,2022,Attorney General,Statewide,Republican Primary,12,,,,1,Republican,,2022-09-06,275188,58363,0,1542,published,2022-09-06,False,351,True,1,True,True,True,True,True,True,True,True,False,False,0
+152277,2022,Auditor,Statewide,Democratic Primary,90,,,,1,Democratic,,2022-09-06,777226,92391,0,1082,published,2022-09-06,False,351,True,2,True,True,True,True,True,True,True,True,True,True,0
+154334,2022,Auditor,Statewide,General Election,90,,,,1,,,2022-11-08,2511461,132669,0,1648,published,2022-11-08,False,351,True,5,True,True,True,True,True,True,True,True,True,True,0
+152278,2022,Auditor,Statewide,Republican Primary,90,,,,1,Republican,,2022-09-06,275188,72778,0,1130,published,2022-09-06,False,351,True,1,True,True,True,True,True,True,True,True,False,False,0
+152285,2022,Governor,Statewide,Democratic Primary,3,,,,1,Democratic,,2022-09-06,777226,24588,0,1972,published,2022-09-06,False,351,True,2,True,True,True,True,True,True,True,True,False,False,0
+154338,2022,Governor,Statewide,General Election,3,,,,1,,,2022-11-08,2511461,25665,0,2806,published,2022-11-08,False,351,True,3,True,True,True,True,True,True,True,True,True,True,0
+152286,2022,Governor,Statewide,Republican Primary,3,,,,1,Republican,,2022-09-06,275188,4201,0,769,published,2022-09-06,False,351,True,2,True,True,True,True,True,True,True,True,True,True,0
+152287,2022,Lieutenant Governor,Statewide,Democratic Primary,4,,,,1,Democratic,,2022-09-06,777226,62955,0,1094,published,2022-09-06,False,351,True,3,True,True,True,True,True,True,True,True,True,True,0
+152288,2022,Lieutenant Governor,Statewide,Republican Primary,4,,,,1,Republican,,2022-09-06,275188,23951,0,759,published,2022-09-06,False,351,True,2,True,True,True,True,True,True,True,True,True,True,0
+152293,2022,Secretary of the Commonwealth,Statewide,Democratic Primary,45,,,,1,Democratic,,2022-09-06,777226,28257,0,602,published,2022-09-06,False,351,True,2,True,True,True,True,True,True,True,True,True,True,0
+154341,2022,Secretary of the Commonwealth,Statewide,General Election,45,,,,1,,,2022-11-08,2511461,50519,0,1396,published,2022-11-08,False,351,True,3,True,True,True,True,True,True,True,True,True,True,0
+152294,2022,Secretary of the Commonwealth,Statewide,Republican Primary,45,,,,1,Republican,,2022-09-06,275188,65324,0,1937,published,2022-09-06,False,351,True,1,True,True,True,True,True,True,True,True,False,False,0
+152299,2022,Treasurer,Statewide,Democratic Primary,53,,,,1,Democratic,,2022-09-06,777226,143893,0,2700,published,2022-09-06,False,351,True,1,True,True,True,True,True,True,True,True,False,False,0
+154344,2022,Treasurer,Statewide,General Election,53,,,,1,,,2022-11-08,2511461,275893,0,9994,published,2022-11-08,False,351,True,2,True,True,True,True,True,True,True,True,True,True,0
+152300,2022,Treasurer,Statewide,Republican Primary,53,,,,1,Republican,,2022-09-06,275188,260277,0,14911,published,2022-09-06,False,351,True,0,True,True,True,True,True,True,True,True,False,False,0
+152337,2022,U.S. House,1st Congressional,Democratic Primary,5,58684,,,1,Democratic,,2022-09-06,84588,12054,0,606,published,2022-09-06,False,83,True,1,True,True,True,True,,True,,True,False,False,0
+154363,2022,U.S. House,1st Congressional,General Election,5,58684,,,1,,,2022-11-08,263651,7252,0,378,published,2022-11-08,False,83,True,2,True,True,True,True,,True,,True,True,True,0
+152338,2022,U.S. House,1st Congressional,Republican Primary,5,58684,,,1,Republican,,2022-09-06,29470,6020,0,194,published,2022-09-06,False,83,True,1,True,True,True,True,,True,,True,False,False,0
+152373,2022,U.S. House,2nd Congressional,Democratic Primary,5,58685,,,1,Democratic,,2022-09-06,77417,7362,0,216,published,2022-09-06,False,68,True,1,True,True,True,True,,True,,True,False,False,0
+154381,2022,U.S. House,2nd Congressional,General Election,5,58685,,,1,,,2022-11-08,280071,7200,0,276,published,2022-11-08,False,68,True,2,True,True,True,True,,True,,True,True,True,0
+152374,2022,U.S. House,2nd Congressional,Republican Primary,5,58685,,,1,Republican,,2022-09-06,29547,6732,0,140,published,2022-09-06,False,68,True,1,True,True,True,True,,True,,True,False,False,0
+152305,2022,U.S. House,3rd Congressional,Democratic Primary,5,58686,,,1,Democratic,,2022-09-06,73658,9185,0,283,published,2022-09-06,False,35,True,1,True,True,True,True,,True,,True,False,False,0
+154347,2022,U.S. House,3rd Congressional,General Election,5,58686,,,1,,,2022-11-08,251389,8088,0,220,published,2022-11-08,False,35,True,2,True,True,True,True,,True,,True,True,True,0
+152306,2022,U.S. House,3rd Congressional,Republican Primary,5,58686,,,1,Republican,,2022-09-06,31811,7544,0,180,published,2022-09-06,False,35,True,1,True,True,True,True,,True,,True,False,False,0
+152427,2022,U.S. House,4th Congressional,Democratic Primary,5,58687,,,1,Democratic,,2022-09-06,81312,13093,0,481,published,2022-09-06,False,35,True,1,True,True,True,True,,True,,True,False,False,0
+154410,2022,U.S. House,4th Congressional,General Election,5,58687,,,1,,,2022-11-08,291569,83290,0,6397,published,2022-11-08,False,35,True,1,True,True,True,True,,True,,True,False,False,0
+152428,2022,U.S. House,4th Congressional,Republican Primary,5,58687,,,1,Republican,,2022-09-06,30940,28392,0,1457,published,2022-09-06,False,35,True,1,True,True,True,True,,True,,True,False,False,0
+152395,2022,U.S. House,5th Congressional,Democratic Primary,5,58688,,,1,Democratic,,2022-09-06,98696,13522,0,329,published,2022-09-06,False,23,True,1,True,True,True,True,,True,,True,False,False,0
+154393,2022,U.S. House,5th Congressional,General Election,5,58688,,,1,,,2022-11-08,284881,9210,0,186,published,2022-11-08,False,23,True,2,True,True,True,True,,True,,True,True,True,0
+152396,2022,U.S. House,5th Congressional,Republican Primary,5,58688,,,1,Republican,,2022-09-06,22146,5801,0,161,published,2022-09-06,False,23,True,1,True,True,True,True,,True,,True,False,False,0
+152361,2022,U.S. House,6th Congressional,Democratic Primary,5,58689,,,1,Democratic,,2022-09-06,98352,12895,0,597,published,2022-09-06,False,39,True,1,True,True,True,True,,True,,True,False,False,0
+154375,2022,U.S. House,6th Congressional,General Election,5,58689,,,1,,,2022-11-08,323032,7951,0,197,published,2022-11-08,False,39,True,3,True,True,True,True,,True,,True,True,True,0
+152362,2022,U.S. House,6th Congressional,Republican Primary,5,58689,,,1,Republican,,2022-09-06,38647,8904,0,240,published,2022-09-06,False,39,True,1,True,True,True,True,,True,,True,False,False,0
+152497,2022,U.S. House,7th Congressional,Democratic Primary,5,58690,,,1,Democratic,,2022-09-06,81312,11192,0,893,published,2022-09-06,False,7,True,1,True,True,True,True,,True,,True,False,False,0
+154446,2022,U.S. House,7th Congressional,General Election,5,58690,,,1,,,2022-11-08,189830,10319,0,557,published,2022-11-08,False,7,True,2,True,True,True,True,,True,,True,True,True,0
+152498,2022,U.S. House,7th Congressional,Republican Primary,5,58690,,,1,Republican,,2022-09-06,6863,2092,0,114,published,2022-09-06,False,7,True,1,True,True,True,True,,True,,True,False,False,0
+152289,2022,U.S. House,8th Congressional,Democratic Primary,5,58691,,,1,Democratic,,2022-09-06,89845,15939,0,715,published,2022-09-06,False,21,True,1,True,True,True,True,,True,,True,False,False,0
+154339,2022,U.S. House,8th Congressional,General Election,5,58691,,,1,,,2022-11-08,284583,12019,0,451,published,2022-11-08,False,21,True,2,True,True,True,True,,True,,True,True,True,0
+152290,2022,U.S. House,8th Congressional,Republican Primary,5,58691,,,1,Republican,,2022-09-06,32008,5734,0,124,published,2022-09-06,False,21,True,2,True,True,True,True,,True,,True,True,True,0
+152323,2022,U.S. House,9th Congressional,Democratic Primary,5,58692,,,1,Democratic,,2022-09-06,92046,10288,0,228,published,2022-09-06,False,49,True,1,True,True,True,True,,True,,True,False,False,0
+154356,2022,U.S. House,9th Congressional,General Election,5,58692,,,1,,,2022-11-08,342455,8135,0,150,published,2022-11-08,False,49,True,2,True,True,True,True,,True,,True,True,True,0
+152324,2022,U.S. House,9th Congressional,Republican Primary,5,58692,,,1,Republican,,2022-09-06,53756,6257,0,113,published,2022-09-06,False,49,True,2,True,True,True,True,,True,,True,True,True,0
+160657,2024,President,Statewide,Democratic Primary,1,,,,1,Democratic,,2024-03-05,662609,8930,60236,10135,published,2024-03-05,False,351,True,4,True,True,True,True,True,True,,True,True,False,0
+165300,2024,President,Statewide,General Election,1,,,,1,,,2024-11-05,3512930,39262,0,19737,published,2024-11-05,False,351,True,8,True,True,True,True,True,True,True,True,True,True,0
+160659,2024,President,Statewide,Republican Primary,1,,,,1,Republican,,2024-03-05,576250,2148,5717,1674,published,2024-03-05,False,351,True,7,True,True,True,True,True,True,,True,True,True,0
+163580,2024,U.S. House,1st Congressional,Democratic Primary,5,58684,,,1,Democratic,,2024-09-03,60638,3746,0,528,published,2024-09-03,False,83,True,1,True,True,True,True,,True,,True,False,False,0
+165323,2024,U.S. House,1st Congressional,General Election,5,58684,,,1,,,2024-11-05,385005,26947,0,1181,published,2024-11-05,False,83,True,2,True,True,True,True,,True,,True,True,True,0
+163582,2024,U.S. House,1st Congressional,Republican Primary,5,58684,,,1,Republican,,2024-09-03,24017,22361,0,1656,published,2024-09-03,False,83,True,0,True,True,True,True,,True,,True,False,False,0
+163640,2024,U.S. House,2nd Congressional,Democratic Primary,5,58685,,,1,Democratic,,2024-09-03,58618,2050,0,225,published,2024-09-03,False,68,True,1,True,True,True,True,,True,,True,False,False,0
+165343,2024,U.S. House,2nd Congressional,General Election,5,58685,,,1,,,2024-11-05,389337,23009,0,822,published,2024-11-05,False,68,True,2,True,True,True,True,,True,,True,True,True,0
+163642,2024,U.S. House,2nd Congressional,Republican Primary,5,58685,,,1,Republican,,2024-09-03,23932,22285,0,1647,published,2024-09-03,False,68,True,0,True,True,True,True,,True,,True,False,False,0
+163535,2024,U.S. House,3rd Congressional,Democratic Primary,5,58686,,,1,Democratic,,2024-09-03,59703,4734,0,357,published,2024-09-03,False,35,True,1,True,True,True,True,,True,,True,False,False,0
+165309,2024,U.S. House,3rd Congressional,General Election,5,58686,,,1,,,2024-11-05,362678,91119,0,6861,published,2024-11-05,False,35,True,1,True,True,True,True,,True,,True,False,False,0
+163537,2024,U.S. House,3rd Congressional,Republican Primary,5,58686,,,1,Republican,,2024-09-03,23220,21084,0,2136,published,2024-09-03,False,35,True,0,True,True,True,True,,True,,True,False,False,0
+163730,2024,U.S. House,4th Congressional,Democratic Primary,5,58687,,,1,Democratic,,2024-09-03,72676,7696,0,742,published,2024-09-03,False,35,True,1,True,True,True,True,,True,,True,False,False,0
+165373,2024,U.S. House,4th Congressional,General Election,5,58687,,,1,,,2024-11-05,411578,113853,0,7279,published,2024-11-05,False,35,True,2,True,True,True,True,,True,,True,False,False,0
+163732,2024,U.S. House,4th Congressional,Republican Primary,5,58687,,,1,Republican,,2024-09-03,25151,23534,0,1617,published,2024-09-03,False,35,True,0,True,True,True,True,,True,,True,False,False,0
+163673,2024,U.S. House,5th Congressional,Democratic Primary,5,58688,,,1,Democratic,,2024-09-03,84514,7094,0,614,published,2024-09-03,False,23,True,1,True,True,True,True,,True,,True,False,False,0
+165353,2024,U.S. House,5th Congressional,General Election,5,58688,,,1,,,2024-11-05,379701,87811,0,5201,published,2024-11-05,False,23,True,1,True,True,True,True,,True,,True,False,False,0
+163675,2024,U.S. House,5th Congressional,Republican Primary,5,58688,,,1,Republican,,2024-09-03,16849,15612,0,1237,published,2024-09-03,False,23,True,0,True,True,True,True,,True,,True,False,False,0
+163619,2024,U.S. House,6th Congressional,Democratic Primary,5,58689,,,1,Democratic,,2024-09-03,68278,4898,0,394,published,2024-09-03,False,39,True,1,True,True,True,True,,True,,True,False,False,0
+165336,2024,U.S. House,6th Congressional,General Election,5,58689,,,1,,,2024-11-05,438573,110196,0,7191,published,2024-11-05,False,39,True,1,True,True,True,True,,True,,True,False,False,0
+163621,2024,U.S. House,6th Congressional,Republican Primary,5,58689,,,1,Republican,,2024-09-03,28750,26681,0,2069,published,2024-09-03,False,39,True,0,True,True,True,True,,True,,True,False,False,0
+163856,2024,U.S. House,7th Congressional,Democratic Primary,5,58690,,,1,Democratic,,2024-09-03,64646,6454,0,1020,published,2024-09-03,False,7,True,1,True,True,True,True,,True,,True,False,False,0
+165413,2024,U.S. House,7th Congressional,General Election,5,58690,,,1,,,2024-11-05,283194,44193,0,6907,published,2024-11-05,False,7,True,1,True,True,True,True,,True,,True,False,False,0
+163858,2024,U.S. House,7th Congressional,Republican Primary,5,58690,,,1,Republican,,2024-09-03,5712,4656,0,1056,published,2024-09-03,False,7,True,0,True,True,True,True,,True,,True,False,False,0
+163514,2024,U.S. House,8th Congressional,Democratic Primary,5,58691,,,1,Democratic,,2024-09-03,74245,8623,0,861,published,2024-09-03,False,21,True,1,True,True,True,True,,True,,True,False,False,0
+165302,2024,U.S. House,8th Congressional,General Election,5,58691,,,1,,,2024-11-05,397767,20937,0,760,published,2024-11-05,False,21,True,2,True,True,True,True,,True,,True,True,True,0
+163516,2024,U.S. House,8th Congressional,Republican Primary,5,58691,,,1,Republican,,2024-09-03,25189,2750,0,127,published,2024-09-03,False,21,True,3,True,True,True,True,,True,,True,True,True,0
+163559,2024,U.S. House,9th Congressional,Democratic Primary,5,58692,,,1,Democratic,,2024-09-03,76521,4432,0,275,published,2024-09-03,False,49,True,1,True,True,True,True,,True,,True,False,False,0
+165316,2024,U.S. House,9th Congressional,General Election,5,58692,,,1,,,2024-11-05,465097,18702,0,642,published,2024-11-05,False,49,True,2,True,True,True,True,,True,,True,True,True,0
+163561,2024,U.S. House,9th Congressional,Republican Primary,5,58692,,,1,Republican,,2024-09-03,45143,7706,0,549,published,2024-09-03,False,49,True,1,True,True,True,True,,True,,True,False,False,0
+163520,2024,U.S. Senate,Statewide,Democratic Primary,6,,,,1,Democratic,,2024-09-03,619839,49052,0,8078,published,2024-09-03,False,351,True,1,True,True,True,True,True,True,,True,False,False,0
+165304,2024,U.S. Senate,Statewide,General Election,6,,,,1,,,2024-11-05,3512930,99601,0,6221,published,2024-11-05,False,351,True,2,True,True,True,True,True,True,True,True,True,True,0
+163522,2024,U.S. Senate,Statewide,Republican Primary,6,,,,1,Republican,,2024-09-03,217963,5952,0,924,published,2024-09-03,False,351,True,3,True,True,True,True,True,True,,True,True,True,0
+172881,2026,Attorney General,Statewide,Democratic Primary,12,,,,1,Democratic,,2026-09-01,913768,165675,0,5222,published,2026-09-01,False,351,True,1,True,True,True,True,True,True,True,True,False,False,0
+173520,2026,Attorney General,Statewide,General Election,12,,,,1,,,2026-11-03,2749609,80688,0,2420,published,2026-11-03,False,351,True,2,True,True,True,True,True,True,True,True,True,True,0
+172882,2026,Attorney General,Statewide,Republican Primary,12,,,,1,Republican,,2026-09-01,260781,44532,0,1317,published,2026-09-01,False,351,True,1,True,True,True,True,True,True,True,True,False,False,0
+172883,2026,Auditor,Statewide,Democratic Primary,90,,,,1,Democratic,,2026-09-01,913768,186382,0,3299,published,2026-09-01,False,351,True,1,True,True,True,True,True,True,True,True,False,False,0
+173521,2026,Auditor,Statewide,General Election,90,,,,1,,,2026-11-03,2749609,299692,0,10101,published,2026-11-03,False,351,True,2,True,True,True,True,True,True,True,True,True,True,0
+172884,2026,Auditor,Statewide,Republican Primary,90,,,,1,Republican,,2026-09-01,260781,251415,0,9366,published,2026-09-01,False,351,True,0,True,True,True,True,True,True,True,True,False,False,0
+172893,2026,Governor,Statewide,Democratic Primary,3,,,,1,Democratic,,2026-09-01,913768,133160,0,12897,published,2026-09-01,False,351,True,1,True,True,True,True,True,True,True,True,False,False,0
+173526,2026,Governor,Statewide,General Election,3,,,,1,,,2026-11-03,2749609,35498,0,2496,published,2026-11-03,False,351,True,3,True,True,True,True,True,True,True,True,True,True,0
+172894,2026,Governor,Statewide,Republican Primary,3,,,,1,Republican,,2026-09-01,260781,3250,0,612,published,2026-09-01,False,351,True,2,True,True,True,True,True,True,True,True,True,True,0
+172895,2026,Lieutenant Governor,Statewide,Democratic Primary,4,,,,1,Democratic,,2026-09-01,913768,162222,0,5984,published,2026-09-01,False,351,True,1,True,True,True,True,True,True,True,True,False,False,0
+172896,2026,Lieutenant Governor,Statewide,Republican Primary,4,,,,1,Republican,,2026-09-01,260781,47610,0,3208,published,2026-09-01,False,351,True,2,True,True,True,True,True,True,True,True,True,False,0
+172903,2026,Secretary of the Commonwealth,Statewide,Democratic Primary,45,,,,1,Democratic,,2026-09-01,913768,139354,0,3418,published,2026-09-01,False,351,True,1,True,True,True,True,True,True,True,True,False,False,0
+173530,2026,Secretary of the Commonwealth,Statewide,General Election,45,,,,1,,,2026-11-03,2749609,88762,0,2520,published,2026-11-03,False,351,True,2,True,True,True,True,True,True,True,True,True,True,0
+172904,2026,Secretary of the Commonwealth,Statewide,Republican Primary,45,,,,1,Republican,,2026-09-01,260781,227400,0,12051,published,2026-09-01,False,351,True,1,True,True,True,True,True,True,True,True,False,False,0
+172909,2026,Treasurer,Statewide,Democratic Primary,53,,,,1,Democratic,,2026-09-01,913768,177115,0,3526,published,2026-09-01,False,351,True,1,True,True,True,True,True,True,True,True,False,False,0
+173533,2026,Treasurer,Statewide,General Election,53,,,,1,,,2026-11-03,2749609,115871,0,2713,published,2026-11-03,False,351,True,2,True,True,True,True,True,True,True,True,True,True,0
+172910,2026,Treasurer,Statewide,Republican Primary,53,,,,1,Republican,,2026-09-01,260781,56230,0,1154,published,2026-09-01,False,351,True,1,True,True,True,True,True,True,True,True,False,False,0
+172949,2026,U.S. House,1st Congressional,Democratic Primary,5,58684,,,1,Democratic,,2026-09-01,94143,1602,0,126,published,2026-09-01,False,83,True,2,True,True,True,True,,True,,True,True,True,0
+173553,2026,U.S. House,1st Congressional,General Election,5,58684,,,1,,,2026-11-03,298452,20831,0,2225,published,2026-11-03,False,83,True,2,True,True,True,True,,True,,True,True,True,0
+172950,2026,U.S. House,1st Congressional,Republican Primary,5,58684,,,1,Republican,,2026-09-01,32026,30426,0,1600,published,2026-09-01,False,83,True,0,True,True,True,True,,True,,True,False,False,0
+172985,2026,U.S. House,2nd Congressional,Democratic Primary,5,58685,,,1,Democratic,,2026-09-01,91077,9940,0,324,published,2026-09-01,False,68,True,1,True,True,True,True,,True,,True,False,False,0
+173571,2026,U.S. House,2nd Congressional,General Election,5,58685,,,1,,,2026-11-03,308954,69200,0,5409,published,2026-11-03,False,68,True,1,True,True,True,True,,True,,True,False,False,0
+172986,2026,U.S. House,2nd Congressional,Republican Primary,5,58685,,,1,Republican,,2026-09-01,28557,27365,0,1192,published,2026-09-01,False,68,True,0,True,True,True,True,,True,,True,False,False,0
+172917,2026,U.S. House,3rd Congressional,Democratic Primary,5,58686,,,1,Democratic,,2026-09-01,81572,11375,0,527,published,2026-09-01,False,35,True,1,True,True,True,True,,True,,True,False,False,0
+173537,2026,U.S. House,3rd Congressional,General Election,5,58686,,,1,,,2026-11-03,277551,9642,0,308,published,2026-11-03,False,35,True,3,True,True,True,True,,True,,True,True,True,0
+172918,2026,U.S. House,3rd Congressional,Republican Primary,5,58686,,,1,Republican,,2026-09-01,27958,5672,0,218,published,2026-09-01,False,35,True,1,True,True,True,True,,True,,True,False,False,0
+173039,2026,U.S. House,4th Congressional,Democratic Primary,5,58687,,,1,Democratic,,2026-09-01,95770,4150,0,144,published,2026-09-01,False,35,True,2,True,True,True,True,,True,,True,True,True,0
+173600,2026,U.S. House,4th Congressional,General Election,5,58687,,,1,,,2026-11-03,318433,15217,0,1243,published,2026-11-03,False,35,True,2,True,True,True,True,,True,,True,True,True,0
+173040,2026,U.S. House,4th Congressional,Republican Primary,5,58687,,,1,Republican,,2026-09-01,29391,7361,0,125,published,2026-09-01,False,35,True,1,True,True,True,True,,True,,True,False,False,0
+173005,2026,U.S. House,5th Congressional,Democratic Primary,5,58688,,,1,Democratic,,2026-09-01,123129,6577,0,171,published,2026-09-01,False,23,True,3,True,True,True,True,,True,,True,True,True,0
+173582,2026,U.S. House,5th Congressional,General Election,5,58688,,,1,,,2026-11-03,303429,64352,0,5309,published,2026-11-03,False,23,True,1,True,True,True,True,,True,,True,False,False,0
+173006,2026,U.S. House,5th Congressional,Republican Primary,5,58688,,,1,Republican,,2026-09-01,19532,18541,0,978,published,2026-09-01,False,23,True,1,True,True,True,True,,True,,True,False,False,0
+172973,2026,U.S. House,6th Congressional,Democratic Primary,5,58689,,,1,Democratic,,2026-09-01,121551,4643,0,156,published,2026-09-01,False,39,True,6,True,True,True,True,,True,,True,True,True,0
+173565,2026,U.S. House,6th Congressional,General Election,5,58689,,,1,,,2026-11-03,346482,12864,0,452,published,2026-11-03,False,39,True,2,True,True,True,True,,True,,True,True,True,0
+172974,2026,U.S. House,6th Congressional,Republican Primary,5,58689,,,1,Republican,,2026-09-01,37940,8604,0,225,published,2026-09-01,False,39,True,1,True,True,True,True,,True,,True,False,False,0
+173113,2026,U.S. House,7th Congressional,Democratic Primary,5,58690,,,1,Democratic,,2026-09-01,87017,11743,0,1174,published,2026-09-01,False,7,True,1,True,True,True,True,,True,,True,False,False,0
+173639,2026,U.S. House,7th Congressional,General Election,5,58690,,,1,,,2026-11-03,219032,27938,0,5245,published,2026-11-03,False,7,True,1,True,True,True,True,,True,,True,False,False,0
+173114,2026,U.S. House,7th Congressional,Republican Primary,5,58690,,,1,Republican,,2026-09-01,6164,5314,0,850,published,2026-09-01,False,7,True,0,True,True,True,True,,True,,True,False,False,0
+172899,2026,U.S. House,8th Congressional,Democratic Primary,5,58691,,,1,Democratic,,2026-09-01,108557,4608,0,180,published,2026-09-01,False,21,True,2,True,True,True,True,,True,,True,True,True,0
+173528,2026,U.S. House,8th Congressional,General Election,5,58691,,,1,,,2026-11-03,306353,12899,0,734,published,2026-11-03,False,21,True,3,True,True,True,True,,True,,True,True,True,0
+172900,2026,U.S. House,8th Congressional,Republican Primary,5,58691,,,1,Republican,,2026-09-01,27491,6917,0,212,published,2026-09-01,False,21,True,1,True,True,True,True,,True,,True,False,False,0
+172935,2026,U.S. House,9th Congressional,Democratic Primary,5,58692,,,1,Democratic,,2026-09-01,110952,5338,0,96,published,2026-09-01,False,49,True,2,True,True,True,True,,True,,True,True,True,0
+173546,2026,U.S. House,9th Congressional,General Election,5,58692,,,1,,,2026-11-03,370923,12737,0,315,published,2026-11-03,False,49,True,2,True,True,True,True,,True,,True,True,True,0
+172936,2026,U.S. House,9th Congressional,Republican Primary,5,58692,,,1,Republican,,2026-09-01,51722,11340,0,278,published,2026-09-01,False,49,True,1,True,True,True,True,,True,,True,False,False,0
+172905,2026,U.S. Senate,Statewide,Democratic Primary,6,,,,1,Democratic,,2026-09-01,913768,16717,0,2225,published,2026-09-01,False,351,True,2,True,True,True,True,True,True,True,True,True,True,0
+173531,2026,U.S. Senate,Statewide,General Election,6,,,,1,,,2026-11-03,2749609,51371,0,3811,published,2026-11-03,False,351,True,4,True,True,True,True,True,True,True,True,True,True,0
+172906,2026,U.S. Senate,Statewide,Republican Primary,6,,,,1,Republican,,2026-09-01,260781,37276,0,1555,published,2026-09-01,False,351,True,1,True,True,True,True,True,True,True,True,False,False,0

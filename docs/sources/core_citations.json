@@ -1,0 +1,79 @@
+[
+  {
+    "id": "pd43_electionstats",
+    "authors_mla": "Massachusetts, Secretary of the Commonwealth, Elections Division.",
+    "title": "PD43+: Massachusetts Election Statistics",
+    "publisher": "Secretary of the Commonwealth of Massachusetts",
+    "date": "2000-2026 returns",
+    "url": "https://electionstats.state.ma.us",
+    "access_date": "2026-12-10",
+    "used_for": "Candidate returns (580 elections) and ballot questions (922), municipal and precinct level",
+    "mla9": "Massachusetts, Secretary of the Commonwealth, Elections Division. PD43+: Massachusetts Election Statistics. Secretary of the Commonwealth of Massachusetts, electionstats.state.ma.us. Accessed 10 Dec. 2026."
+  },
+  {
+    "id": "sos_ballot_measures",
+    "authors_mla": "Massachusetts, Secretary of the Commonwealth, Elections Division.",
+    "title": "Massachusetts Statewide Ballot Measures: 1919-2022",
+    "publisher": "Secretary of the Commonwealth of Massachusetts",
+    "url": "https://www.sec.state.ma.us/divisions/elections/research-and-statistics/statewide-ballot-questions-1919-2022.htm",
+    "access_date": "2026-12-10",
+    "mla9": "Massachusetts, Secretary of the Commonwealth, Elections Division. \"Massachusetts Statewide Ballot Measures: 1919-2022.\" Secretary of the Commonwealth of Massachusetts, www.sec.state.ma.us/divisions/elections/research-and-statistics/statewide-ballot-questions-1919-2022.htm. Accessed 10 Dec. 2026."
+  },
+  {
+    "id": "sos_ifv",
+    "authors_mla": "Massachusetts, Secretary of the Commonwealth.",
+    "title": "Information for Voters (2000-2020 editions)",
+    "publisher": "Secretary of the Commonwealth of Massachusetts",
+    "url": "https://web.archive.org/web/*/sec.state.ma.us/ele/elepdf/IFV*",
+    "access_date": "2026-12-10",
+    "mla9": "Massachusetts, Secretary of the Commonwealth. Information for Voters. Secretary of the Commonwealth of Massachusetts, 2000-2020. Internet Archive, web.archive.org/web/*/sec.state.ma.us/ele/elepdf/IFV*. Accessed 10 Dec. 2026."
+  },
+  {
+    "id": "massgis_towns",
+    "authors_mla": "MassGIS (Bureau of Geographic Information).",
+    "title": "MassGIS Data: Municipalities",
+    "publisher": "Commonwealth of Massachusetts, Executive Office of Technology Services and Security",
+    "url": "https://www.mass.gov/info-details/massgis-data-municipalities",
+    "download": "https://s3.us-east-1.amazonaws.com/download.massgis.digital.mass.gov/shapefiles/state/townssurvey_shp.zip",
+    "access_date": "2026-12-10",
+    "mla9": "MassGIS (Bureau of Geographic Information). \"MassGIS Data: Municipalities.\" Mass.gov, Commonwealth of Massachusetts, www.mass.gov/info-details/massgis-data-municipalities. Accessed 10 Dec. 2026."
+  },
+  {
+    "id": "massgis_wards_precincts",
+    "authors_mla": "MassGIS (Bureau of Geographic Information).",
+    "title": "MassGIS Data: 2022 Wards and Precincts (and 2012 edition)",
+    "publisher": "Commonwealth of Massachusetts",
+    "url": "https://www.mass.gov/info-details/massgis-data-2022-wards-and-precincts",
+    "download": "https://s3.us-east-1.amazonaws.com/download.massgis.digital.mass.gov/shapefiles/state/wardsprecincts2022_poly.zip",
+    "access_date": "2026-12-10",
+    "mla9": "MassGIS (Bureau of Geographic Information). \"MassGIS Data: 2022 Wards and Precincts.\" Mass.gov, Commonwealth of Massachusetts, www.mass.gov/info-details/massgis-data-2022-wards-and-precincts. Accessed 10 Dec. 2026."
+  },
+  {
+    "id": "tiger",
+    "authors_mla": "United States, Census Bureau.",
+    "title": "TIGER/Line Shapefiles (county subdivisions, voting districts, NECTAs, congressional districts)",
+    "publisher": "U.S. Department of Commerce",
+    "date": "2010-2024",
+    "url": "https://www2.census.gov/geo/tiger/",
+    "access_date": "2026-12-10",
+    "mla9": "United States, Census Bureau. TIGER/Line Shapefiles. U.S. Department of Commerce, 2010-2024, www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html. Accessed 10 Dec. 2026."
+  },
+  {
+    "id": "gazetteer",
+    "authors_mla": "United States, Census Bureau.",
+    "title": "Gazetteer Files: County Subdivisions",
+    "date": "2010, 2020, 2024",
+    "url": "https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.html",
+    "access_date": "2026-12-10",
+    "mla9": "United States, Census Bureau. \"Gazetteer Files.\" U.S. Department of Commerce, 2010-2024, www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.html. Accessed 10 Dec. 2026."
+  },
+  {
+    "id": "omb_delineations",
+    "authors_mla": "United States, Census Bureau.",
+    "title": "Core Based Statistical Areas (CBSAs), Metropolitan Divisions, and Combined Statistical Areas (CSAs): Delineation Files",
+    "date": "2013, 2020, 2023",
+    "url": "https://www.census.gov/geographies/reference-files/time-series/demo/metro-micro/delineation-files.html",
+    "access_date": "2026-12-10",
+    "mla9": "United States, Census Bureau. \"Delineation Files: Core Based Statistical Areas (CBSAs), Metropolitan Divisions, and Combined Statistical Areas (CSAs).\" U.S. Department of Commerce, July 2023, www.census.gov/geographies/reference-files/time-series/demo/metro-micro/delineation-files.html. Accessed 10 Dec. 2026."
+  }
+]

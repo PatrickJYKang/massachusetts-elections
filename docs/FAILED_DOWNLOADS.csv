@@ -1,0 +1,8 @@
+source,url,status,retrieved_utc
+boundaries/omb_delineations,https://www2.census.gov/programs-surveys/metro-micro/geographies/reference-files/2020/delineation-files/list3_2020.xls,FAILED too small (246 bytes),2026-12-10T16:58:33+00:00
+boundaries/omb_delineations,https://www2.census.gov/programs-surveys/metro-micro/geographies/reference-files/2020/delineation-files/list4_2020.xls,FAILED too small (246 bytes),2026-12-10T16:58:49+00:00
+boundaries/omb_delineations,https://www2.census.gov/programs-surveys/metro-micro/geographies/reference-files/2013/delineation-files/list3.xls,FAILED too small (246 bytes),2026-12-10T16:59:05+00:00
+medsl,https://raw.githubusercontent.com/MEDSL/2020-elections-official/ad22f37e3f1e3355f078ba5a1efce6c221333ef1/2020-precincts-codebook.md,FAILED HTTP 404,2026-12-10T17:10:43+00:00
+sos_ballot_measures,https://www.sec.state.ma.us/divisions/elections/research-and-statistics/information-for-voters-2026.htm,FAILED HTTP 403,2026-12-10T17:13:24+00:00
+sos_ballot_measures,https://www.sec.state.ma.us/divisions/elections/research-and-statistics/2026-ballot-questions.htm,FAILED HTTP 403,2026-12-10T17:13:40+00:00
+sos_ballot_measures/wayback,https://web.archive.org/ (IFV_2016 snapshot),"FAILED truncated snapshot (1048576 bytes, 0 readable pages) - deleted",2026-12-10T17:22:55+00:00

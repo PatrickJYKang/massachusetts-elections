@@ -1,0 +1,31 @@
+.DS_Store
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+/output/
+
+# Original downloads include respondent-level surveys. Publish only the source log.
+/data/raw/*
+!/data/raw/_manifest.csv
+
+# Track the aggregate input snapshot needed by scripts/analyze.py.
+/data/processed/**/*
+!/data/processed/**/
+!/data/processed/ballot_questions/ballot_questions_index.parquet
+!/data/processed/ballot_questions/ballot_questions_municipal_wide.parquet
+!/data/processed/census/acs5_municipal.parquet
+!/data/processed/census/dec2000_sf3_municipal.parquet
+!/data/processed/census/decennial_municipal.parquet
+!/data/processed/census/pep_municipal_annual.parquet
+!/data/processed/elections/elections_index.parquet
+!/data/processed/elections/returns_municipal_long.parquet
+!/data/processed/elections/returns_precinct_long.parquet
+!/data/processed/geography/ma_municipalities.geojson
+!/data/processed/registration_turnout/enrollment_town.parquet
+!/data/processed/registration_turnout/turnout_statewide.parquet
+!/data/processed/registration_turnout/turnout_town.parquet
+!/data/processed/registration_turnout/turnout_town_party.parquet
+!/data/processed/voteview/ma_members.parquet

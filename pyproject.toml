@@ -1,0 +1,19 @@
+[project]
+name = "ma-elections-data"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.12"
+dependencies = [
+    "access-parser>=0.0.6",
+    "geopandas>=1.2.1",
+    "lxml>=6.2.1",
+    "openpyxl>=3.1.5",
+    "pandas>=3.1.2",
+    "pdfplumber>=0.11.11",
+    "pyarrow>=26.0.1",
+    "pyogrio>=0.13.0",
+    "requests>=2.34.2",
+    "shapely>=2.2.0",
+    "tqdm>=4.70.1",
+    "xlrd>=2.0.2",
+]

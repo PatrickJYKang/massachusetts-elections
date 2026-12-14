@@ -1,0 +1,16 @@
+period,selection,n,distance,mean_turnout
+early,all,4,16.6076509,591264.25
+early,contested,2,7.51539153,846814
+early,no statewide contest,2,25.6999103,335714.5
+early,presidential November,2,25.6999103,335714.5
+early,gubernatorial November,2,7.51539153,846814
+late,all,4,5.53352927,934675.25
+late,contested,3,5.11358286,1039620.67
+late,no statewide contest,1,6.79336851,619839
+late,presidential November,2,5.48785717,1023853.5
+late,gubernatorial November,2,5.57920137,845497
+middle,all,6,14.2501132,490758.333
+middle,contested,4,11.1331955,562760
+middle,no statewide contest,2,20.4839486,346755
+middle,presidential November,3,18.2086233,399899
+middle,gubernatorial November,3,10.2916031,581617.667

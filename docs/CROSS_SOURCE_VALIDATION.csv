@@ -1,0 +1,27 @@
+year,office,stage,pd43_candidate,medsl_candidate,pd43_votes,medsl_votes,towns_compared,towns_differing,max_abs_town_diff,status
+2016,President,General Election,Clinton/ Kaine,Hillary Clinton,1995196.0,1995196,351,0,0.0,match
+2016,President,General Election,Trump/ Pence,Donald Trump,1090893.0,1090893,351,0,0.0,match
+2020,President,General Election,Biden/ Harris,JOSEPH R BIDEN,2382202.0,2382202,351,0,0.0,match
+2020,President,General Election,Trump/ Pence,DONALD J TRUMP,1167202.0,1167202,351,0,0.0,match
+2024,President,General Election,Harris/ Walz,KAMALA D HARRIS,2126518.0,2126518,351,0,0.0,match
+2024,President,General Election,Trump/ Vance,DONALD J TRUMP,1251303.0,1251303,351,0,0.0,match
+2018,U.S. Senate,General Election,Elizabeth A. Warren,ELIZABETH A WARREN,1633371.0,1633371,351,0,0.0,match
+2018,U.S. Senate,General Election,Geoff Diehl,GEOFF DIEHL,979210.0,979210,351,0,0.0,match
+2020,U.S. Senate,General Election,Edward J. Markey,EDWARD J MARKEY,2357809.0,2357809,351,0,0.0,match
+2020,U.S. Senate,General Election,Kevin J. O'Connor,KEVIN J O'CONNOR,1177765.0,1177765,351,0,0.0,match
+2024,U.S. Senate,General Election,Elizabeth Ann Warren,ELIZABETH ANN WARREN,2041668.0,2041668,351,0,0.0,match
+2024,U.S. Senate,General Election,John Deaton,JOHN DEATON,1365440.0,1365440,351,0,0.0,match
+2018,Governor,General Election,Baker and Polito,BAKER AND POLITO,1781341.0,1781341,351,0,0.0,match
+2018,Governor,General Election,Gonzalez and Palfrey,GONZALEZ AND PALFREY,885770.0,885770,351,0,0.0,match
+2022,Governor,General Election,Maura Healey,HEALEY,1584403.0,1584403,351,0,0.0,match
+2022,Governor,General Election,Geoff Diehl,DIEHL,859343.0,859343,351,0,0.0,match
+2016,President,Democratic Primary,Hillary Clinton,HILLARY CLINTON,606822.0,606822,351,0,0.0,match
+2016,President,Democratic Primary,Bernie Sanders,BERNIE SANDERS,589803.0,589803,351,0,0.0,match
+2016,President,Republican Primary,Donald J. Trump,DONALD J TRUMP,312425.0,312425,351,0,0.0,match
+2016,President,Republican Primary,John R. Kasich,JOHN R KASICH,114434.0,114434,351,0,0.0,match
+2018,Governor,Democratic Primary,Jay M. Gonzalez,JAY M GONZALEZ,348353.0,347836,351,4,140.0,differs
+2018,Governor,Democratic Primary,Bob Massie,BOB MASSIE,192375.0,191774,351,7,204.0,differs
+2018,Lieutenant Governor,Democratic Primary,Quentin Palfrey,QUENTIN PALFREY,307115.0,305525,351,8,273.0,differs
+2018,Lieutenant Governor,Democratic Primary,Jimmy Tingle,JIMMY TINGLE,214204.0,213148,351,9,253.0,differs
+2018,Secretary of the Commonwealth,Democratic Primary,William Francis Galvin,WILLIAM FRANCIS GALVIN,435244.0,434024,351,3,651.0,differs
+2018,Secretary of the Commonwealth,Democratic Primary,Josh Zakim,JOSH ZAKIM,208977.0,207971,351,10,263.0,differs

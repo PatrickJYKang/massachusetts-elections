@@ -1,0 +1,591 @@
+election_id,choice,votes,named_pct,stage,date,office,district,year,withdrawn_flag,field5,field10
+98836,Al Gore,341586,61.4172209,Democratic Primary,2000-03-07,President,Statewide,2000,False,2,2
+98836,Bill Bradley,212452,38.1989057,Democratic Primary,2000-03-07,President,Statewide,2000,False,2,2
+98836,"Lyndon H. LaRouche, Jr.",2135,0.383873363,Democratic Primary,2000-03-07,President,Statewide,2000,False,2,2
+98917,Alan Keyes,12656,2.52516486,Republican Primary,2000-03-07,President,Statewide,2000,False,2,2
+98917,Gary Bauer,1094,0.218278315,Republican Primary,2000-03-07,President,Statewide,2000,False,2,2
+98917,George W. Bush,159826,31.8889853,Republican Primary,2000-03-07,President,Statewide,2000,False,2,2
+98917,John McCain,325944,65.0333702,Republican Primary,2000-03-07,President,Statewide,2000,False,2,2
+98917,Orrin Hatch,261,0.0520755395,Republican Primary,2000-03-07,President,Statewide,2000,False,2,2
+98917,Steve Forbes,1414,0.28212572,Republican Primary,2000-03-07,President,Statewide,2000,False,2,2
+99007,Edward M. Kennedy,236875,100,Democratic Primary,2000-09-19,U.S. Senate,Statewide,2000,False,1,1
+99008,"Jack E. Robinson, III",42263,100,Republican Primary,2000-09-19,U.S. Senate,Statewide,2000,False,1,1
+99011,John W. Olver,10715,100,Democratic Primary,2000-09-19,U.S. House,1st Congressional,2000,False,1,1
+99012,Peter J. Abair,3223,100,Republican Primary,2000-09-19,U.S. House,1st Congressional,2000,False,1,1
+99014,Joseph R. Fountain,3149,13.4561149,Democratic Primary,2000-09-19,U.S. House,2nd Congressional,2000,False,2,2
+99014,Richard E. Neal,20253,86.5438851,Democratic Primary,2000-09-19,U.S. House,2nd Congressional,2000,False,2,2
+99017,James P. McGovern,36705,100,Democratic Primary,2000-09-19,U.S. House,3rd Congressional,2000,False,1,1
+99020,Barney Frank,27728,100,Democratic Primary,2000-09-19,U.S. House,4th Congressional,2000,False,1,1
+99021,Martin D. Travis,5850,100,Republican Primary,2000-09-19,U.S. House,4th Congressional,2000,False,1,1
+99024,Joseph F. Osbadeston,1687,7.55350587,Democratic Primary,2000-09-19,U.S. House,5th Congressional,2000,False,3,2
+99024,Martin T. Mechan,16394,73.403779,Democratic Primary,2000-09-19,U.S. House,5th Congressional,2000,False,3,2
+99024,Thomas P. Tierney,4253,19.0427151,Democratic Primary,2000-09-19,U.S. House,5th Congressional,2000,False,3,2
+99027,John F. Tierney,24873,100,Democratic Primary,2000-09-19,U.S. House,6th Congressional,2000,False,1,1
+99028,Frederick T. Golder,2574,32.2112376,Republican Primary,2000-09-19,U.S. House,6th Congressional,2000,False,2,2
+99028,Paul McCarthy,5417,67.7887624,Republican Primary,2000-09-19,U.S. House,6th Congressional,2000,False,2,2
+99030,Edward J. Markey,26785,100,Democratic Primary,2000-09-19,U.S. House,7th Congressional,2000,False,1,1
+99033,Michael E. Capuano,14950,100,Democratic Primary,2000-09-19,U.S. House,8th Congressional,2000,False,1,1
+99036,John Joseph Moakley,19342,100,Democratic Primary,2000-09-19,U.S. House,9th Congressional,2000,False,1,1
+99037,Janet E. Jeghelian,3705,100,Republican Primary,2000-09-19,U.S. House,9th Congressional,2000,False,1,1
+99039,William D. Delahunt,29886,100,Democratic Primary,2000-09-19,U.S. House,10th Congressional,2000,False,1,1
+99040,Eric V. Bleicken,9808,100,Republican Primary,2000-09-19,U.S. House,10th Congressional,2000,False,1,1
+102526,Martha Coakley,667311,100,Democratic Primary,2006-09-19,Attorney General,Statewide,2006,False,1,1
+102527,Larry Frisoli,60589,100,Republican Primary,2006-09-19,Attorney General,Statewide,2006,False,1,1
+102528,A. Joseph DeNucci,628795,100,Democratic Primary,2006-09-19,Auditor,Statewide,2006,False,1,1
+102538,Christopher F. Gabrieli,249187,27.258606,Democratic Primary,2006-09-19,Governor,Statewide,2006,False,3,3
+102538,Deval L. Patrick,453306,49.5872162,Democratic Primary,2006-09-19,Governor,Statewide,2006,False,3,3
+102538,Thomas F. Reilly,211666,23.1541778,Democratic Primary,2006-09-19,Governor,Statewide,2006,False,3,3
+102539,Kerry M. Healey,68799,100,Republican Primary,2006-09-19,Governor,Statewide,2006,False,1,1
+102540,Andrea C. Silbert,191638,23.301776,Democratic Primary,2006-09-19,Lieutenant Governor,Statewide,2006,False,3,3
+102540,Deborah B. Goldberg,279771,34.0181027,Democratic Primary,2006-09-19,Lieutenant Governor,Statewide,2006,False,3,3
+102540,Timothy P. Murray,351009,42.6801213,Democratic Primary,2006-09-19,Lieutenant Governor,Statewide,2006,False,3,3
+102541,Reed V. Hillman,63132,100,Republican Primary,2006-09-19,Lieutenant Governor,Statewide,2006,False,1,1
+102544,William D. Delahunt,82020,100,Democratic Primary,2006-09-19,U.S. House,10th Congressional,2006,False,1,1
+102545,Jeffrey K. Beatty,13542,100,Republican Primary,2006-09-19,U.S. House,10th Congressional,2006,False,1,1
+102548,John Bonifaz,129012,16.9296644,Democratic Primary,2006-09-19,Secretary of the Commonwealth,Statewide,2006,False,2,2
+102548,William Francis Galvin,633035,83.0703356,Democratic Primary,2006-09-19,Secretary of the Commonwealth,Statewide,2006,False,2,2
+102550,Edward M. Kennedy,729137,100,Democratic Primary,2006-09-19,U.S. Senate,Statewide,2006,False,1,1
+102551,Kenneth G. Chase,35595,50.9540919,Republican Primary,2006-09-19,U.S. Senate,Statewide,2006,False,2,2
+102551,Kevin P. Scott,34262,49.0459081,Republican Primary,2006-09-19,U.S. Senate,Statewide,2006,False,2,2
+102554,Timothy P. Cahill,656594,100,Democratic Primary,2006-09-19,Treasurer,Statewide,2006,False,1,1
+102564,Martin T. Meehan,62052,100,Democratic Primary,2006-09-19,U.S. House,5th Congressional,2006,False,1,1
+102582,Barney Frank,80066,100,Democratic Primary,2006-09-19,U.S. House,4th Congressional,2006,False,1,1
+102583,Charles A. Morse,145,100,Republican Primary,2006-09-19,U.S. House,4th Congressional,2006,False,1,1
+102596,John W. Olver,63875,100,Democratic Primary,2006-09-19,U.S. House,1st Congressional,2006,False,1,1
+102608,Richard E. Neal,60953,100,Democratic Primary,2006-09-19,U.S. House,2nd Congressional,2006,False,1,1
+102626,John F. Tierney,73401,100,Democratic Primary,2006-09-19,U.S. House,6th Congressional,2006,False,1,1
+102627,Richard W. Barton,6289,100,Republican Primary,2006-09-19,U.S. House,6th Congressional,2006,False,1,1
+102664,Edward J. Markey,80901,100,Democratic Primary,2006-09-19,U.S. House,7th Congressional,2006,False,1,1
+102749,James P. McGovern,64756,100,Democratic Primary,2006-09-19,U.S. House,3rd Congressional,2006,False,1,1
+102773,Philip Dunkelbarger,22048,22.6432922,Democratic Primary,2006-09-19,U.S. House,9th Congressional,2006,False,2,2
+102773,Stephen F. Lynch,75323,77.3567078,Democratic Primary,2006-09-19,U.S. House,9th Congressional,2006,False,2,2
+102774,"Jack E. Robinson, III",4409,100,Republican Primary,2006-09-19,U.S. House,9th Congressional,2006,False,1,1
+102855,Michael E. Capuano,56482,100,Democratic Primary,2006-09-19,U.S. House,8th Congressional,2006,False,1,1
+103437,Barry R. Finegold,6999,12.5962854,Special Democratic Primary,2007-09-04,U.S. House,5th Congressional,2007,False,5,4
+103437,Eileen M. Donoghue,17385,31.2882442,Special Democratic Primary,2007-09-04,U.S. House,5th Congressional,2007,False,5,4
+103437,James B. Eldridge,8042,14.4734,Special Democratic Primary,2007-09-04,U.S. House,5th Congressional,2007,False,5,4
+103437,James R. Miceli,3297,5.93369808,Special Democratic Primary,2007-09-04,U.S. House,5th Congressional,2007,False,5,4
+103437,Jim Ogonowski,17,0.0305953495,Special Democratic Primary,2007-09-04,U.S. House,5th Congressional,2007,False,5,4
+103437,Nicola S. Tsongas,19821,35.6723778,Special Democratic Primary,2007-09-04,U.S. House,5th Congressional,2007,False,5,4
+103437,Patrick O. Murphy,3,0.00539917932,Special Democratic Primary,2007-09-04,U.S. House,5th Congressional,2007,False,5,4
+103439,Eileen M. Donoghue,12,0.0888099467,Special Republican Primary,2007-09-04,U.S. House,5th Congressional,2007,False,2,2
+103439,James R. Miceli,3,0.0222024867,Special Republican Primary,2007-09-04,U.S. House,5th Congressional,2007,False,2,2
+103439,Jim Ogonowski,12022,88.9727649,Special Republican Primary,2007-09-04,U.S. House,5th Congressional,2007,False,2,2
+103439,Nicola S. Tsongas,4,0.0296033156,Special Republican Primary,2007-09-04,U.S. House,5th Congressional,2007,False,2,2
+103439,Thomas P. Tierney,1471,10.8866193,Special Republican Primary,2007-09-04,U.S. House,5th Congressional,2007,False,2,2
+103497,William D. Delahunt,45587,100,Democratic Primary,2008-09-16,U.S. House,10th Congressional,2008,False,1,1
+103505,Edward J. O'Reilly,154395,31.075334,Democratic Primary,2008-09-16,U.S. Senate,Statewide,2008,False,2,2
+103505,John F. Kerry,342446,68.924666,Democratic Primary,2008-09-16,U.S. Senate,Statewide,2008,False,2,2
+103507,Jeffrey K. Beatty,51788,100,Republican Primary,2008-09-16,U.S. Senate,Statewide,2008,False,1,1
+103521,Nicola S. Tsongas,40248,100,Democratic Primary,2008-09-16,U.S. House,5th Congressional,2008,False,1,1
+103523,"Theodore J. Gaiero, Jr",114,100,Republican Primary,2008-09-16,U.S. House,5th Congressional,2008,False,1,1
+103553,Barney Frank,38642,100,Democratic Primary,2008-09-16,U.S. House,4th Congressional,2008,False,1,1
+103555,Earl H. Sholley,4087,100,Republican Primary,2008-09-16,U.S. House,4th Congressional,2008,False,1,1
+103573,John W. Olver,33513,79.2681773,Democratic Primary,2008-09-16,U.S. House,1st Congressional,2008,False,2,2
+103573,Robert A. Feuer,8765,20.7318227,Democratic Primary,2008-09-16,U.S. House,1st Congressional,2008,False,2,2
+103575,Nathan A. Bech,3659,100,Republican Primary,2008-09-16,U.S. House,1st Congressional,2008,False,1,1
+103589,Richard E. Neal,30017,100,Democratic Primary,2008-09-16,U.S. House,2nd Congressional,2008,False,1,1
+103613,John F. Tierney,36646,100,Democratic Primary,2008-09-16,U.S. House,6th Congressional,2008,False,1,1
+103615,"Richard A. Baker, Jr.",5160,100,Republican Primary,2008-09-16,U.S. House,6th Congressional,2008,False,1,1
+103673,Edward J. Markey,56210,100,Democratic Primary,2008-09-16,U.S. House,7th Congressional,2008,False,1,1
+103675,John Cunningham,4825,100,Republican Primary,2008-09-16,U.S. House,7th Congressional,2008,False,1,1
+103725,James P. McGovern,37041,100,Democratic Primary,2008-09-16,U.S. House,3rd Congressional,2008,False,1,1
+103781,Stephen F. Lynch,40332,100,Democratic Primary,2008-09-16,U.S. House,9th Congressional,2008,False,1,1
+103897,Michael E. Capuano,35189,100,Democratic Primary,2008-09-16,U.S. House,8th Congressional,2008,False,1,1
+104708,Alan A. Khazei,89294,13.4031605,Special Democratic Primary,2009-12-08,U.S. Senate,Statewide,2009,False,4,4
+104708,Martha Coakley,311548,46.7638123,Special Democratic Primary,2009-12-08,U.S. Senate,Statewide,2009,False,4,4
+104708,Michael E. Capuano,185157,27.7923376,Special Democratic Primary,2009-12-08,U.S. Senate,Statewide,2009,False,4,4
+104708,Stephen G. Pagliuca,80217,12.0406895,Special Democratic Primary,2009-12-08,U.S. Senate,Statewide,2009,False,4,4
+104710,"Jack E. Robinson, III",17344,10.6143781,Special Republican Primary,2009-12-08,U.S. Senate,Statewide,2009,False,2,2
+104710,Scott P. Brown,146057,89.3856219,Special Republican Primary,2009-12-08,U.S. Senate,Statewide,2009,False,2,2
+104724,Martha Coakley,352966,100,Democratic Primary,2010-09-14,Attorney General,Statewide,2010,False,1,1
+104726,Guy A. Carbone,9506,25.542091,Republican Primary,2010-09-14,Attorney General,Statewide,2010,False,2,2
+104726,James P. Mckenna,27711,74.457909,Republican Primary,2010-09-14,Attorney General,Statewide,2010,False,2,2
+104727,Guy William Glodis,125974,31.3585017,Democratic Primary,2010-09-14,Auditor,Statewide,2010,False,3,3
+104727,Mike Lake,76764,19.1087369,Democratic Primary,2010-09-14,Auditor,Statewide,2010,False,3,3
+104727,Suzanne M. Bump,198984,49.5327615,Democratic Primary,2010-09-14,Auditor,Statewide,2010,False,3,3
+104729,Kamal Jain,27017,13.2513574,Republican Primary,2010-09-14,Auditor,Statewide,2010,False,2,2
+104729,Mary Z. Connaughton,176864,86.7486426,Republican Primary,2010-09-14,Auditor,Statewide,2010,False,2,2
+104739,Deval L. Patrick,345764,99.2337143,Democratic Primary,2010-09-14,Governor,Statewide,2010,False,1,1
+104739,Timothy P. Cahill,2670,0.766285724,Democratic Primary,2010-09-14,Governor,Statewide,2010,False,1,1
+104741,Charles D. Baker,215008,99.321406,Republican Primary,2010-09-14,Governor,Statewide,2010,False,1,1
+104741,Scott D. Lively,1021,0.471643639,Republican Primary,2010-09-14,Governor,Statewide,2010,False,1,1
+104741,Timothy P. Cahill,448,0.206950392,Republican Primary,2010-09-14,Governor,Statewide,2010,False,1,1
+104742,Timothy P. Murray,348632,100,Democratic Primary,2010-09-14,Lieutenant Governor,Statewide,2010,False,1,1
+104744,Keith H. Davis,1925,0.995516298,Republican Primary,2010-09-14,Lieutenant Governor,Statewide,2010,False,1,1
+104744,Richard R. Tisei,191442,99.0044837,Republican Primary,2010-09-14,Lieutenant Governor,Statewide,2010,False,1,1
+104745,Robert A. O'Leary,28656,48.8935146,Democratic Primary,2010-09-14,U.S. House,10th Congressional,2010,False,2,2
+104745,William R. Keating,29953,51.1064854,Democratic Primary,2010-09-14,U.S. House,10th Congressional,2010,False,2,2
+104747,Jeffrey Davis Perry,31851,60.6547075,Republican Primary,2010-09-14,U.S. House,10th Congressional,2010,False,2,2
+104747,Joseph Daniel Malone,16060,30.5834857,Republican Primary,2010-09-14,U.S. House,10th Congressional,2010,False,2,2
+104747,Raymond Kasperowicz,2237,4.25997867,Republican Primary,2010-09-14,U.S. House,10th Congressional,2010,False,2,2
+104747,"Robert E. Hayden, III",2364,4.50182815,Republican Primary,2010-09-14,U.S. House,10th Congressional,2010,False,2,2
+104751,William Francis Galvin,352357,100,Democratic Primary,2010-09-14,Secretary of the Commonwealth,Statewide,2010,False,1,1
+104753,William C. Campbell,178360,100,Republican Primary,2010-09-14,Secretary of the Commonwealth,Statewide,2010,False,1,1
+104760,Stephen J. Murphy,157285,39.060424,Democratic Primary,2010-09-14,Treasurer,Statewide,2010,False,2,2
+104760,Steven Grossman,245386,60.939576,Democratic Primary,2010-09-14,Treasurer,Statewide,2010,False,2,2
+104762,Karyn E. Polito,184563,100,Republican Primary,2010-09-14,Treasurer,Statewide,2010,False,1,1
+104769,Nicola S. Tsongas,29773,100,Democratic Primary,2010-09-14,U.S. House,5th Congressional,2010,False,1,1
+104771,Jonathan A. Golnik,11384,38.6173208,Republican Primary,2010-09-14,U.S. House,5th Congressional,2010,False,4,4
+104771,Robert L. Shapiro,4351,14.7596594,Republican Primary,2010-09-14,U.S. House,5th Congressional,2010,False,4,4
+104771,Sam S. Meas,7601,25.7844567,Republican Primary,2010-09-14,U.S. House,5th Congressional,2010,False,4,4
+104771,Thomas J.M. Weaver,6143,20.838563,Republican Primary,2010-09-14,U.S. House,5th Congressional,2010,False,4,4
+104793,Barney Frank,39974,79.5296739,Democratic Primary,2010-09-14,U.S. House,4th Congressional,2010,False,2,2
+104793,Rachel E. Brown,10289,20.4703261,Democratic Primary,2010-09-14,U.S. House,4th Congressional,2010,False,2,2
+104795,Earl H. Sholley,7782,39.7466673,Republican Primary,2010-09-14,U.S. House,4th Congressional,2010,False,2,2
+104795,Sean Bielat,11797,60.2533327,Republican Primary,2010-09-14,U.S. House,4th Congressional,2010,False,2,2
+104811,John W. Olver,43363,100,Democratic Primary,2010-09-14,U.S. House,1st Congressional,2010,False,1,1
+104813,"William L. Gunn, Jr.",13354,100,Republican Primary,2010-09-14,U.S. House,1st Congressional,2010,False,1,1
+104826,Richard E. Neal,31053,100,Democratic Primary,2010-09-14,U.S. House,2nd Congressional,2010,False,1,1
+104828,Jay S. Fleitman,8403,43.8044102,Republican Primary,2010-09-14,U.S. House,2nd Congressional,2010,False,2,2
+104828,Thomas A. Wesley,10780,56.1955898,Republican Primary,2010-09-14,U.S. House,2nd Congressional,2010,False,2,2
+104847,John F. Tierney,28136,100,Democratic Primary,2010-09-14,U.S. House,6th Congressional,2010,False,1,1
+104849,Bill Hudak,20765,76.5953523,Republican Primary,2010-09-14,U.S. House,6th Congressional,2010,False,2,2
+104849,"Robert J. McCarthy, Jr.",6345,23.4046477,Republican Primary,2010-09-14,U.S. House,6th Congressional,2010,False,2,2
+104898,Edward J. Markey,35573,100,Democratic Primary,2010-09-14,U.S. House,7th Congressional,2010,False,1,1
+104900,Gerry Dembrowski,9382,56.2335171,Republican Primary,2010-09-14,U.S. House,7th Congressional,2010,False,2,2
+104900,Thomas P. Tierney,7302,43.7664829,Republican Primary,2010-09-14,U.S. House,7th Congressional,2010,False,2,2
+104940,James P. McGovern,32108,100,Democratic Primary,2010-09-14,U.S. House,3rd Congressional,2010,False,1,1
+104942,Brian J. Herr,5584,25.0955013,Republican Primary,2010-09-14,U.S. House,3rd Congressional,2010,False,5,5
+104942,Martin A. Lamb,6963,31.2929756,Republican Primary,2010-09-14,U.S. House,3rd Congressional,2010,False,5,5
+104942,Michael P. Stopa,3701,16.6329603,Republican Primary,2010-09-14,U.S. House,3rd Congressional,2010,False,5,5
+104942,Robert A. Delle,2864,12.8713316,Republican Primary,2010-09-14,U.S. House,3rd Congressional,2010,False,5,5
+104942,Robert J. Chipman,3139,14.1072311,Republican Primary,2010-09-14,U.S. House,3rd Congressional,2010,False,5,5
+104976,Macdonald K. D'alessandro,23109,35.2078128,Democratic Primary,2010-09-14,U.S. House,9th Congressional,2010,False,2,2
+104976,Stephen F. Lynch,42527,64.7921872,Democratic Primary,2010-09-14,U.S. House,9th Congressional,2010,False,2,2
+104978,Keith P. Lepor,6026,36.9988334,Republican Primary,2010-09-14,U.S. House,9th Congressional,2010,False,2,2
+104978,Vernon M. Harrison,10261,63.0011666,Republican Primary,2010-09-14,U.S. House,9th Congressional,2010,False,2,2
+105066,Michael E. Capuano,32198,100,Democratic Primary,2010-09-14,U.S. House,8th Congressional,2010,False,1,1
+105068,Frederick T. Golder,178,100,Republican Primary,2010-09-14,U.S. House,8th Congressional,2010,False,1,1
+105767,Barack Obama,511680,41.0130466,Democratic Primary,2008-02-05,President,Statewide,2008,False,2,2
+105767,Bill Richardson,1846,0.147963735,Democratic Primary,2008-02-05,President,Statewide,2008,True,2,2
+105767,Christopher J. Dodd,1120,0.0897721471,Democratic Primary,2008-02-05,President,Statewide,2008,True,2,2
+105767,Dennis J. Kucinich,2992,0.239819879,Democratic Primary,2008-02-05,President,Statewide,2008,False,2,2
+105767,Hillary Clinton,705185,56.5231889,Democratic Primary,2008-02-05,President,Statewide,2008,False,2,2
+105767,John Edwards,20101,1.61116958,Democratic Primary,2008-02-05,President,Statewide,2008,True,2,2
+105767,"Joseph R. Biden, Jr.",3216,0.257774308,Democratic Primary,2008-02-05,President,Statewide,2008,True,2,2
+105767,Mike Gravel,1463,0.117264867,Democratic Primary,2008-02-05,President,Statewide,2008,False,2,2
+105769,Duncan Hunter,258,0.051905307,Republican Primary,2008-02-05,President,Statewide,2008,False,2,2
+105769,Fred Thompson,916,0.184283958,Republican Primary,2008-02-05,President,Statewide,2008,False,2,2
+105769,John McCain,204779,41.1981274,Republican Primary,2008-02-05,President,Statewide,2008,False,2,2
+105769,Mike Huckabee,19103,3.84320574,Republican Primary,2008-02-05,President,Statewide,2008,False,2,2
+105769,Mitt Romney,255892,51.4812125,Republican Primary,2008-02-05,President,Statewide,2008,False,2,2
+105769,Ron Paul,13251,2.66588071,Republican Primary,2008-02-05,President,Statewide,2008,False,2,2
+105769,Rudy Giuliani,2707,0.544603357,Republican Primary,2008-02-05,President,Statewide,2008,False,2,2
+105769,Tom Tancredo,153,0.0307810542,Republican Primary,2008-02-05,President,Statewide,2008,False,2,2
+106100,Brian A. Joyce,16818,14.7792082,Special Democratic Primary,2001-10-16,U.S. House,9th Congressional,2001,False,4,4
+106100,Cheryl Ann Jacques,32933,28.9406389,Special Democratic Primary,2001-10-16,U.S. House,9th Congressional,2001,False,4,4
+106100,John E. Taylor,767,0.674019069,Special Democratic Primary,2001-10-16,U.S. House,9th Congressional,2001,False,4,4
+106100,Marc R. Pacheco,15009,13.1895074,Special Democratic Primary,2001-10-16,U.S. House,9th Congressional,2001,False,4,4
+106100,Stephen F. Lynch,44905,39.461312,Special Democratic Primary,2001-10-16,U.S. House,9th Congressional,2001,False,4,4
+106100,"William A. Ferguson, Jr.",253,0.222329628,Special Democratic Primary,2001-10-16,U.S. House,9th Congressional,2001,False,4,4
+106100,William F. Sinnott,3110,2.73298475,Special Democratic Primary,2001-10-16,U.S. House,9th Congressional,2001,False,4,4
+106101,Jo Ann Sprague,9013,70.403062,Special Republican Primary,2001-10-16,U.S. House,9th Congressional,2001,False,2,2
+106101,William D. McKinney,3789,29.596938,Special Republican Primary,2001-10-16,U.S. House,9th Congressional,2001,False,2,2
+108858,Barack Obama,127909,100,Democratic Primary,2012-03-06,President,Statewide,2012,False,1,1
+108860,Jon Huntsman,2268,0.617628557,Republican Primary,2012-03-06,President,Statewide,2012,False,3,2
+108860,Michele Bachmann,865,0.235559392,Republican Primary,2012-03-06,President,Statewide,2012,False,3,2
+108860,Mitt Romney,266313,72.5231543,Republican Primary,2012-03-06,President,Statewide,2012,False,3,2
+108860,Newt Gingrich,16991,4.62704004,Republican Primary,2012-03-06,President,Statewide,2012,False,3,2
+108860,Rick Perry,991,0.26987209,Republican Primary,2012-03-06,President,Statewide,2012,False,3,2
+108860,Rick Santorum,44564,12.135802,Republican Primary,2012-03-06,President,Statewide,2012,False,3,2
+108860,Ron Paul,35219,9.59094363,Republican Primary,2012-03-06,President,Statewide,2012,False,3,2
+109101,Thomas F. Reilly,562788,100,Democratic Primary,2002-09-17,Attorney General,Statewide,2002,False,1,1
+109105,A. Joseph DeNucci,515320,100,Democratic Primary,2002-09-17,Auditor,Statewide,2002,False,1,1
+109125,Robert B. Reich,185315,24.8348276,Democratic Primary,2002-09-17,Governor,Statewide,2002,False,4,4
+109125,Shannon P. O'Brien,243039,32.5706589,Democratic Primary,2002-09-17,Governor,Statewide,2002,False,4,4
+109125,Steven Grossman,5976,0.800868412,Democratic Primary,2002-09-17,Governor,Statewide,2002,True,4,4
+109125,Thomas F. Birmingham,179703,24.0827403,Democratic Primary,2002-09-17,Governor,Statewide,2002,False,4,4
+109125,Warren E. Tolman,132157,17.7109047,Democratic Primary,2002-09-17,Governor,Statewide,2002,False,4,4
+109128,Mitt Romney,227960,100,Republican Primary,2002-09-17,Governor,Statewide,2002,False,1,1
+109129,Christopher F. Gabrieli,306043,46.2605281,Democratic Primary,2002-09-17,Lieutenant Governor,Statewide,2002,False,3,3
+109129,John P. Slattery,150313,22.7208554,Democratic Primary,2002-09-17,Lieutenant Governor,Statewide,2002,False,3,3
+109129,Lois G. Pines,205208,31.0186165,Democratic Primary,2002-09-17,Lieutenant Governor,Statewide,2002,False,3,3
+109132,Jim Rappaport,88061,35.5474553,Republican Primary,2002-09-17,Lieutenant Governor,Statewide,2002,False,2,2
+109132,Kerry Murphy-Healy,159667,64.4525447,Republican Primary,2002-09-17,Lieutenant Governor,Statewide,2002,False,2,2
+109137,William D. Delahunt,64686,100,Democratic Primary,2002-09-17,U.S. House,10th Congressional,2002,False,1,1
+109140,Luiz Gonzaga,24851,100,Republican Primary,2002-09-17,U.S. House,10th Congressional,2002,False,1,1
+109145,William Francis Galvin,539040,100,Democratic Primary,2002-09-17,Secretary of the Commonwealth,Statewide,2002,False,1,1
+109148,"Jack E. Robinson, III",130276,100,Republican Primary,2002-09-17,Secretary of the Commonwealth,Statewide,2002,False,1,1
+109149,John F. Kerry,615517,100,Democratic Primary,2002-09-17,U.S. Senate,Statewide,2002,False,1,1
+109152,"Jack E. Robinson, III",1441,100,Republican Primary,2002-09-17,U.S. Senate,Statewide,2002,False,1,1
+109157,James W. Segel,153940,24.3270322,Democratic Primary,2002-09-17,Treasurer,Statewide,2002,False,4,4
+109157,Michael P. Cahill,116737,18.4478677,Democratic Primary,2002-09-17,Treasurer,Statewide,2002,False,4,4
+109157,Stephen J. Murphy,135612,21.430671,Democratic Primary,2002-09-17,Treasurer,Statewide,2002,False,4,4
+109157,Timothy P. Cahill,226505,35.7944292,Democratic Primary,2002-09-17,Treasurer,Statewide,2002,False,4,4
+109160,Bruce A. Herzfelder,96851,46.66596,Republican Primary,2002-09-17,Treasurer,Statewide,2002,False,2,2
+109160,Daniel A. Grabauskas,110690,53.33404,Republican Primary,2002-09-17,Treasurer,Statewide,2002,False,2,2
+109173,Martin T. Meehan,49041,100,Democratic Primary,2002-09-17,U.S. House,5th Congressional,2002,False,1,1
+109176,Charles F. McCarthy,13068,56.5371636,Republican Primary,2002-09-17,U.S. House,5th Congressional,2002,False,2,2
+109176,Thomas P. Tierney,10046,43.4628364,Republican Primary,2002-09-17,U.S. House,5th Congressional,2002,False,2,2
+109209,Barney Frank,66057,100,Democratic Primary,2002-09-17,U.S. House,4th Congressional,2002,False,1,1
+109233,John W. Olver,49907,100,Democratic Primary,2002-09-17,U.S. House,1st Congressional,2002,False,1,1
+109236,Matthew W. Kinnaman,13780,100,Republican Primary,2002-09-17,U.S. House,1st Congressional,2002,False,1,1
+109253,Richard E. Neal,47369,100,Democratic Primary,2002-09-17,U.S. House,2nd Congressional,2002,False,1,1
+109281,John F. Tierney,68992,100,Democratic Primary,2002-09-17,U.S. House,6th Congressional,2002,False,1,1
+109284,Mark C. Smith,22117,100,Republican Primary,2002-09-17,U.S. House,6th Congressional,2002,False,1,1
+109349,Edward J. Markey,73014,84.9217242,Democratic Primary,2002-09-17,U.S. House,7th Congressional,2002,False,2,2
+109349,James O. Hall,12964,15.0782758,Democratic Primary,2002-09-17,U.S. House,7th Congressional,2002,False,2,2
+109409,James P. McGovern,44515,100,Democratic Primary,2002-09-17,U.S. House,3rd Congressional,2002,False,1,1
+109465,Stephen F. Lynch,69244,80.6222129,Democratic Primary,2002-09-17,U.S. House,9th Congressional,2002,False,2,2
+109465,"William A. Ferguson, Jr.",16643,19.3777871,Democratic Primary,2002-09-17,U.S. House,9th Congressional,2002,False,2,2
+109589,Michael E. Capuano,49451,100,Democratic Primary,2002-09-17,U.S. House,8th Congressional,2002,False,1,1
+110411,Al Sharpton,6123,1.00476373,Democratic Primary,2004-03-02,President,Statewide,2004,False,2,2
+110411,Carol Moseley Braun,1019,0.167214476,Democratic Primary,2004-03-02,President,Statewide,2004,False,2,2
+110411,Dennis J. Kucinich,25198,4.13490713,Democratic Primary,2004-03-02,President,Statewide,2004,False,2,2
+110411,Howard Dean,17076,2.80211422,Democratic Primary,2004-03-02,President,Statewide,2004,False,2,2
+110411,John Edwards,108051,17.730806,Democratic Primary,2004-03-02,President,Statewide,2004,False,2,2
+110411,John F. Kerry,440964,72.3607107,Democratic Primary,2004-03-02,President,Statewide,2004,False,2,2
+110411,Joseph Lieberman,5432,0.891372947,Democratic Primary,2004-03-02,President,Statewide,2004,False,2,2
+110411,"Lyndon H. LaRouche, Jr.",970,0.159173741,Democratic Primary,2004-03-02,President,Statewide,2004,False,2,2
+110411,Richard E. Gephardt,1455,0.238760611,Democratic Primary,2004-03-02,President,Statewide,2004,False,2,2
+110411,Wesley K. Clark,3109,0.510176453,Democratic Primary,2004-03-02,President,Statewide,2004,False,2,2
+110414,George W. Bush,62773,100,Republican Primary,2004-03-02,President,Statewide,2004,False,1,1
+110743,William D. Delahunt,25939,100,Democratic Primary,2004-09-14,U.S. House,10th Congressional,2004,False,1,1
+110746,Michael J. Jones,11856,100,Republican Primary,2004-09-14,U.S. House,10th Congressional,2004,False,1,1
+110763,Martin T. Meehan,19418,100,Democratic Primary,2004-09-14,U.S. House,5th Congressional,2004,False,1,1
+110766,Ilana Freedman,2918,38.2487875,Republican Primary,2004-09-14,U.S. House,5th Congressional,2004,False,2,2
+110766,Thomas P. Tierney,4711,61.7512125,Republican Primary,2004-09-14,U.S. House,5th Congressional,2004,False,2,2
+110791,Barney Frank,22019,100,Democratic Primary,2004-09-14,U.S. House,4th Congressional,2004,False,1,1
+110815,John W. Olver,35037,100,Democratic Primary,2004-09-14,U.S. House,1st Congressional,2004,False,1,1
+110818,Steven E. Adam,660,100,Republican Primary,2004-09-14,U.S. House,1st Congressional,2004,False,1,1
+110831,Richard E. Neal,29707,100,Democratic Primary,2004-09-14,U.S. House,2nd Congressional,2004,False,1,1
+110855,John F. Tierney,27660,100,Democratic Primary,2004-09-14,U.S. House,6th Congressional,2004,False,1,1
+110858,"Stephen P. O'Malley, Jr.",6204,100,Republican Primary,2004-09-14,U.S. House,6th Congressional,2004,False,1,1
+110915,Edward J. Markey,38583,100,Democratic Primary,2004-09-14,U.S. House,7th Congressional,2004,False,1,1
+110918,Kenneth G. Chase,4928,100,Republican Primary,2004-09-14,U.S. House,7th Congressional,2004,False,1,1
+110967,James P. McGovern,39014,100,Democratic Primary,2004-09-14,U.S. House,3rd Congressional,2004,False,1,1
+110970,Ronald A. Crews,8443,100,Republican Primary,2004-09-14,U.S. House,3rd Congressional,2004,False,1,1
+111015,Stephen F. Lynch,37035,100,Democratic Primary,2004-09-14,U.S. House,9th Congressional,2004,False,1,1
+111131,Michael E. Capuano,32648,100,Democratic Primary,2004-09-14,U.S. House,8th Congressional,2004,False,1,1
+112974,Stephen F. Lynch,29352,100,Democratic Primary,2012-09-06,U.S. House,8th Congressional,2012,False,1,1
+112976,Joe Selvaggi,5968,59.3889939,Republican Primary,2012-09-06,U.S. House,8th Congressional,2012,False,2,2
+112976,Matias Temperley,4081,40.6110061,Republican Primary,2012-09-06,U.S. House,8th Congressional,2012,False,2,2
+112980,Elizabeth A. Warren,308979,100,Democratic Primary,2012-09-06,U.S. Senate,Statewide,2012,False,1,1
+112982,Scott P. Brown,133860,100,Republican Primary,2012-09-06,U.S. Senate,Statewide,2012,False,1,1
+112995,Nicola S. Tsongas,24105,100,Democratic Primary,2012-09-06,U.S. House,3rd Congressional,2012,False,1,1
+112997,Jonathan A. Golnik,12928,66.4507839,Republican Primary,2012-09-06,U.S. House,3rd Congressional,2012,False,2,2
+112997,Thomas J.M. Weaver,6527,33.5492161,Republican Primary,2012-09-06,U.S. House,3rd Congressional,2012,False,2,2
+113025,C. Samuel Sutter,21675,40.8646142,Democratic Primary,2012-09-06,U.S. House,9th Congressional,2012,False,2,2
+113025,William Richard Keating,31366,59.1353858,Democratic Primary,2012-09-06,U.S. House,9th Congressional,2012,False,2,2
+113027,Adam G. Chaprales,10967,49.8205606,Republican Primary,2012-09-06,U.S. House,9th Congressional,2012,False,2,2
+113027,Christopher Sheldon,11046,50.1794394,Republican Primary,2012-09-06,U.S. House,9th Congressional,2012,False,2,2
+113043,"Andrea F. Nuciforo, Jr.",15159,24.6435713,Democratic Primary,2012-09-06,U.S. House,1st Congressional,2012,False,3,2
+113043,Bill Shein,6059,9.84995042,Democratic Primary,2012-09-06,U.S. House,1st Congressional,2012,False,3,2
+113043,Richard E. Neal,40295,65.5064783,Democratic Primary,2012-09-06,U.S. House,1st Congressional,2012,False,3,2
+113079,John F. Tierney,28395,100,Democratic Primary,2012-09-06,U.S. House,6th Congressional,2012,False,1,1
+113081,Richard R. Tisei,18331,100,Republican Primary,2012-09-06,U.S. House,6th Congressional,2012,False,1,1
+113097,James P. McGovern,24375,91.4977477,Democratic Primary,2012-09-06,U.S. House,2nd Congressional,2012,False,2,1
+113097,William B. Feegbeh,2265,8.50225225,Democratic Primary,2012-09-06,U.S. House,2nd Congressional,2012,False,2,1
+113133,Edward J. Markey,38196,100,Democratic Primary,2012-09-06,U.S. House,5th Congressional,2012,False,1,1
+113135,"Frank John Addivinola, Jr.",3531,30.5185825,Republican Primary,2012-09-06,U.S. House,5th Congressional,2012,False,3,3
+113135,Jeffrey M. Semon,3250,28.0898876,Republican Primary,2012-09-06,U.S. House,5th Congressional,2012,False,3,3
+113135,Tom Tierney,4789,41.3915298,Republican Primary,2012-09-06,U.S. House,5th Congressional,2012,False,3,3
+113190,Herb Robinson,1373,3.38469124,Democratic Primary,2012-09-06,U.S. House,4th Congressional,2012,False,2,1
+113190,"Joseph P. Kennedy, III",36557,90.1195612,Democratic Primary,2012-09-06,U.S. House,4th Congressional,2012,False,2,1
+113190,Rachel E. Brown,2635,6.49574757,Democratic Primary,2012-09-06,U.S. House,4th Congressional,2012,False,2,1
+113192,David L. Steinhof,2669,13.1880621,Republican Primary,2012-09-06,U.S. House,4th Congressional,2012,False,3,3
+113192,Elizabeth Childs,2735,13.5141812,Republican Primary,2012-09-06,U.S. House,4th Congressional,2012,False,3,3
+113192,Sean Bielat,14834,73.2977567,Republican Primary,2012-09-06,U.S. House,4th Congressional,2012,False,3,3
+113319,Michael E. Capuano,32445,100,Democratic Primary,2012-09-06,U.S. House,7th Congressional,2012,False,1,1
+124762,Edward J. Markey,311219,57.4677687,Special Democratic Primary,2013-04-30,U.S. Senate,Statewide,2013,False,2,2
+124762,Stephen F. Lynch,230335,42.5322313,Special Democratic Primary,2013-04-30,U.S. Senate,Statewide,2013,False,2,2
+124763,Daniel B. Winslow,24662,13.0718469,Special Republican Primary,2013-04-30,U.S. Senate,Statewide,2013,False,3,3
+124763,Gabriel E. Gomez,96057,50.914054,Special Republican Primary,2013-04-30,U.S. Senate,Statewide,2013,False,3,3
+124763,Michael J. Sullivan,67946,36.0140991,Special Republican Primary,2013-04-30,U.S. Senate,Statewide,2013,False,3,3
+124821,"Carl M. Sciortino, Jr.",11160,16.0310278,Special Democratic Primary,2013-10-15,U.S. House,5th Congressional,2013,False,5,5
+124821,Karen E. Spilka,9088,13.0546578,Special Democratic Primary,2013-10-15,U.S. House,5th Congressional,2013,False,5,5
+124821,Katherine M. Clark,21983,31.5779645,Special Democratic Primary,2013-10-15,U.S. House,5th Congressional,2013,False,5,5
+124821,Martin Long,398,0.571715866,Special Democratic Primary,2013-10-15,U.S. House,5th Congressional,2013,False,5,5
+124821,Paul John Maisano,1520,2.18343748,Special Democratic Primary,2013-10-15,U.S. House,5th Congressional,2013,False,5,5
+124821,Peter J. Koutoujian,15303,21.9823314,Special Democratic Primary,2013-10-15,U.S. House,5th Congressional,2013,False,5,5
+124821,William N. Brownsberger,10163,14.5988652,Special Democratic Primary,2013-10-15,U.S. House,5th Congressional,2013,False,5,5
+124822,"Frank John Addivinola, Jr.",4760,49.0974729,Special Republican Primary,2013-10-15,U.S. House,5th Congressional,2013,False,3,3
+124822,Michael P. Stopa,2478,25.5595668,Special Republican Primary,2013-10-15,U.S. House,5th Congressional,2013,False,3,3
+124822,Tom Tierney,2457,25.3429603,Special Republican Primary,2013-10-15,U.S. House,5th Congressional,2013,False,3,3
+125499,Maura Healey,322380,62.2314365,Democratic Primary,2014-09-09,Attorney General,Statewide,2014,False,2,2
+125499,Warren E. Tolman,195654,37.7685635,Democratic Primary,2014-09-09,Attorney General,Statewide,2014,False,2,2
+125500,John B. Miller,121411,100,Republican Primary,2014-09-09,Attorney General,Statewide,2014,False,1,1
+125501,Suzanne M. Bump,364145,100,Democratic Primary,2014-09-09,Auditor,Statewide,2014,False,1,1
+125502,Patricia Saint Aubin,113499,100,Republican Primary,2014-09-09,Auditor,Statewide,2014,False,1,1
+125511,Donald M. Berwick,113988,21.1191356,Democratic Primary,2014-09-09,Governor,Statewide,2014,False,3,3
+125511,Martha Coakley,229156,42.4568958,Democratic Primary,2014-09-09,Governor,Statewide,2014,False,3,3
+125511,Steven Grossman,196594,36.4239687,Democratic Primary,2014-09-09,Governor,Statewide,2014,False,3,3
+125512,Charles D. Baker,116004,74.245411,Republican Primary,2014-09-09,Governor,Statewide,2014,False,2,2
+125512,Mark R. Fisher,40240,25.754589,Republican Primary,2014-09-09,Governor,Statewide,2014,False,2,2
+125513,Leland Cheung,128645,29.4238735,Democratic Primary,2014-09-09,Lieutenant Governor,Statewide,2014,False,3,3
+125513,Michael E. Lake,86006,19.6714187,Democratic Primary,2014-09-09,Lieutenant Governor,Statewide,2014,False,3,3
+125513,Stephen J. Kerrigan,222562,50.9047078,Democratic Primary,2014-09-09,Lieutenant Governor,Statewide,2014,False,3,3
+125514,Karyn E. Polito,128855,100,Republican Primary,2014-09-09,Lieutenant Governor,Statewide,2014,False,1,1
+125517,Stephen F. Lynch,51077,100,Democratic Primary,2014-09-09,U.S. House,8th Congressional,2014,False,1,1
+125521,William Francis Galvin,410810,100,Democratic Primary,2014-09-09,Secretary of the Commonwealth,Statewide,2014,False,1,1
+125522,David D'arcangelo,117863,100,Republican Primary,2014-09-09,Secretary of the Commonwealth,Statewide,2014,False,1,1
+125523,Edward J. Markey,402433,100,Democratic Primary,2014-09-09,U.S. Senate,Statewide,2014,False,1,1
+125524,Brian J. Herr,117216,100,Republican Primary,2014-09-09,U.S. Senate,Statewide,2014,False,1,1
+125527,Barry R. Finegold,149470,31.5013899,Democratic Primary,2014-09-09,Treasurer,Statewide,2014,False,3,3
+125527,Deborah B. Goldberg,202819,42.7449013,Democratic Primary,2014-09-09,Treasurer,Statewide,2014,False,3,3
+125527,Thomas P. Conroy,122198,25.7537087,Democratic Primary,2014-09-09,Treasurer,Statewide,2014,False,3,3
+125528,Michael James Heffernan,117924,100,Republican Primary,2014-09-09,Treasurer,Statewide,2014,False,1,1
+125535,Nicola S. Tsongas,39152,100,Democratic Primary,2014-09-09,U.S. House,3rd Congressional,2014,False,1,1
+125536,Roseann Ehrhard L. Wofford,12731,100,Republican Primary,2014-09-09,U.S. House,3rd Congressional,2014,False,1,1
+125553,William Richard Keating,42716,100,Democratic Primary,2014-09-09,U.S. House,9th Congressional,2014,False,1,1
+125554,Daniel L. Shores,6973,23.6324815,Republican Primary,2014-09-09,U.S. House,9th Congressional,2014,False,4,4
+125554,John C. Chapman,9567,32.4239138,Republican Primary,2014-09-09,U.S. House,9th Congressional,2014,False,4,4
+125554,Mark C. Alliegro,9049,30.6683386,Republican Primary,2014-09-09,U.S. House,9th Congressional,2014,False,4,4
+125554,"Vincent A. Cogliano, Jr",3917,13.275266,Republican Primary,2014-09-09,U.S. House,9th Congressional,2014,False,4,4
+125565,Richard E. Neal,43225,100,Democratic Primary,2014-09-09,U.S. House,1st Congressional,2014,False,1,1
+125587,John F. Tierney,28915,40.1591645,Democratic Primary,2014-09-09,U.S. House,6th Congressional,2014,False,3,2
+125587,John J. Gutta,691,0.959708893,Democratic Primary,2014-09-09,U.S. House,6th Congressional,2014,False,3,2
+125587,John Patrick Devine,1527,2.12080388,Democratic Primary,2014-09-09,U.S. House,6th Congressional,2014,False,3,2
+125587,Marisa A. Defranco,4293,5.96241719,Democratic Primary,2014-09-09,U.S. House,6th Congressional,2014,False,3,2
+125587,Seth W. Moulton,36575,50.7979056,Democratic Primary,2014-09-09,U.S. House,6th Congressional,2014,False,3,2
+125588,Richard R. Tisei,18227,100,Republican Primary,2014-09-09,U.S. House,6th Congressional,2014,False,1,1
+125597,James P. McGovern,39852,100,Democratic Primary,2014-09-09,U.S. House,2nd Congressional,2014,False,1,1
+125621,Katherine M. Clark,57014,81.3509503,Democratic Primary,2014-09-09,U.S. House,5th Congressional,2014,False,2,2
+125621,Sheldon Schwartz,13070,18.6490497,Democratic Primary,2014-09-09,U.S. House,5th Congressional,2014,False,2,2
+125653,"Joseph P. Kennedy, III",44606,100,Democratic Primary,2014-09-09,U.S. House,4th Congressional,2014,False,1,1
+125729,Michael E. Capuano,45292,100,Democratic Primary,2014-09-09,U.S. House,7th Congressional,2014,False,1,1
+126693,Bernie Sanders,589803,49.0295963,Democratic Primary,2016-03-01,President,Statewide,2016,False,2,2
+126693,Hillary Clinton,606822,50.4443648,Democratic Primary,2016-03-01,President,Statewide,2016,False,2,2
+126693,Martin O'Malley,4783,0.397604894,Democratic Primary,2016-03-01,President,Statewide,2016,False,2,2
+126693,Roque De La Fuente,1545,0.128433945,Democratic Primary,2016-03-01,President,Statewide,2016,False,2,2
+126695,Ben Carson,16360,2.59386921,Republican Primary,2016-03-01,President,Statewide,2016,False,4,3
+126695,Carly Fiorina,1153,0.18280753,Republican Primary,2016-03-01,President,Statewide,2016,False,4,3
+126695,Chris Christie,1906,0.302195276,Republican Primary,2016-03-01,President,Statewide,2016,False,4,3
+126695,Donald J. Trump,312425,49.5348159,Republican Primary,2016-03-01,President,Statewide,2016,False,4,3
+126695,George Pataki,500,0.0792747313,Republican Primary,2016-03-01,President,Statewide,2016,False,4,3
+126695,Jeb Bush,6559,1.03992593,Republican Primary,2016-03-01,President,Statewide,2016,False,4,3
+126695,Jim Gilmore,753,0.119387745,Republican Primary,2016-03-01,President,Statewide,2016,False,4,3
+126695,John R. Kasich,114434,18.1434492,Republican Primary,2016-03-01,President,Statewide,2016,False,4,3
+126695,Marco Rubio,113170,17.9430427,Republican Primary,2016-03-01,President,Statewide,2016,False,4,3
+126695,Mike Huckabee,709,0.112411569,Republican Primary,2016-03-01,President,Statewide,2016,False,4,3
+126695,Rand Paul,1864,0.295536198,Republican Primary,2016-03-01,President,Statewide,2016,False,4,3
+126695,Rick Santorum,293,0.0464549926,Republican Primary,2016-03-01,President,Statewide,2016,False,4,3
+126695,Ted Cruz,60592,9.60682904,Republican Primary,2016-03-01,President,Statewide,2016,False,4,3
+129168,Stephen F. Lynch,27335,100,Democratic Primary,2016-09-08,U.S. House,8th Congressional,2016,False,1,1
+129170,William Burke,5856,100,Republican Primary,2016-09-08,U.S. House,8th Congressional,2016,False,1,1
+129188,Nicola S. Tsongas,21047,100,Democratic Primary,2016-09-08,U.S. House,3rd Congressional,2016,False,1,1
+129190,Ann Wofford,5774,100,Republican Primary,2016-09-08,U.S. House,3rd Congressional,2016,False,1,1
+129220,William Richard Keating,31074,100,Democratic Primary,2016-09-08,U.S. House,9th Congressional,2016,False,1,1
+129222,Mark C. Alliegro,12467,62.0279616,Republican Primary,2016-09-08,U.S. House,9th Congressional,2016,False,2,2
+129222,"Thomas Joseph O'Malley, Jr",7632,37.9720384,Republican Primary,2016-09-08,U.S. House,9th Congressional,2016,False,2,2
+129240,Richard E. Neal,44857,100,Democratic Primary,2016-09-08,U.S. House,1st Congressional,2016,False,1,1
+129276,Seth W. Moulton,28206,100,Democratic Primary,2016-09-08,U.S. House,6th Congressional,2016,False,1,1
+129292,James P. McGovern,21562,100,Democratic Primary,2016-09-08,U.S. House,2nd Congressional,2016,False,1,1
+129340,Katherine M. Clark,30066,100,Democratic Primary,2016-09-08,U.S. House,5th Congressional,2016,False,1,1
+129400,"Joseph P. Kennedy, III",15849,100,Democratic Primary,2016-09-08,U.S. House,4th Congressional,2016,False,1,1
+129402,David A. Rosa,4299,100,Republican Primary,2016-09-08,U.S. House,4th Congressional,2016,False,1,1
+129540,Michael E. Capuano,37547,100,Democratic Primary,2016-09-08,U.S. House,7th Congressional,2016,False,1,1
+131748,Maura Healey,596261,100,Democratic Primary,2018-09-04,Attorney General,Statewide,2018,False,1,1
+131750,Daniel L. Shores,86315,38.9372826,Republican Primary,2018-09-04,Attorney General,Statewide,2018,False,2,2
+131750,"James R. McMahon, III",135362,61.0627174,Republican Primary,2018-09-04,Attorney General,Statewide,2018,False,2,2
+131751,Suzanne M. Bump,518636,100,Democratic Primary,2018-09-04,Auditor,Statewide,2018,False,1,1
+131753,Helen Brady,179537,100,Republican Primary,2018-09-04,Auditor,Statewide,2018,False,1,1
+131766,Bob Massie,192375,35.5770369,Democratic Primary,2018-09-04,Governor,Statewide,2018,False,2,2
+131766,Jay M. Gonzalez,348353,64.4229631,Democratic Primary,2018-09-04,Governor,Statewide,2018,False,2,2
+131768,Charles D. Baker,174126,63.8884303,Republican Primary,2018-09-04,Governor,Statewide,2018,False,2,2
+131768,Scott D. Lively,98421,36.1115697,Republican Primary,2018-09-04,Governor,Statewide,2018,False,2,2
+131769,Jimmy Tingle,214204,41.0888535,Democratic Primary,2018-09-04,Lieutenant Governor,Statewide,2018,False,2,2
+131769,Quentin Palfrey,307115,58.9111465,Democratic Primary,2018-09-04,Lieutenant Governor,Statewide,2018,False,2,2
+131771,Karyn E. Polito,204914,100,Republican Primary,2018-09-04,Lieutenant Governor,Statewide,2018,False,1,1
+131775,Brianna Wu,16878,22.937675,Democratic Primary,2018-09-04,U.S. House,8th Congressional,2018,False,3,2
+131775,Christopher L. Voehl,4435,6.02728928,Democratic Primary,2018-09-04,U.S. House,8th Congressional,2018,False,3,2
+131775,Stephen F. Lynch,52269,71.0350357,Democratic Primary,2018-09-04,U.S. House,8th Congressional,2018,False,3,2
+131781,Josh Zakim,208977,32.4387128,Democratic Primary,2018-09-04,Secretary of the Commonwealth,Statewide,2018,False,2,2
+131781,William Francis Galvin,435244,67.5612872,Democratic Primary,2018-09-04,Secretary of the Commonwealth,Statewide,2018,False,2,2
+131783,Anthony M. Amore,187034,100,Republican Primary,2018-09-04,Secretary of the Commonwealth,Statewide,2018,False,1,1
+131784,Elizabeth A. Warren,590835,100,Democratic Primary,2018-09-04,U.S. Senate,Statewide,2018,False,1,1
+131786,Beth Joyce Lindstrom,46693,17.9331879,Republican Primary,2018-09-04,U.S. Senate,Statewide,2018,False,3,3
+131786,Geoff Diehl,144043,55.3220008,Republican Primary,2018-09-04,U.S. Senate,Statewide,2018,False,3,3
+131786,John Kingston,69636,26.7448113,Republican Primary,2018-09-04,U.S. Senate,Statewide,2018,False,3,3
+131790,Deborah B. Goldberg,529886,100,Democratic Primary,2018-09-04,Treasurer,Statewide,2018,False,1,1
+131792,Keiko M. Orrall,182683,100,Republican Primary,2018-09-04,Treasurer,Statewide,2018,False,1,1
+131805,Alexandra E. Chandler,4846,5.66339827,Democratic Primary,2018-09-04,U.S. House,3rd Congressional,2018,False,6,5
+131805,Barbara A. L'Italien,13018,15.2138091,Democratic Primary,2018-09-04,U.S. House,3rd Congressional,2018,False,6,5
+131805,Beej Das,1492,1.74366286,Democratic Primary,2018-09-04,U.S. House,3rd Congressional,2018,False,6,5
+131805,Bopha Malone,1365,1.59524116,Democratic Primary,2018-09-04,U.S. House,3rd Congressional,2018,False,6,5
+131805,Daniel Arrigg Koh,18435,21.5445207,Democratic Primary,2018-09-04,U.S. House,3rd Congressional,2018,False,6,5
+131805,Jeffrey D. Ballinger,1381,1.61393995,Democratic Primary,2018-09-04,U.S. House,3rd Congressional,2018,False,6,5
+131805,Juana B. Matias,12993,15.1845922,Democratic Primary,2018-09-04,U.S. House,3rd Congressional,2018,False,6,5
+131805,Leonard H. Golder,584,0.682506106,Democratic Primary,2018-09-04,U.S. House,3rd Congressional,2018,False,6,5
+131805,Lori Loureiro Trahan,18580,21.7139785,Democratic Primary,2018-09-04,U.S. House,3rd Congressional,2018,False,6,5
+131805,Rufus Gifford,12873,15.0443512,Democratic Primary,2018-09-04,U.S. House,3rd Congressional,2018,False,6,5
+131807,Rick Green,24047,100,Republican Primary,2018-09-04,U.S. House,3rd Congressional,2018,False,1,1
+131832,Bill Cimbrelo,8530,14.5699889,Democratic Primary,2018-09-04,U.S. House,9th Congressional,2018,False,2,2
+131832,Bill Keating,50015,85.4300111,Democratic Primary,2018-09-04,U.S. House,9th Congressional,2018,False,2,2
+131834,Peter D. Tedeschi,35911,100,Republican Primary,2018-09-04,U.S. House,9th Congressional,2018,False,1,1
+131853,Richard E. Neal,49696,70.7305618,Democratic Primary,2018-09-04,U.S. House,1st Congressional,2018,False,2,2
+131853,Tahirah Amatul-Wadud,20565,29.2694382,Democratic Primary,2018-09-04,U.S. House,1st Congressional,2018,False,2,2
+131895,Seth W. Moulton,59326,100,Democratic Primary,2018-09-04,U.S. House,6th Congressional,2018,False,1,1
+131897,Carlos Armando Hernandez,51,0.191513331,Republican Primary,2018-09-04,U.S. House,6th Congressional,2018,False,1,1
+131897,Joseph S. Schneider,26579,99.8084867,Republican Primary,2018-09-04,U.S. House,6th Congressional,2018,False,1,1
+131913,James P. McGovern,53848,100,Democratic Primary,2018-09-04,U.S. House,2nd Congressional,2018,False,1,1
+131915,Kevin William Powers,10170,39.1726369,Republican Primary,2018-09-04,U.S. House,2nd Congressional,2018,False,2,2
+131915,Tracy Lyn Lovvorn,15792,60.8273631,Republican Primary,2018-09-04,U.S. House,2nd Congressional,2018,False,2,2
+131955,Katherine M. Clark,78156,100,Democratic Primary,2018-09-04,U.S. House,5th Congressional,2018,False,1,1
+131957,John Hugo,11859,63.6827408,Republican Primary,2018-09-04,U.S. House,5th Congressional,2018,False,2,2
+131957,Louis Kuchnir,6763,36.3172592,Republican Primary,2018-09-04,U.S. House,5th Congressional,2018,False,2,2
+132015,Gary J. Rucinski,4240,6.57833494,Democratic Primary,2018-09-04,U.S. House,4th Congressional,2018,False,2,1
+132015,"Joseph P. Kennedy, III",60214,93.4216651,Democratic Primary,2018-09-04,U.S. House,4th Congressional,2018,False,2,1
+132150,Ayanna S. Pressley,60046,58.5951833,Democratic Primary,2018-09-04,U.S. House,7th Congressional,2018,False,2,2
+132150,Michael E. Capuano,42430,41.4048167,Democratic Primary,2018-09-04,U.S. House,7th Congressional,2018,False,2,2
+136227,Amy Klobuchar,17297,1.22949917,Democratic Primary,2020-03-03,President,Statewide,2020,True,4,4
+136227,Andrew Yang,2708,0.192489087,Democratic Primary,2020-03-03,President,Statewide,2020,True,4,4
+136227,Bernie Sanders,376990,26.7970683,Democratic Primary,2020-03-03,President,Statewide,2020,False,4,4
+136227,Cory Booker,426,0.0302807796,Democratic Primary,2020-03-03,President,Statewide,2020,True,4,4
+136227,Deval Patrick,6923,0.492098209,Democratic Primary,2020-03-03,President,Statewide,2020,True,4,4
+136227,Elizabeth A. Warren,303864,21.5991521,Democratic Primary,2020-03-03,President,Statewide,2020,False,4,4
+136227,John K. Delaney,675,0.0479801085,Democratic Primary,2020-03-03,President,Statewide,2020,True,4,4
+136227,"Joseph R. Biden, Jr.",473861,33.6828181,Democratic Primary,2020-03-03,President,Statewide,2020,False,4,4
+136227,Julian Castro,305,0.0216799009,Democratic Primary,2020-03-03,President,Statewide,2020,False,4,4
+136227,Marianne Williamson,617,0.0438573733,Democratic Primary,2020-03-03,President,Statewide,2020,False,4,4
+136227,Michael Bennet,1257,0.0893496243,Democratic Primary,2020-03-03,President,Statewide,2020,True,4,4
+136227,Michael R. Bloomberg,166200,11.8137689,Democratic Primary,2020-03-03,President,Statewide,2020,False,4,4
+136227,Pete Buttigieg,38400,2.72953506,Democratic Primary,2020-03-03,President,Statewide,2020,True,4,4
+136227,Tom Steyer,6762,0.480654065,Democratic Primary,2020-03-03,President,Statewide,2020,True,4,4
+136227,Tulsi Gabbard,10548,0.749769162,Democratic Primary,2020-03-03,President,Statewide,2020,False,4,4
+136230,Donald J. Trump,239115,89.1478359,Republican Primary,2020-03-03,President,Statewide,2020,False,2,1
+136230,Joe Walsh,3008,1.12145491,Republican Primary,2020-03-03,President,Statewide,2020,False,2,1
+136230,Roque De La Fuente,675,0.251656271,Republican Primary,2020-03-03,President,Statewide,2020,False,2,1
+136230,William F. Weld,25425,9.47905288,Republican Primary,2020-03-03,President,Statewide,2020,False,2,1
+139789,Robbie H. Goldstein,56219,33.5113644,Democratic Primary,2020-09-01,U.S. House,8th Congressional,2020,False,2,2
+139789,Stephen F. Lynch,111542,66.4886356,Democratic Primary,2020-09-01,U.S. House,8th Congressional,2020,False,2,2
+139797,Edward J. Markey,782694,55.4295058,Democratic Primary,2020-09-01,U.S. Senate,Statewide,2020,False,2,2
+139797,"Joseph P. Kennedy, III",629359,44.5704942,Democratic Primary,2020-09-01,U.S. Senate,Statewide,2020,False,2,2
+139813,Lori Loureiro Trahan,115142,100,Democratic Primary,2020-09-01,U.S. House,3rd Congressional,2020,False,1,1
+139845,Bill Keating,125608,100,Democratic Primary,2020-09-01,U.S. House,9th Congressional,2020,False,1,1
+139848,Helen Brady,36238,100,Republican Primary,2020-09-01,U.S. House,9th Congressional,2020,False,1,1
+139865,Alex B. Morse,59110,41.2773565,Democratic Primary,2020-09-01,U.S. House,1st Congressional,2020,False,2,2
+139865,Richard E. Neal,84092,58.7226435,Democratic Primary,2020-09-01,U.S. House,1st Congressional,2020,False,2,2
+139901,Angus G. McQuilken,15478,9.67992095,Democratic Primary,2020-09-01,U.S. House,6th Congressional,2020,False,3,2
+139901,Jamie M. Belsito,19492,12.1902713,Democratic Primary,2020-09-01,U.S. House,6th Congressional,2020,False,3,2
+139901,Seth W. Moulton,124928,78.1298078,Democratic Primary,2020-09-01,U.S. House,6th Congressional,2020,False,3,2
+139904,John Paul Moran,32564,100,Republican Primary,2020-09-01,U.S. House,6th Congressional,2020,False,1,1
+139917,James P. McGovern,121645,100,Democratic Primary,2020-09-01,U.S. House,2nd Congressional,2020,False,1,1
+139920,Tracy Lyn Lovvorn,26456,100,Republican Primary,2020-09-01,U.S. House,2nd Congressional,2020,False,1,1
+139961,Katherine M. Clark,162768,100,Democratic Primary,2020-09-01,U.S. House,5th Congressional,2020,False,1,1
+139964,Caroline Colarusso,18818,100,Republican Primary,2020-09-01,U.S. House,5th Congressional,2020,False,1,1
+140021,Alan A. Khazei,14440,9.1626691,Democratic Primary,2020-09-01,U.S. House,4th Congressional,2020,False,6,5
+140021,Becky Grossman,28578,18.133709,Democratic Primary,2020-09-01,U.S. House,4th Congressional,2020,False,6,5
+140021,Benjamin R. Sigel,2465,1.56412599,Democratic Primary,2020-09-01,U.S. House,4th Congressional,2020,False,6,5
+140021,Christopher Z. Zannetos,5135,3.25833143,Democratic Primary,2020-09-01,U.S. House,4th Congressional,2020,False,6,5
+140021,David Franklin Cavell,2498,1.58506561,Democratic Primary,2020-09-01,U.S. House,4th Congressional,2020,False,6,5
+140021,Ihssane Leckey,17539,11.1290896,Democratic Primary,2020-09-01,U.S. House,4th Congressional,2020,False,6,5
+140021,Jake Auchincloss,35361,22.4377522,Democratic Primary,2020-09-01,U.S. House,4th Congressional,2020,False,6,5
+140021,Jesse R. Mermell,33216,21.0766771,Democratic Primary,2020-09-01,U.S. House,4th Congressional,2020,False,6,5
+140021,Natalia Linos,18364,11.65258,Democratic Primary,2020-09-01,U.S. House,4th Congressional,2020,False,6,5
+140024,David A. Rosa,11296,36.8067775,Republican Primary,2020-09-01,U.S. House,4th Congressional,2020,False,2,2
+140024,Julie A. Hall,19394,63.1932225,Republican Primary,2020-09-01,U.S. House,4th Congressional,2020,False,2,2
+140169,Ayanna S. Pressley,142108,100,Democratic Primary,2020-09-01,U.S. House,7th Congressional,2020,False,1,1
+140172,Rachel Nicole Miselman,55,4.37549722,Republican Primary,2020-09-01,U.S. House,7th Congressional,2020,False,1,1
+140172,Rayla Campbell,1202,95.6245028,Republican Primary,2020-09-01,U.S. House,7th Congressional,2020,False,1,1
+152275,Andrea Joy Campbell,365362,50.103811,Democratic Primary,2022-09-06,Attorney General,Statewide,2022,False,2,2
+152275,Quentin Palfrey,115200,15.7979183,Democratic Primary,2022-09-06,Attorney General,Statewide,2022,True,2,2
+152275,Shannon Erika Liss-Riordan,248648,34.0982707,Democratic Primary,2022-09-06,Attorney General,Statewide,2022,False,2,2
+152276,"James R. McMahon, III",215283,100,Republican Primary,2022-09-06,Attorney General,Statewide,2022,False,1,1
+152277,Christopher S. Dempsey,311156,45.5070764,Democratic Primary,2022-09-06,Auditor,Statewide,2022,False,2,2
+152277,Diana DiZoglio,372597,54.4929236,Democratic Primary,2022-09-06,Auditor,Statewide,2022,False,2,2
+152278,Anthony M. Amore,201280,100,Republican Primary,2022-09-06,Auditor,Statewide,2022,False,1,1
+152285,Maura Healey,642092,85.5363104,Democratic Primary,2022-09-06,Governor,Statewide,2022,False,1,1
+152285,Sonia Rosa Chang-Diaz,108574,14.4636896,Democratic Primary,2022-09-06,Governor,Statewide,2022,True,1,1
+152286,Chris Doughty,120418,44.5632785,Republican Primary,2022-09-06,Governor,Statewide,2022,False,2,2
+152286,Geoff Diehl,149800,55.4367215,Republican Primary,2022-09-06,Governor,Statewide,2022,False,2,2
+152287,Eric P. Lesser,233241,32.7045039,Democratic Primary,2022-09-06,Lieutenant Governor,Statewide,2022,False,3,3
+152287,Kimberley Driscoll,332712,46.6520934,Democratic Primary,2022-09-06,Lieutenant Governor,Statewide,2022,False,3,3
+152287,Tami L. Gouveia,147224,20.6434027,Democratic Primary,2022-09-06,Lieutenant Governor,Statewide,2022,False,3,3
+152288,Kate D. Campanale,119516,47.7151686,Republican Primary,2022-09-06,Lieutenant Governor,Statewide,2022,False,2,2
+152288,Leah V. Allen,130962,52.2848314,Republican Primary,2022-09-06,Lieutenant Governor,Statewide,2022,False,2,2
+152289,Stephen F. Lynch,73191,100,Democratic Primary,2022-09-06,U.S. House,8th Congressional,2022,False,1,1
+152290,Hamilton Soares Rodrigues,6977,26.6806883,Republican Primary,2022-09-06,U.S. House,8th Congressional,2022,False,2,2
+152290,Robert G. Burke,19173,73.3193117,Republican Primary,2022-09-06,U.S. House,8th Congressional,2022,False,2,2
+152293,Tanisha M. Sullivan,223420,29.8543362,Democratic Primary,2022-09-06,Secretary of the Commonwealth,Statewide,2022,False,2,2
+152293,William Francis Galvin,524947,70.1456638,Democratic Primary,2022-09-06,Secretary of the Commonwealth,Statewide,2022,False,2,2
+152294,Rayla Campbell,207927,100,Republican Primary,2022-09-06,Secretary of the Commonwealth,Statewide,2022,False,1,1
+152299,Deborah B. Goldberg,630633,100,Democratic Primary,2022-09-06,Treasurer,Statewide,2022,False,1,1
+152305,Lori Loureiro Trahan,64190,100,Democratic Primary,2022-09-06,U.S. House,3rd Congressional,2022,False,1,1
+152306,Dean Tran,24087,100,Republican Primary,2022-09-06,U.S. House,3rd Congressional,2022,False,1,1
+152323,Bill Keating,81530,100,Democratic Primary,2022-09-06,U.S. House,9th Congressional,2022,False,1,1
+152324,Dan Sullivan,23002,48.5417634,Republican Primary,2022-09-06,U.S. House,9th Congressional,2022,False,2,2
+152324,Jesse G. Brown,24384,51.4582366,Republican Primary,2022-09-06,U.S. House,9th Congressional,2022,False,2,2
+152337,Richard E. Neal,71928,100,Democratic Primary,2022-09-06,U.S. House,1st Congressional,2022,False,1,1
+152338,Dean James Martilli,23256,100,Republican Primary,2022-09-06,U.S. House,1st Congressional,2022,False,1,1
+152361,Seth W. Moulton,84860,100,Democratic Primary,2022-09-06,U.S. House,6th Congressional,2022,False,1,1
+152362,Bob May,29503,100,Republican Primary,2022-09-06,U.S. House,6th Congressional,2022,False,1,1
+152373,James P. McGovern,69839,100,Democratic Primary,2022-09-06,U.S. House,2nd Congressional,2022,False,1,1
+152374,Jeffrey A. Sossa-Paquette,22675,100,Republican Primary,2022-09-06,U.S. House,2nd Congressional,2022,False,1,1
+152395,Katherine M. Clark,84845,100,Democratic Primary,2022-09-06,U.S. House,5th Congressional,2022,False,1,1
+152396,Caroline Colarusso,16184,100,Republican Primary,2022-09-06,U.S. House,5th Congressional,2022,False,1,1
+152427,Jake Auchincloss,67738,100,Democratic Primary,2022-09-06,U.S. House,4th Congressional,2022,False,1,1
+152428,David B. Cannata,1091,100,Republican Primary,2022-09-06,U.S. House,4th Congressional,2022,False,1,1
+152497,Ayanna S. Pressley,69227,100,Democratic Primary,2022-09-06,U.S. House,7th Congressional,2022,False,1,1
+152498,"Donnie Dionicio Palmer, Jr",4657,100,Republican Primary,2022-09-06,U.S. House,7th Congressional,2022,False,1,1
+160657,Cenk Uyger,82,0.0140577534,Democratic Primary,2024-03-05,President,Statewide,2024,False,2,1
+160657,Dean Phillips,29728,5.0964499,Democratic Primary,2024-03-05,President,Statewide,2024,False,2,1
+160657,"Joseph R. Biden, Jr.",533096,91.3918547,Democratic Primary,2024-03-05,President,Statewide,2024,False,2,1
+160657,Marianne Williamson,20402,3.49763761,Democratic Primary,2024-03-05,President,Statewide,2024,False,2,1
+160659,Asa Hutchinson,527,0.0929927247,Republican Primary,2024-03-05,President,Statewide,2024,False,2,2
+160659,Chris Christie,5217,0.920575037,Republican Primary,2024-03-05,President,Statewide,2024,False,2,2
+160659,Donald J. Trump,343189,60.5580269,Republican Primary,2024-03-05,President,Statewide,2024,False,2,2
+160659,Nikki Haley,211440,37.3100222,Republican Primary,2024-03-05,President,Statewide,2024,False,2,2
+160659,Ron Desantis,3981,0.702474453,Republican Primary,2024-03-05,President,Statewide,2024,False,2,2
+160659,Ryan Binkley,619,0.109226749,Republican Primary,2024-03-05,President,Statewide,2024,False,2,2
+160659,Vivek Ramaswamy,1738,0.306681889,Republican Primary,2024-03-05,President,Statewide,2024,False,2,2
+163514,Stephen F. Lynch,64761,100,Democratic Primary,2024-09-03,U.S. House,8th Congressional,2024,False,1,1
+163516,Daniel P. Kelly,5761,25.8201864,Republican Primary,2024-09-03,U.S. House,8th Congressional,2024,False,3,3
+163516,James M. Govatsos,6216,27.8594478,Republican Primary,2024-09-03,U.S. House,8th Congressional,2024,False,3,3
+163516,Robert G. Burke,10335,46.3203657,Republican Primary,2024-09-03,U.S. House,8th Congressional,2024,False,3,3
+163520,Elizabeth Ann Warren,562709,100,Democratic Primary,2024-09-03,U.S. Senate,Statewide,2024,False,1,1
+163522,Ian Cain,19374,9.17820614,Republican Primary,2024-09-03,U.S. Senate,Statewide,2024,False,3,2
+163522,John Deaton,136773,64.7946108,Republican Primary,2024-09-03,U.S. Senate,Statewide,2024,False,3,2
+163522,Robert J. Antonellis,54940,26.0271831,Republican Primary,2024-09-03,U.S. Senate,Statewide,2024,False,3,2
+163535,Lori Loureiro Trahan,54612,100,Democratic Primary,2024-09-03,U.S. House,3rd Congressional,2024,False,1,1
+163559,Bill Keating,71814,100,Democratic Primary,2024-09-03,U.S. House,9th Congressional,2024,False,1,1
+163561,Dan Sullivan,36888,100,Republican Primary,2024-09-03,U.S. House,9th Congressional,2024,False,1,1
+163580,Richard E. Neal,56364,100,Democratic Primary,2024-09-03,U.S. House,1st Congressional,2024,False,1,1
+163619,Seth W. Moulton,62986,100,Democratic Primary,2024-09-03,U.S. House,6th Congressional,2024,False,1,1
+163640,James P. McGovern,56343,100,Democratic Primary,2024-09-03,U.S. House,2nd Congressional,2024,False,1,1
+163673,Katherine M. Clark,76806,100,Democratic Primary,2024-09-03,U.S. House,5th Congressional,2024,False,1,1
+163730,Jake Auchincloss,64238,100,Democratic Primary,2024-09-03,U.S. House,4th Congressional,2024,False,1,1
+163856,Ayanna S. Pressley,57172,100,Democratic Primary,2024-09-03,U.S. House,7th Congressional,2024,False,1,1
+172881,Andrea Joy Campbell,742871,100,Democratic Primary,2026-09-01,Attorney General,Statewide,2026,False,1,1
+172882,Michael C. Walsh,214932,100,Republican Primary,2026-09-01,Attorney General,Statewide,2026,False,1,1
+172883,Diana DiZoglio,724087,100,Democratic Primary,2026-09-01,Auditor,Statewide,2026,False,1,1
+172893,Maura Healey,767711,100,Democratic Primary,2026-09-01,Governor,Statewide,2026,False,1,1
+172894,Brian J. Shortsleeve,62161,24.1947851,Republican Primary,2026-09-01,Governor,Statewide,2026,False,2,2
+172894,Michael Roger Minogue,194758,75.8052149,Republican Primary,2026-09-01,Governor,Statewide,2026,False,2,2
+172895,Kimberley Driscoll,745562,100,Democratic Primary,2026-09-01,Lieutenant Governor,Statewide,2026,False,1,1
+172896,Anne M. Manning-Martin,14611,6.95884513,Republican Primary,2026-09-01,Lieutenant Governor,Statewide,2026,False,2,1
+172896,Shawn Oliver,195352,93.0411549,Republican Primary,2026-09-01,Lieutenant Governor,Statewide,2026,False,2,1
+172899,Patrick Thomas Roath,45946,44.2771926,Democratic Primary,2026-09-01,U.S. House,8th Congressional,2026,False,2,2
+172899,Stephen F. Lynch,57823,55.7228074,Democratic Primary,2026-09-01,U.S. House,8th Congressional,2026,False,2,2
+172900,Robert Gerald Burke,20362,100,Republican Primary,2026-09-01,U.S. House,8th Congressional,2026,False,1,1
+172903,William Francis Galvin,770996,100,Democratic Primary,2026-09-01,Secretary of the Commonwealth,Statewide,2026,False,1,1
+172904,Anne R. Brensley,21330,100,Republican Primary,2026-09-01,Secretary of the Commonwealth,Statewide,2026,False,1,1
+172905,Edward J. Markey,580628,64.8872518,Democratic Primary,2026-09-01,U.S. Senate,Statewide,2026,False,2,2
+172905,Seth W. Moulton,314198,35.1127482,Democratic Primary,2026-09-01,U.S. Senate,Statewide,2026,False,2,2
+172906,John Deaton,221950,100,Republican Primary,2026-09-01,U.S. Senate,Statewide,2026,False,1,1
+172909,Deborah B. Goldberg,733127,100,Democratic Primary,2026-09-01,Treasurer,Statewide,2026,False,1,1
+172910,Elizabeth Dionne,203397,100,Republican Primary,2026-09-01,Treasurer,Statewide,2026,False,1,1
+172917,Lori Loureiro Trahan,69670,100,Democratic Primary,2026-09-01,U.S. House,3rd Congressional,2026,False,1,1
+172918,Gary J. Grossi,22068,100,Republican Primary,2026-09-01,U.S. House,3rd Congressional,2026,False,1,1
+172935,Bill Keating,81847,77.5668606,Democratic Primary,2026-09-01,U.S. House,9th Congressional,2026,False,2,2
+172935,Craig Swallow,23671,22.4331394,Democratic Primary,2026-09-01,U.S. House,9th Congressional,2026,False,2,2
+172936,R. Tyler Macallister,40104,100,Republican Primary,2026-09-01,U.S. House,9th Congressional,2026,False,1,1
+172949,Jeromie Whalen,42488,45.9752205,Democratic Primary,2026-09-01,U.S. House,1st Congressional,2026,False,2,2
+172949,Richard E. Neal,49927,54.0247795,Democratic Primary,2026-09-01,U.S. House,1st Congressional,2026,False,2,2
+172973,Bethany Andres-Beck,4385,3.75582431,Democratic Primary,2026-09-01,U.S. House,6th Congressional,2026,False,4,3
+172973,Dan Koh,47835,40.9714609,Democratic Primary,2026-09-01,U.S. House,6th Congressional,2026,False,4,3
+172973,Jamie M. Belsito,11268,9.65122653,Democratic Primary,2026-09-01,U.S. House,6th Congressional,2026,False,4,3
+172973,"John A. Beccia, III",14215,12.1753803,Democratic Primary,2026-09-01,U.S. House,6th Congressional,2026,False,4,3
+172973,Mariah L. Lancaster,4725,4.04703988,Democratic Primary,2026-09-01,U.S. House,6th Congressional,2026,False,4,3
+172973,Tram T. Nguyen,34324,29.3990681,Democratic Primary,2026-09-01,U.S. House,6th Congressional,2026,False,4,3
+172974,Micah Quinney Jones,29111,100,Republican Primary,2026-09-01,U.S. House,6th Congressional,2026,False,1,1
+172985,James P. McGovern,80813,100,Democratic Primary,2026-09-01,U.S. House,2nd Congressional,2026,False,1,1
+173005,Jonathan Paz,22904,19.6801883,Democratic Primary,2026-09-01,U.S. House,5th Congressional,2026,False,3,2
+173005,Katherine M. Clark,85802,73.7250926,Democratic Primary,2026-09-01,U.S. House,5th Congressional,2026,False,3,2
+173005,Tarik Samman,7675,6.59471907,Democratic Primary,2026-09-01,U.S. House,5th Congressional,2026,False,3,2
+173006,Walter Grochowski,13,100,Republican Primary,2026-09-01,U.S. House,5th Congressional,2026,False,1,1
+173039,Jake Auchincloss,66952,73.1907823,Democratic Primary,2026-09-01,U.S. House,4th Congressional,2026,False,2,2
+173039,Jason Poulos,24524,26.8092177,Democratic Primary,2026-09-01,U.S. House,4th Congressional,2026,False,2,2
+173040,Thomas Stalcup,21905,100,Republican Primary,2026-09-01,U.S. House,4th Congressional,2026,False,1,1
+173113,Ayanna S. Pressley,74100,100,Democratic Primary,2026-09-01,U.S. House,7th Congressional,2026,False,1,1

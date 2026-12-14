@@ -1,0 +1,24 @@
+primary_date,series,towns,pd43_office,pd43_election_ids,pd43_town_sum,direct_democratic_ballots_match,enrollment_at_primary,comparison_date,comparison_office,comparison_election_id,notes
+2000-03-07,Presidential,351,President,98836,580921,unavailable,no,2000-11-07,President,99006,Corrected date
+2000-09-19,State,351,U.S. Senate,99007,293005,unavailable,no,2000-11-07,President,99006,Corrected date. Verify calendar date. House total differs in three towns
+2002-09-17,State,351,Governor,109125,767226,unavailable,no,2002-11-05,Governor,110151,
+2004-03-02,Presidential,351,President,110411,620597,unavailable,yes,2004-11-02,President,111693,
+2004-09-14,State,351,U.S. House,110743|110763|110791|110815|110831|110855|110915|110967|111015|111131,378424,unavailable,no,2004-11-02,President,111693,Sum district pieces by town. Sensitivity run omits this date
+2006-09-19,State,351,Governor,102538,926402,unavailable,yes,2006-11-07,Governor,103149,
+2008-02-05,Presidential,351,President,105767,1263766,unavailable,yes,2008-11-04,President,104457,Town sum exceeds view metadata by two
+2008-09-16,State,351,U.S. Senate,103505,506187,unavailable,no,2008-11-04,President,104457,
+2009-12-08,Senate special,351,U.S. Senate,104708,668926,unavailable,no,2010-01-19,U.S. Senate,104711,Separate case study
+2010-09-14,State,351,Governor,104739,487817,unavailable,yes,2010-11-02,Governor,105493,
+2012-03-06,Presidential,351,President,108858,157563,unavailable,yes,2012-11-06,President,112698,
+2012-09-06,State,351,U.S. Senate,112980,379960,unavailable,yes,2012-11-06,President,112698,
+2013-04-30,Senate special,351,U.S. Senate,124762,544339,unavailable,yes,2013-06-25,U.S. Senate,124797,Separate case study
+2014-09-09,State,351,Governor,125511,556092,unavailable,yes,2014-11-04,Governor,126084,
+2016-03-01,Presidential,351,President,126693,1220296,unavailable,yes,2016-11-08,President,130243,
+2016-09-08,State,351,U.S. House,129168|129188|129220|129240|129276|129292|129340|129400|129540,313550,unavailable,yes,2016-11-08,President,130243,Sum district pieces by town. Sensitivity run omits this date
+2018-09-04,State,351,Governor,131766,700944,unavailable,yes,2018-11-06,Governor,131501,
+2020-03-03,Presidential,351,President,136227,1418180,351/351,yes,2020-11-03,President,140751,
+2020-09-01,State,351,U.S. Senate,139797,1427868,unavailable,yes,2020-11-03,President,140751,
+2022-09-06,State,351,Governor,152285,777226,351/351,yes,2022-11-08,Governor,154338,
+2024-03-05,Presidential,351,President,160657,662609,351/351,yes,2024-11-05,President,165300,
+2024-09-03,State,351,U.S. Senate,163520,619839,351/351,yes,2024-11-05,President,165300,
+2026-09-01,State,351,Governor,172893,913768,351/351,yes,2026-11-03,Governor,173526,Check for revisions

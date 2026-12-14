@@ -1,0 +1,352 @@
+town_id,town_name,lat,lon,county_name,necta_2020_code,necta_2020_lsad,necta_2020_title,region,adult00,pop00,density,ba00,mfg00,college00,education,density_band,manufacturing,industrial,large_campus
+1,Abington,42.115764,-70.956597,Plymouth,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,10867,14605,1466.36546,22.0093268,10.9445844,0,2,3,3,False,False
+2,Acton,42.483953,-71.438495,Middlesex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,14339,20331,1023.40683,69.2888889,15.0624208,0,5,2,4,False,False
+3,Acushnet,41.718217,-70.901151,Bristol,75550,M5,"New Bedford, MA",Other metro,7787,10161,551.38919,13.0465444,19.8293839,0,1,1,5,False,False
+4,Adams,42.62556,-73.119828,Berkshire,76600,M5,"Pittsfield, MA",Other metro,6832,8809,384.857355,15.5676194,17.2881356,0,1,1,4,False,False
+5,Agawam,42.063891,-72.652959,Hampden,78100,M5,"Springfield, MA-CT",Other metro,21931,28144,1206.75757,21.4455799,14.5316388,0,2,2,4,False,False
+6,Alford,42.253544,-73.426528,Berkshire,,,,Outside NECTAs,316,399,34.6745459,51.4851485,7.03517588,0,5,1,2,False,False
+7,Amesbury,42.851277,-70.955792,Essex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,12157,16450,1338.26879,26.4205055,20.5926963,0,3,2,5,False,False
+8,Amherst,42.363534,-72.507291,Hampshire,78100,M5,"Springfield, MA-CT",Other metro,30398,34874,1262.40724,68.6678013,3.55340965,35.1321902,5,2,1,False,True
+9,Andover,42.648044,-71.161751,Essex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,22259,31247,1014.01915,62.5065799,16.6127435,0.00320030723,5,2,4,False,False
+10,Arlington,42.418722,-71.163912,Middlesex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,34605,42389,8242.07661,52.7839438,7.63400108,0,5,4,2,False,False
+11,Ashburnham,42.648697,-71.919896,Worcester,74500,M5,"Leominster-Gardner, MA",Other metro,3940,5546,144.675745,26.0954507,20.9116214,0,2,1,5,False,False
+12,Ashby,42.676293,-71.832523,Middlesex,74500,M5,"Leominster-Gardner, MA",Other metro,2047,2845,120.224814,25.5216693,17.6973684,0,2,1,4,False,False
+13,Ashfield,42.520324,-72.805606,Franklin,78100,M5,"Springfield, MA-CT",Other metro,1372,1800,45.006751,46.5116279,10.9315589,0,5,1,3,False,False
+14,Ashland,42.257755,-71.473526,Middlesex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,10967,14674,1189.33377,45.5845166,10.9572547,0,5,2,3,False,False
+15,Athol,42.575926,-72.229589,Worcester,70450,M6,"Athol, MA",Micropolitan,8424,11299,349.846735,13.2676169,31.9073783,0,1,1,5,False,False
+16,Attleboro,41.931653,-71.294503,Bristol,77200,M5,"Providence-Warwick, RI-MA",Other metro,31394,42068,1570.93245,23.5131832,25.1507048,0,2,3,5,True,False
+17,Auburn,42.198867,-71.845722,Worcester,79600,M5,"Worcester, MA-CT",Other metro,12285,15901,1026.86471,24.2392536,13.937409,0,2,2,3,False,False
+18,Avon,42.132461,-71.054013,Norfolk,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,3442,4443,1035.42298,21.1810013,10.6839517,0,2,2,3,False,False
+19,Ayer,42.566573,-71.575135,Middlesex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,5539,7287,814.280925,25.9096361,24.0212175,0,2,2,5,False,False
+20,Barnstable,41.661478,-70.356951,Barnstable,70900,M5,"Barnstable Town, MA",Other metro,37323,47821,797.947606,32.1544891,4.72284694,0,3,2,1,False,False
+21,Barre,42.418884,-72.112077,Worcester,79600,M5,"Worcester, MA-CT",Other metro,3661,5113,115.295285,20.4281891,17.2025723,0,2,1,4,False,False
+22,Becket,42.286459,-73.084813,Berkshire,,,,Outside NECTAs,1341,1755,38.0983393,23.8866397,13.908046,0.56980057,2,1,3,False,False
+23,Bedford,42.499332,-71.281901,Middlesex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,9623,12595,921.900161,57.3988566,15.8882928,0,5,2,4,False,False
+24,Belchertown,42.27901,-72.400468,Hampshire,78100,M5,"Springfield, MA-CT",Other metro,9429,12968,246.53055,31.4669784,9.1963546,0,3,1,2,False,False
+25,Bellingham,42.076682,-71.47449,Norfolk,77200,M5,"Providence-Warwick, RI-MA",Other metro,11204,15314,834.868887,21.9745223,14.8839907,0,2,2,4,False,False
+26,Belmont,42.395317,-71.180284,Middlesex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,18707,24194,5205.24957,63.1127033,6.91878292,0,5,4,2,False,False
+27,Berkley,41.838061,-71.077615,Bristol,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,3998,5749,348.149942,20.7837838,16.9631512,0,2,1,4,False,False
+28,Berlin,42.384929,-71.633889,Worcester,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,1784,2380,183.457951,36.4083641,20.0479233,0,4,1,5,False,False
+29,Bernardston,42.691851,-72.55984,Franklin,73300,M6,"Greenfield Town, MA",Micropolitan,1662,2155,92.1333903,19.5297191,14.1238012,0,2,1,3,False,False
+30,Beverly,42.556659,-70.84496,Essex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,31207,39862,2641.61696,36.5360258,13.3000146,2.89247905,4,3,3,False,False
+31,Billerica,42.559674,-71.260948,Middlesex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,28947,38981,1524.24337,23.4399601,16.394945,0,2,3,4,False,False
+32,Blackstone,42.039991,-71.532406,Worcester,77200,M5,"Providence-Warwick, RI-MA",Other metro,6361,8804,792.367924,16.3340985,21.7675596,0,1,2,5,False,False
+33,Blandford,42.190191,-72.954263,Hampden,78100,M5,"Springfield, MA-CT",Other metro,921,1214,23.5376234,25.8333333,18.6011905,0,2,1,5,False,False
+34,Bolton,42.439933,-71.601885,Worcester,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,2885,4148,207.961496,67.3049133,18.2809773,0,5,1,5,False,False
+35,Boston,42.338551,-71.018253,Suffolk,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston,472582,589141,12187.191,35.5564737,6.05088523,3.4414512,3,5,1,False,False
+36,Bourne,41.71746,-70.591824,Barnstable,70900,M5,"Barnstable Town, MA",Other metro,14630,18721,460.360006,27.1973337,7.2259429,3.57886865,3,1,2,False,False
+37,Boxborough,42.485985,-71.520985,Middlesex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,3381,4868,473.310647,72.1348315,19.0127971,0,5,1,5,False,False
+38,Boxford,42.683108,-71.027188,Essex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,5370,7921,336.205433,62.8189793,15.2358855,0,5,1,4,False,False
+39,Boylston,42.355049,-71.716157,Worcester,79600,M5,"Worcester, MA-CT",Other metro,3034,4008,249.610762,37.7226685,19.4151486,0,4,1,5,False,False
+40,Braintree,42.206188,-71.00232,Norfolk,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,26230,33828,2457.89435,31.795915,6.71437715,0,3,3,2,False,False
+41,Brewster,41.747513,-70.066223,Barnstable,70900,M5,"Barnstable Town, MA",Other metro,7988,10094,439.979078,40.6018028,3.33896872,0,4,1,1,False,False
+42,Bridgewater,41.972376,-70.978773,Plymouth,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,19420,25185,924.321944,29.5564311,8.117222,6.91681556,3,2,2,False,False
+43,Brimfield,42.128176,-72.205352,Hampden,79600,M5,"Worcester, MA-CT",Other metro,2427,3339,96.0282994,27.9090504,19.6067091,0,3,1,5,False,False
+44,Brockton,42.082543,-71.024638,Plymouth,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,68050,94304,4420.7763,13.963115,14.4807331,0,1,4,3,False,False
+45,Brookfield,42.180807,-72.107888,Worcester,79600,M5,"Worcester, MA-CT",Other metro,2260,3051,196.496426,16.7788462,20.9899749,0,1,1,5,False,False
+46,Brookline,42.323853,-71.142003,Norfolk,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,47604,57107,8447.78107,76.9483682,4.75040504,1.22051587,5,5,1,False,False
+47,Buckland,42.592092,-72.788605,Franklin,,,,Outside NECTAs,1494,1991,101.235572,25.2363636,18.4186882,0,2,1,5,False,False
+48,Burlington,42.503227,-71.201713,Middlesex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,17483,22876,1946.89362,42.6154806,14.6210112,0,4,3,4,False,False
+49,Cambridge,42.376043,-71.11868,Middlesex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,87908,101355,15854.0591,65.1300611,5.11904127,13.0225445,5,5,1,False,True
+50,Canton,42.175737,-71.125385,Norfolk,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,15869,20775,1108.23642,44.7490137,10.172218,0,5,2,3,False,False
+51,Carlisle,42.536807,-71.361324,Middlesex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,3272,4717,308.825455,83.4075016,15.1540734,0,5,1,4,False,False
+52,Carver,41.875179,-70.746715,Plymouth,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,8118,11163,299.228006,13.8090699,12.7937798,0,1,1,3,False,False
+53,Charlemont,42.63313,-72.854712,Franklin,,,,Outside NECTAs,1017,1358,51.7313626,28.9501591,14.7453083,0,3,1,4,False,False
+54,Charlton,42.133935,-71.968025,Worcester,79600,M5,"Worcester, MA-CT",Other metro,7887,11263,267.028616,26.4329897,16.6553365,0,3,1,4,False,False
+55,Chatham,41.621629,-69.981956,Barnstable,70900,M5,"Barnstable Town, MA",Other metro,5746,6625,409.684002,42.7445951,4.87371042,0,4,1,1,False,False
+56,Chelmsford,42.597055,-71.3697,Middlesex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,25403,33858,1512.80104,43.9798766,19.5354214,0,4,3,5,False,False
+57,Chelsea,42.396824,-71.031348,Suffolk,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,25512,35080,15808.9229,10.0199102,15.0990663,0,1,5,4,False,False
+58,Cheshire,42.565107,-73.149142,Berkshire,76600,M5,"Pittsfield, MA",Other metro,2606,3401,126.846188,20.5245629,13.5730858,0,2,1,3,False,False
+59,Chester,42.269728,-72.934495,Hampden,78100,M5,"Springfield, MA-CT",Other metro,981,1308,35.7504031,17.4364896,20.3840473,0,1,1,5,False,False
+60,Chesterfield,42.377852,-72.841984,Hampshire,78100,M5,"Springfield, MA-CT",Other metro,892,1201,38.9315699,24.8768473,15.6432749,0,2,1,4,False,False
+61,Chicopee,42.177586,-72.570189,Hampden,78100,M5,"Springfield, MA-CT",Other metro,42284,54653,2385.96874,12.3252421,22.3104945,0.347647888,1,3,5,True,False
+62,Chilmark,41.303014,-70.778694,Dukes,78500,M6,"Vineyard Haven, MA",Micropolitan,668,843,44.28684,57.165109,3.65296804,0,5,1,1,False,False
+63,Clarksburg,42.72272,-73.105818,Berkshire,76150,M6,"North Adams, MA-VT",Micropolitan,1302,1686,132.850051,15.2356902,15.5813953,0,1,1,4,False,False
+64,Clinton,42.411887,-71.690005,Worcester,79600,M5,"Worcester, MA-CT",Other metro,10342,13435,2376.61419,23.0277866,25.0764081,0,2,3,5,False,False
+65,Cohasset,42.262428,-70.798883,Norfolk,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,5236,7261,742.054165,60.7319486,5.3861499,0,5,2,1,False,False
+66,Colrain,42.694731,-72.710956,Franklin,73300,M6,"Greenfield Town, MA",Micropolitan,1310,1813,42.0815635,24.6882793,18.2795699,0,2,1,5,False,False
+67,Concord,42.462911,-71.364496,Middlesex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,12730,16993,693.224004,66.1135081,9.80313379,0,5,1,2,False,False
+68,Conway,42.508567,-72.707159,Franklin,78100,M5,"Springfield, MA-CT",Other metro,1354,1809,47.9573712,46.8675654,9.21919097,0,5,1,2,False,False
+69,Cummington,42.465495,-72.918267,Hampshire,78100,M5,"Springfield, MA-CT",Other metro,705,978,42.6366728,40.2962963,11.5226337,0,4,1,3,False,False
+70,Dalton,42.479819,-73.153776,Berkshire,76600,M5,"Pittsfield, MA",Other metro,5116,6892,316.582453,28.0017061,19.1618497,0,3,1,5,False,False
+71,Danvers,42.574174,-70.950516,Essex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,19370,25212,1898.77994,33.0201946,12.288822,0.856734888,3,3,3,False,False
+72,Dartmouth,41.56651,-70.958229,Bristol,75550,M5,"New Bedford, MA",Other metro,24404,30666,503.331911,24.5632373,15.2076945,7.03384856,2,1,4,False,False
+73,Dedham,42.246872,-71.179462,Norfolk,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,18256,23464,2284.71276,32.9660617,6.59920061,0,3,3,2,False,False
+74,Deerfield,42.517967,-72.613139,Franklin,78100,M5,"Springfield, MA-CT",Other metro,3683,4750,146.591365,35.4093567,10.2025506,0,3,1,3,False,False
+75,Dennis,41.706123,-70.164823,Barnstable,70900,M5,"Barnstable Town, MA",Other metro,13276,15973,775.53894,30.9709821,3.66906475,0,3,2,1,False,False
+76,Dighton,41.829273,-71.152087,Bristol,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,4561,6175,280.286869,25.1029804,14.5028884,0,2,1,4,False,False
+77,Douglas,42.053072,-71.752241,Worcester,79600,M5,"Worcester, MA-CT",Other metro,4960,7045,193.299676,24.0486726,21.1676955,0,2,1,5,False,False
+78,Dover,42.23416,-71.291167,Norfolk,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,3804,5558,368.177001,77.8025655,6.06957809,0,5,1,1,False,False
+79,Dracut,42.679723,-71.30068,Middlesex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,21271,28562,1381.47521,20.1303781,18.9544622,0,2,2,5,False,False
+80,Dudley,42.053778,-71.935075,Worcester,79600,M5,"Worcester, MA-CT",Other metro,7556,10036,481.758833,20.9893666,21.0015232,4.2746114,2,1,5,False,False
+81,Dunstable,42.676149,-71.499772,Middlesex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,1948,2829,171.91298,44.2025041,17.7295918,0,4,1,4,False,False
+82,Duxbury,42.044407,-70.70606,Plymouth,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,10036,14248,601.156069,59.61559,6.6637311,0,5,1,2,False,False
+83,East Bridgewater,42.037116,-70.942178,Plymouth,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,9364,12974,752.901578,22.2222222,11.1802162,0,2,2,3,False,False
+84,East Brookfield,42.209682,-72.040178,Worcester,79600,M5,"Worcester, MA-CT",Other metro,1560,2097,212.591241,16.2464986,24.1409692,0,1,1,5,False,False
+85,East Longmeadow,42.062378,-72.498111,Hampden,78100,M5,"Springfield, MA-CT",Other metro,10609,14100,1089.98145,32.7943868,15.0107836,0,3,2,4,False,False
+86,Eastham,41.841572,-69.988926,Barnstable,70900,M5,"Barnstable Town, MA",Other metro,4488,5453,390.392325,35.2773149,4.98699046,0,3,1,1,False,False
+87,Easthampton,42.265435,-72.670813,Hampshire,78100,M5,"Springfield, MA-CT",Other metro,12612,15994,1200.66061,23.9591516,17.8463939,0,2,2,4,False,False
+88,Easton,42.039187,-71.109,Bristol,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,16848,22299,775.347705,39.6141156,9.03007337,7.45324902,4,2,2,False,False
+89,Edgartown,41.375934,-70.48076,Dukes,78500,M6,"Vineyard Haven, MA",Micropolitan,2936,3779,140.939097,35.6774669,3.08151093,0,4,1,1,False,False
+90,Egremont,42.173533,-73.444931,Berkshire,,,,Outside NECTAs,1099,1345,72.0484251,43.1906615,6.18982118,0,4,1,1,False,False
+91,Erving,42.613418,-72.426428,Franklin,73300,M6,"Greenfield Town, MA",Micropolitan,1131,1467,106.366009,11.5830116,18.8235294,0,1,1,5,False,False
+92,Essex,42.640451,-70.771165,Essex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,2475,3267,233.992265,36.2719298,12.4781341,0,4,1,3,False,False
+93,Everett,42.405938,-71.054649,Middlesex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,29806,38037,11134.9532,14.6672222,10.5205419,0,1,5,3,False,False
+94,Fairhaven,41.633667,-70.871362,Bristol,75550,M5,"New Bedford, MA",Other metro,12653,16159,1304.93418,16.9424676,15.028463,0,1,2,4,False,False
+95,Fall River,41.725351,-71.094162,Bristol,77200,M5,"Providence-Warwick, RI-MA",Other metro,69759,91938,2775.65438,10.7033689,24.3282754,0,1,3,5,True,False
+96,Falmouth,41.594889,-70.599245,Barnstable,70900,M5,"Barnstable Town, MA",Other metro,25896,32660,741.295565,35.9723132,4.73475957,0.0704225352,4,2,1,False,False
+97,Fitchburg,42.601977,-71.81587,Worcester,74500,M5,"Leominster-Gardner, MA",Other metro,28998,39102,1405.33353,15.4084382,23.3006387,2.46534704,1,2,5,True,False
+98,Florida,42.680041,-73.015814,Berkshire,76150,M6,"North Adams, MA-VT",Micropolitan,506,676,27.7492714,14.9779736,23.8764045,0,1,1,5,False,False
+99,Foxborough,42.061338,-71.245802,Norfolk,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,11948,16246,818.190975,37.502269,13.0941394,0,4,2,3,False,False
+100,Framingham,42.307905,-71.436196,Middlesex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,52575,66910,2671.69781,42.3268119,11.4899096,1.84277388,4,3,3,False,False
+101,Franklin,42.084858,-71.410571,Norfolk,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,20595,29560,1109.65126,42.6932109,14.678838,1.86738836,4,2,4,False,False
+102,Freetown,41.779379,-71.019526,Bristol,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,6387,8472,245.814595,21.6962872,14.0752864,0,2,1,3,False,False
+103,Gardner,42.584206,-71.988737,Worcester,74500,M5,"Leominster-Gardner, MA",Other metro,15841,20770,941.181802,15.2316954,26.7283501,0,1,2,5,False,False
+104,Aquinnah,41.334,-70.823432,Dukes,78500,M6,"Vineyard Haven, MA",Micropolitan,257,344,64.5282311,41.6309013,6.59340659,0,4,1,2,False,False
+105,Georgetown,42.726226,-70.983318,Essex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,5264,7377,573.683801,38.4062436,15.9026159,0,4,1,4,False,False
+106,Gill,42.624101,-72.508607,Franklin,73300,M6,"Greenfield Town, MA",Micropolitan,1040,1363,98.983297,27.9288703,15.9001314,0,3,1,4,False,False
+107,Gloucester,42.62885,-70.685875,Essex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,23614,30273,1155.54622,27.4932864,16.6906099,0,3,2,4,False,False
+108,Goshen,42.437627,-72.811141,Hampshire,78100,M5,"Springfield, MA-CT",Other metro,719,921,53.2339171,30.10279,10.6032907,0,3,1,3,False,False
+109,Gosnold,41.44311,-70.862707,Dukes,,,,Outside NECTAs,71,86,6.52206886,20.6896552,0,0,2,1,1,False,False
+110,Grafton,42.209151,-71.683644,Worcester,79600,M5,"Worcester, MA-CT",Other metro,11058,14894,653.159672,34.750996,17.667087,0,3,1,4,False,False
+111,Granby,42.244949,-72.500143,Hampshire,78100,M5,"Springfield, MA-CT",Other metro,4568,6132,220.472441,23.0267922,12.0437956,0.652315721,2,1,3,False,False
+112,Granville,42.087356,-72.90835,Hampden,78100,M5,"Springfield, MA-CT",Other metro,1101,1521,35.943851,31.3181368,19.4174757,0,3,1,5,False,False
+113,Great Barrington,42.221696,-73.333175,Berkshire,,,,Outside NECTAs,5828,7527,167.942167,33.3009142,9.41489362,4.11850671,3,1,2,False,False
+114,Greenfield,42.614671,-72.597063,Franklin,73300,M6,"Greenfield Town, MA",Micropolitan,14194,18168,848.456545,24.2429022,15.531243,0,2,2,4,False,False
+115,Groton,42.611636,-71.564743,Middlesex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,6430,9547,291.289092,53.8359788,18.2435212,0,5,1,5,False,False
+116,Groveland,42.7539,-71.015935,Essex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,4251,6038,679.954955,34.1506572,15.6122128,0,3,1,4,False,False
+117,Hadley,42.356491,-72.568632,Hampshire,78100,M5,"Springfield, MA-CT",Other metro,3834,4793,207.632993,40.2467011,6.7018684,0,4,1,2,False,False
+118,Halifax,42.002634,-70.863706,Plymouth,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,5594,7500,469.512959,21.2174594,9.65534719,0,2,1,2,False,False
+119,Hamilton,42.626223,-70.85723,Essex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,6035,8315,586.513367,52.5162925,9.61791831,7.72098617,5,1,2,False,False
+120,Hampden,42.071188,-72.417718,Hampden,78100,M5,"Springfield, MA-CT",Other metro,3810,5171,263.678548,32.4286118,14.21092,0,3,1,3,False,False
+121,Hancock,42.530004,-73.316635,Berkshire,76600,M5,"Pittsfield, MA",Other metro,547,721,20.205134,29.4797688,9.97304582,0,3,1,3,False,False
+122,Hanover,42.122956,-70.85631,Plymouth,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,9243,13164,847.213284,38.3187515,8.67586612,0,4,2,2,False,False
+123,Hanson,42.05024,-70.867359,Plymouth,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,6813,9495,632.199214,24.5574143,9.53414923,0,2,1,2,False,False
+124,Hardwick,42.353221,-72.217113,Worcester,79600,M5,"Worcester, MA-CT",Other metro,1888,2622,67.9239418,21.2316716,16.9341894,0,2,1,4,False,False
+125,Harvard,42.504256,-71.588513,Worcester,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,4391,5981,226.201732,65.1009978,17.9072276,0,5,1,5,False,False
+126,Harwich,41.697108,-70.070167,Barnstable,70900,M5,"Barnstable Town, MA",Other metro,10123,12386,593.085616,32.4206143,3.52941176,0,3,1,1,False,False
+127,Hatfield,42.389402,-72.616806,Hampshire,78100,M5,"Springfield, MA-CT",Other metro,2575,3249,204.365329,28.9046231,8.32466181,0,3,1,2,False,False
+128,Haverhill,42.782945,-71.087436,Essex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,43817,58969,1784.99213,23.3877115,22.1626904,0.537570588,2,3,5,True,False
+129,Hawley,42.575572,-72.900789,Franklin,,,,Outside NECTAs,257,336,11.0207295,23.2365145,18.2926829,0,2,1,5,False,False
+130,Heath,42.693268,-72.823116,Franklin,73300,M6,"Greenfield Town, MA",Micropolitan,574,805,32.3267207,29.5112782,10.5726872,0,3,1,3,False,False
+131,Hingham,42.224319,-70.880673,Plymouth,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,14367,19882,895.545246,57.5215374,5.91654557,0,5,2,1,False,False
+132,Hinsdale,42.435827,-73.112812,Berkshire,76600,M5,"Pittsfield, MA",Other metro,1392,1872,90.3039074,23.5481305,16.1256545,0,2,1,4,False,False
+133,Holbrook,42.140346,-70.997861,Norfolk,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,8305,10785,1486.56099,18.2432432,11.8817302,0,2,3,3,False,False
+134,Holden,42.355801,-71.862574,Worcester,79600,M5,"Worcester, MA-CT",Other metro,11397,15621,445.258387,45.4064272,15.604534,0,5,1,4,False,False
+135,Holland,42.046783,-72.180212,Hampden,79600,M5,"Worcester, MA-CT",Other metro,1736,2407,195.977854,19.7877653,18.7975647,0,2,1,5,False,False
+136,Holliston,42.195951,-71.45343,Middlesex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,9660,13801,739.841321,50.7929467,13.3783974,0,5,2,3,False,False
+137,Holyoke,42.211658,-72.642448,Hampden,78100,M5,"Springfield, MA-CT",Other metro,28098,39838,1882.25845,16.9325554,16.4533944,0,1,3,4,False,False
+138,Hopedale,42.123007,-71.531404,Worcester,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,4360,5907,1140.34749,27.9881948,18.319107,0,3,2,5,False,False
+139,Hopkinton,42.224096,-71.540489,Middlesex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,8929,13346,508.903718,57.6955124,16.1660377,0,5,1,4,False,False
+140,Hubbardston,42.495111,-72.002339,Worcester,74500,M5,"Leominster-Gardner, MA",Other metro,2694,3909,95.2137377,33.8258786,22.4334601,0,3,1,5,False,False
+141,Hudson,42.389071,-71.545864,Middlesex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,13766,18113,1571.35421,28.4008597,24.9800955,0,3,3,5,False,False
+142,Hull,42.340233,-70.883301,Plymouth,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,8612,11050,3847.49304,30.0867161,5.98639456,0,3,4,1,False,False
+143,Huntington,42.281797,-72.862646,Hampshire,78100,M5,"Springfield, MA-CT",Other metro,1572,2174,82.6144784,20.153417,18.7817259,0,2,1,5,False,False
+144,Ipswich,42.695981,-70.835648,Essex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,10002,12987,404.51643,41.3919021,11.0192837,0,4,1,3,False,False
+145,Kingston,41.987196,-70.741942,Plymouth,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,8544,11780,631.838661,31.6756893,5.78426264,0,3,1,1,False,False
+146,Lakeville,41.834384,-70.956826,Plymouth,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,7126,9821,331.824171,32.718476,12.4806502,0,3,1,3,False,False
+147,Lancaster,42.483569,-71.675585,Worcester,79600,M5,"Worcester, MA-CT",Other metro,5775,7380,268.666497,30.9480858,21.4172228,4.22764228,3,1,5,False,False
+148,Lanesborough,42.535875,-73.241091,Berkshire,76600,M5,"Pittsfield, MA",Other metro,2274,2990,103.625147,25.8002867,12.4460875,0,2,1,3,False,False
+149,Lawrence,42.700273,-71.161357,Essex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,49024,72043,10394.3154,9.96091842,26.2144964,0,1,5,5,True,False
+150,Lee,42.303174,-73.233924,Berkshire,76600,M5,"Pittsfield, MA",Other metro,4662,5985,228.906907,24.8864451,13.0083825,0,2,1,3,False,False
+151,Leicester,42.238427,-71.91234,Worcester,79600,M5,"Worcester, MA-CT",Other metro,7752,10471,450.152616,20.3170875,15.5507559,1.82408557,2,1,4,False,False
+152,Lenox,42.367858,-73.269763,Berkshire,76600,M5,"Pittsfield, MA",Other metro,4019,5077,239.289249,47.5339909,11.3175676,0,5,1,3,False,False
+153,Leominster,42.520876,-71.770611,Worcester,74500,M5,"Leominster-Gardner, MA",Other metro,30762,41303,1432.98754,21.9412167,25.4586816,0,2,3,5,True,False
+154,Leverett,42.468898,-72.484579,Franklin,78100,M5,"Springfield, MA-CT",Other metro,1275,1663,72.9706011,65.0306748,5.40827147,0,5,1,1,False,False
+155,Lexington,42.445222,-71.230015,Middlesex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,22352,30355,1847.08531,69.0725522,9.9747216,0,5,3,3,False,False
+156,Leyden,42.697579,-72.627606,Franklin,73300,M6,"Greenfield Town, MA",Micropolitan,564,772,43.0371279,26.4150943,15.0442478,0,3,1,4,False,False
+157,Lincoln,42.425506,-71.310812,Middlesex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,5582,8056,566.127899,69.1919192,5.6568779,0,5,1,1,False,False
+158,Littleton,42.535931,-71.490569,Middlesex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,5965,8184,495.519496,48.1382026,18.2918315,0,5,1,5,False,False
+159,Longmeadow,42.048054,-72.569275,Hampden,78100,M5,"Springfield, MA-CT",Other metro,11444,15633,1719.9912,60.7096415,9.21139828,1.1578072,5,3,2,False,False
+160,Lowell,42.638995,-71.32102,Middlesex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,76826,105167,7726.61818,18.1229723,24.2421703,1.80474864,1,4,5,True,False
+161,Ludlow,42.183577,-72.457812,Hampden,78100,M5,"Springfield, MA-CT",Other metro,16781,21209,779.857332,14.7605215,18.9956332,0,1,2,5,False,False
+162,Lunenburg,42.582607,-71.720464,Worcester,74500,M5,"Leominster-Gardner, MA",Other metro,6974,9401,356.260421,31.5138395,16.4320193,0,3,1,4,False,False
+163,Lynn,42.474766,-70.962035,Essex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,64999,89050,8292.20598,16.3540189,14.6624876,0,1,5,4,False,False
+164,Lynnfield,42.534146,-71.038333,Essex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,8676,11542,1171.06331,49.3389349,12.142206,0,5,2,3,False,False
+165,Malden,42.42938,-71.058706,Middlesex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,45102,56340,11169.7066,26.1535049,9.48734241,0,2,5,2,False,False
+166,Manchester-By-The-Sea,42.562563,-70.760557,Essex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,3978,5228,566.413868,55.9935205,9.18795273,0,5,1,2,False,False
+167,Mansfield,42.017302,-71.21642,Bristol,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,15386,22414,1114.90251,42.1291766,14.0757392,0,4,2,3,False,False
+168,Marblehead,42.495629,-70.83582,Essex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,15507,20377,4653.34551,61.4982342,8.48484848,0,5,4,2,False,False
+169,Marion,41.706839,-70.75096,Plymouth,70900,M5,"Barnstable Town, MA",Other metro,3838,5123,362.61325,49.2566079,9.41358025,0,5,1,2,False,False
+170,Marlborough,42.349617,-71.547214,Middlesex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,27824,36255,1738.01534,35.6067733,17.2334039,0,4,3,4,False,False
+171,Marshfield,42.115139,-70.710331,Plymouth,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,17660,24324,849.064507,35.8689651,8.13356164,0,4,2,2,False,False
+172,Mashpee,41.617623,-70.492713,Barnstable,70900,M5,"Barnstable Town, MA",Other metro,9752,12946,553.271507,32.4472158,6.81261232,0,3,1,2,False,False
+173,Mattapoisett,41.661363,-70.812024,Plymouth,75550,M5,"New Bedford, MA",Other metro,4772,6268,361.476355,42.8950863,11.5896137,0,4,1,3,False,False
+174,Maynard,42.425955,-71.456256,Middlesex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,7991,10433,2002.87963,38.2102848,15.6998314,0,4,3,4,False,False
+175,Medfield,42.184599,-71.305307,Norfolk,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,8151,12273,851.759317,62.1007531,6.37374088,0,5,2,1,False,False
+176,Medford,42.423844,-71.109231,Middlesex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,45756,55765,6884.5679,31.7061516,8.33792723,2.81359276,3,4,2,False,False
+177,Medway,42.156203,-71.430345,Norfolk,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,8483,12448,1078.96334,43.5175879,14.545728,0,4,2,4,False,False
+178,Melrose,42.455723,-71.059019,Middlesex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,21165,27134,5794.14905,40.0568615,7.99319728,0,4,4,2,False,False
+179,Mendon,42.09387,-71.544519,Worcester,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,3725,5286,297.51787,35.8870968,15.4085873,0,4,1,4,False,False
+180,Merrimac,42.838603,-71.011997,Essex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,4359,6138,722.202612,30.805336,20.6680585,0,3,1,5,False,False
+181,Methuen,42.742641,-71.178651,Essex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,32958,43789,1971.41185,22.9824444,21.6578568,0,2,3,5,True,False
+182,Middleborough,41.878004,-70.869267,Plymouth,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,14423,19941,288.820011,19.5774107,12.1363899,0,2,1,3,False,False
+183,Middlefield,42.367352,-73.023989,Hampshire,78100,M5,"Springfield, MA-CT",Other metro,417,542,22.4905598,28.0788177,16.3934426,0,3,1,4,False,False
+184,Middleton,42.610513,-71.007118,Essex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,5965,7744,575.890533,29.3154762,12.5518058,0,3,1,3,False,False
+185,Milford,42.158692,-71.521419,Worcester,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,20152,26799,1816.63503,26.6836293,19.9080724,0,3,3,5,False,False
+186,Millbury,42.192246,-71.777649,Worcester,79600,M5,"Worcester, MA-CT",Other metro,9835,12784,813.386779,17.7901166,18.2057276,0,1,2,5,False,False
+187,Millis,42.173103,-71.363756,Norfolk,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,5774,7902,656.694091,37.5069355,10.5632157,0,4,1,3,False,False
+188,Millville,42.036642,-71.578779,Worcester,77200,M5,"Providence-Warwick, RI-MA",Other metro,1875,2724,560.263266,20.4439252,19.6744515,0,2,1,5,False,False
+189,Milton,42.241559,-71.082437,Norfolk,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,19341,26062,2003.07432,52.1881582,4.96203697,2.88926406,5,3,1,False,False
+190,Monroe,42.727772,-72.985346,Franklin,76150,M6,"North Adams, MA-VT",Micropolitan,70,93,8.7021615,16.6666667,4.76190476,0,1,1,1,False,False
+191,Monson,42.093596,-72.321494,Hampden,78100,M5,"Springfield, MA-CT",Other metro,6251,8359,189.015014,22.4819828,20.4604795,0,2,1,5,False,False
+192,Montague,42.556617,-72.517075,Franklin,73300,M6,"Greenfield Town, MA",Micropolitan,6540,8489,281.577551,18.9946999,14.3402529,0,2,1,3,False,False
+193,Monterey,42.186893,-73.223105,Berkshire,,,,Outside NECTAs,773,934,35.3306098,51.5239478,7.64587525,0,5,1,2,False,False
+194,Montgomery,42.220395,-72.834999,Hampden,78100,M5,"Springfield, MA-CT",Other metro,504,654,43.7399679,33.5511983,16.2162162,0,3,1,4,False,False
+195,Mount Washington,42.09092,-73.470197,Berkshire,,,,Outside NECTAs,108,130,5.84243405,42.1052632,6.17283951,0,4,1,1,False,False
+196,Nahant,42.41824,-70.932728,Essex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,2956,3632,3375.46468,47.4733096,9.75103734,0,5,4,2,False,False
+197,Nantucket,41.293392,-70.102164,Nantucket,,,,Outside NECTAs,7692,9520,206.096294,38.4317661,3.19207485,0,4,1,1,False,False
+198,Natick,42.284822,-71.348811,Middlesex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,24769,32170,2150.54482,52.5277276,8.35807518,0,5,3,2,False,False
+199,Needham,42.281593,-71.242414,Norfolk,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,21335,28911,2350.87006,64.880892,6.81228374,1.49769984,5,3,2,False,False
+200,New Ashford,42.613517,-73.225778,Berkshire,76150,M6,"North Adams, MA-VT",Micropolitan,185,247,18.3493054,41.4201183,4.28571429,0,4,1,1,False,False
+201,New Bedford,41.661303,-70.937913,Bristol,75550,M5,"New Bedford, MA",Other metro,70441,93768,4688.4,10.7164271,20.7447638,0,1,4,5,True,False
+202,New Braintree,42.326183,-72.133431,Worcester,79600,M5,"Worcester, MA-CT",Other metro,655,927,44.6488778,21.3921902,16.8958743,0,2,1,4,False,False
+203,New Marlborough,42.09836,-73.245866,Berkshire,,,,Outside NECTAs,1125,1494,31.8652021,33.0392157,12.4010554,0,3,1,3,False,False
+204,New Salem,42.458551,-72.327191,Franklin,78100,M5,"Springfield, MA-CT",Other metro,704,929,20.756066,39.5245171,15.6308851,0,4,1,4,False,False
+205,Newbury,42.770406,-70.872417,Essex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,4897,6717,287.395174,43.8808547,13.137863,0,4,1,3,False,False
+206,Newburyport,42.812141,-70.886646,Essex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,13638,17189,2058.56287,42.2609779,15.504872,0,4,3,4,False,False
+207,Newton,42.331768,-71.2084,Middlesex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,66018,83829,4702.09782,68.036126,6.59069705,5.65913944,5,4,1,False,False
+208,Norfolk,42.116244,-71.329274,Norfolk,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,7611,10460,702.107665,37.8975514,9.50124125,0,4,1,2,False,False
+209,North Adams,42.675565,-73.118114,Berkshire,76150,M6,"North Adams, MA-VT",Micropolitan,11399,14681,721.53143,13.9960893,14.3958488,3.93024998,1,1,3,False,False
+210,North Andover,42.673909,-71.091334,Essex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,20276,27202,1034.96557,50.3168855,17.2229338,4.83787957,5,2,4,False,False
+211,North Attleborough,41.970454,-71.33493,Bristol,77200,M5,"Providence-Warwick, RI-MA",Other metro,19852,27143,1439.48876,33.4626684,19.1829604,0,3,3,5,False,False
+212,North Brookfield,42.267564,-72.066876,Worcester,79600,M5,"Worcester, MA-CT",Other metro,3407,4683,220.179604,17.6451613,18.3848797,0,1,1,5,False,False
+213,North Reading,42.578401,-71.084448,Middlesex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,10026,13837,1051.68351,40.9502262,11.9025305,0,4,2,3,False,False
+214,Northampton,42.327044,-72.67463,Hampshire,78100,M5,"Springfield, MA-CT",Other metro,24061,28978,846.171816,46.0840012,8.24995396,7.83352888,5,2,2,False,False
+215,Northborough,42.323342,-71.646236,Worcester,79600,M5,"Worcester, MA-CT",Other metro,9881,14013,758.443386,51.0465242,20.087801,0,5,2,5,False,False
+216,Northbridge,42.128937,-71.655787,Worcester,79600,M5,"Worcester, MA-CT",Other metro,9558,13182,763.465771,23.6707856,20.2900787,0,2,2,5,False,False
+217,Northfield,42.677091,-72.453876,Franklin,73300,M6,"Greenfield Town, MA",Micropolitan,2175,2951,86.1278931,30.7730924,12.2965642,0.372754998,3,1,3,False,False
+218,Norton,41.965341,-71.18178,Bristol,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,13175,18036,648.007761,30.8216027,16.0918278,7.61809714,3,1,4,False,False
+219,Norwell,42.164569,-70.818844,Plymouth,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,6973,9765,466.532894,51.8738574,7.55802013,0,5,1,2,False,False
+220,Norwood,42.187364,-71.195971,Norfolk,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,22652,28587,2754.31159,39.2149317,8.10864525,0,4,3,2,False,False
+221,Oak Bluffs,41.45716,-70.556101,Dukes,78500,M6,"Vineyard Haven, MA",Micropolitan,2875,3713,509.467618,32.2792133,2.22222222,0,3,1,1,False,False
+222,Oakham,42.350862,-72.044248,Worcester,79600,M5,"Worcester, MA-CT",Other metro,1177,1673,80.3515681,30.6902985,19.8882682,0,3,1,5,False,False
+223,Orange,42.605437,-72.292074,Franklin,70450,M6,"Athol, MA",Micropolitan,5514,7518,214.414055,15.8707865,30.4780326,0,1,1,5,False,False
+224,Orleans,41.765676,-69.966195,Barnstable,70900,M5,"Barnstable Town, MA",Other metro,5468,6341,447.715879,45.0782144,3.48336595,0,5,1,1,False,False
+225,Otis,42.204346,-73.084962,Berkshire,,,,Outside NECTAs,1068,1365,38.3847473,25.0517598,13.5327635,0,2,1,3,False,False
+226,Oxford,42.12826,-71.8671,Worcester,79600,M5,"Worcester, MA-CT",Other metro,9872,13352,503.52604,17.7333785,17.2274187,0,1,1,4,False,False
+227,Palmer,42.188862,-72.30648,Hampden,78100,M5,"Springfield, MA-CT",Other metro,9349,12497,395.812878,13.5252644,21.4207135,0,1,1,5,False,False
+228,Paxton,42.311693,-71.940282,Worcester,79600,M5,"Worcester, MA-CT",Other metro,3338,4386,298.590782,44.2497262,13.7651822,8.68673051,4,1,3,False,False
+229,Peabody,42.53431,-70.969443,Essex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,37413,48129,2964.33851,23.1020599,14.2722156,0,2,3,3,False,False
+230,Pelham,42.371648,-72.412488,Hampshire,78100,M5,"Springfield, MA-CT",Other metro,1077,1403,55.8897343,60.8290155,3.23785803,0,5,1,1,False,False
+231,Pembroke,42.067804,-70.805713,Plymouth,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,12081,16927,776.895539,28.5263063,9.03479237,0,3,2,2,False,False
+232,Pepperell,42.670643,-71.602858,Middlesex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,7728,11142,493.620415,32.8315412,22.5888325,0,3,1,5,False,False
+233,Peru,42.408169,-73.03534,Berkshire,76600,M5,"Pittsfield, MA",Other metro,593,821,31.6609464,18.9393939,21.3114754,0,2,1,5,False,False
+234,Petersham,42.459222,-72.216335,Worcester,74500,M5,"Leominster-Gardner, MA",Other metro,916,1180,21.7579702,45.9930314,12.2278057,1.52542373,5,1,3,False,False
+235,Phillipston,42.55595,-72.150895,Worcester,74500,M5,"Leominster-Gardner, MA",Other metro,1147,1621,66.8453608,16.1931818,23.255814,0,1,1,5,False,False
+236,Pittsfield,42.45184,-73.260685,Berkshire,76600,M5,"Pittsfield, MA",Other metro,35190,45793,1131.58545,20.4940274,12.7950719,0,2,2,3,False,False
+237,Plainfield,42.512353,-72.918666,Hampshire,78100,M5,"Springfield, MA-CT",Other metro,443,589,27.8842967,30.8433735,10.3202847,0,3,1,3,False,False
+238,Plainville,42.012838,-71.336188,Norfolk,77200,M5,"Providence-Warwick, RI-MA",Other metro,5721,7683,699.217328,28.3008037,15.3882243,0,3,1,4,False,False
+239,Plymouth,41.894085,-70.61861,Plymouth,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,38358,51701,536.161696,26.4130842,8.00649803,0,2,1,2,False,False
+240,Plympton,41.9591,-70.802753,Plymouth,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,1884,2637,179.619917,27.2567409,10.7723577,0,3,1,3,False,False
+241,Princeton,42.454125,-71.87754,Worcester,79600,M5,"Worcester, MA-CT",Other metro,2383,3353,94.6319711,54.7790803,17.7508269,0,5,1,4,False,False
+242,Provincetown,42.056927,-70.190475,Barnstable,70900,M5,"Barnstable Town, MA",Other metro,3158,3431,354.808687,37.9126375,3.21782178,0.582920431,4,1,1,False,False
+243,Quincy,42.261006,-71.008988,Norfolk,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,72644,88025,5311.34979,31.7521368,6.99213124,0.564612326,3,4,2,False,False
+244,Randolph,42.178993,-71.052654,Norfolk,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,23748,30963,3150.4884,26.6395338,9.39959105,0,3,4,2,False,False
+245,Raynham,41.93048,-71.046214,Bristol,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,8723,11739,573.277336,23.2815413,11.177394,0,2,1,3,False,False
+246,Reading,42.535183,-71.105423,Middlesex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,17476,23708,2376.50361,47.8287537,11.0933376,0,5,3,3,False,False
+247,Rehoboth,41.846878,-71.24487,Bristol,77200,M5,"Providence-Warwick, RI-MA",Other metro,7502,10172,216.734494,32.0727273,16.4264104,0,3,1,4,False,False
+248,Revere,42.421005,-70.99036,Suffolk,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,37363,47283,8289.446,13.4863446,8.29871601,0,1,5,2,False,False
+249,Richmond,42.383497,-73.359187,Berkshire,76600,M5,"Pittsfield, MA",Other metro,1259,1604,85.7433046,38.649789,11.2756264,0,4,1,3,False,False
+250,Rochester,41.760864,-70.838956,Plymouth,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,3353,4581,136.452997,27.7124183,16.2743506,0,3,1,4,False,False
+251,Rockland,42.129251,-70.908736,Plymouth,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,12996,17670,1761.89052,18.2002878,8.64500962,0,2,3,2,False,False
+252,Rockport,42.656952,-70.60463,Essex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,6113,7767,1111.47682,44.4191742,12.2979798,0,5,2,3,False,False
+253,Rowe,42.695532,-72.909148,Franklin,,,,Outside NECTAs,282,351,14.9750416,30.1158301,12.849162,0,3,1,3,False,False
+254,Rowley,42.721495,-70.886637,Essex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,3961,5500,302.181199,36.059685,14.535267,0,4,1,4,False,False
+255,Royalston,42.688972,-72.185327,Worcester,70450,M6,"Athol, MA",Micropolitan,889,1254,30.0057427,17.1755725,23.6666667,0,1,1,5,False,False
+256,Russell,42.161251,-72.853806,Hampden,78100,M5,"Springfield, MA-CT",Other metro,1224,1657,94.8320266,17.2629696,21.8820862,0,1,1,5,False,False
+257,Rutland,42.388285,-71.969865,Worcester,79600,M5,"Worcester, MA-CT",Other metro,4399,6353,180.868327,29.5045045,18.8529412,0,3,1,5,False,False
+258,Salem,42.499248,-70.898204,Essex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,32250,40407,4871.83506,31.1406156,12.0226895,2.21991239,3,4,3,False,False
+259,Salisbury,42.844794,-70.841499,Essex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,5980,7827,509.1394,17.1308939,20.0541339,0,1,1,5,False,False
+260,Sandisfield,42.107496,-73.118607,Berkshire,,,,Outside NECTAs,658,824,15.9067217,24.7295209,14.3552311,0,2,1,3,False,False
+261,Sandwich,41.7132,-70.485737,Barnstable,70900,M5,"Barnstable Town, MA",Other metro,14423,20136,469.567651,38.2801352,5.00155328,0,4,1,1,False,False
+262,Saugus,42.468432,-71.013946,Essex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,20728,26078,2420.23202,19.2156038,10.5630664,0,2,3,3,False,False
+263,Savoy,42.594166,-73.02232,Berkshire,76600,M5,"Pittsfield, MA",Other metro,533,705,19.663078,15.1277014,23.8764045,0,1,1,5,False,False
+264,Scituate,42.205062,-70.742978,Plymouth,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,13203,17863,1037.82245,47.5732821,8.1408263,0,5,2,2,False,False
+265,Seekonk,41.839798,-71.318047,Bristol,77200,M5,"Providence-Warwick, RI-MA",Other metro,10033,13425,729.817885,26.2455226,18.8245563,0,2,1,5,False,False
+266,Sharon,42.108463,-71.185182,Norfolk,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,12152,17408,742.820568,63.0707564,8.99607403,0,5,2,2,False,False
+267,Sheffield,42.10365,-73.359887,Berkshire,,,,Outside NECTAs,2541,3335,70.3438093,28.2914359,10.2814474,0,3,1,3,False,False
+268,Shelburne,42.61865,-72.679279,Franklin,,,,Outside NECTAs,1623,2058,88.8716155,37.0013755,13.8490926,0,4,1,3,False,False
+269,Sherborn,42.231947,-71.372963,Middlesex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,2861,4200,266.024829,75.6231672,9.13461538,0,5,1,2,False,False
+270,Shirley,42.573654,-71.640986,Middlesex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,4991,6373,402.920908,19.619132,21.3909378,0,2,1,5,False,False
+271,Shrewsbury,42.284767,-71.714228,Worcester,79600,M5,"Worcester, MA-CT",Other metro,23529,31640,1525.92235,46.1007497,16.1397566,0,5,3,4,False,False
+272,Shutesbury,42.456968,-72.417244,Franklin,78100,M5,"Springfield, MA-CT",Other metro,1293,1810,68.2683966,62.6689189,4.8372093,0,5,1,1,False,False
+273,Somerset,41.738483,-71.165053,Bristol,77200,M5,"Providence-Warwick, RI-MA",Other metro,14516,18234,2308.10127,19.6927688,14.549705,0,2,3,4,False,False
+274,Somerville,42.390445,-71.101033,Middlesex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,65983,77478,18791.6566,40.5844337,7.73163356,2.35550737,4,5,2,False,False
+275,South Hadley,42.256532,-72.580248,Hampshire,78100,M5,"Springfield, MA-CT",Other metro,13817,17196,970.538435,32.9379481,13.0544854,10.0023261,3,2,3,False,True
+276,Southampton,42.226949,-72.741588,Hampshire,78100,M5,"Springfield, MA-CT",Other metro,4012,5387,191.340484,31.2891796,15.3091266,0,3,1,4,False,False
+277,Southborough,42.299625,-71.528427,Worcester,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,5963,8781,626.766595,63.0597015,13.7264041,0,5,1,3,False,False
+278,Southbridge,42.059737,-72.033908,Worcester,79600,M5,"Worcester, MA-CT",Other metro,12847,17214,850.57812,12.4523957,25.7652729,0,1,2,5,False,False
+279,Southwick,42.05257,-72.777353,Hampden,78100,M5,"Springfield, MA-CT",Other metro,6490,8835,286.683107,21.4285714,18.1539136,0,2,1,5,False,False
+280,Spencer,42.247211,-71.991867,Worcester,79600,M5,"Worcester, MA-CT",Other metro,8819,11691,355.879577,17.7353167,21.0628019,0,1,1,5,False,False
+281,Springfield,42.115454,-72.539978,Hampden,78100,M5,"Springfield, MA-CT",Other metro,108055,152082,4771.94854,15.3689427,14.0030667,2.11399114,1,4,3,False,False
+282,Sterling,42.447924,-71.776045,Worcester,79600,M5,"Worcester, MA-CT",Other metro,5260,7257,237.032924,35.8517609,20.9604802,0,4,1,5,False,False
+283,Stockbridge,42.301969,-73.323024,Berkshire,76600,M5,"Pittsfield, MA",Other metro,1929,2276,100.079149,50.2010339,7.15488215,0,5,1,2,False,False
+284,Stoneham,42.474208,-71.097665,Middlesex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,17562,22219,3693.93184,31.6002452,9.2605331,0,3,4,2,False,False
+285,Stoughton,42.119006,-71.10365,Norfolk,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,21057,27149,1687.74089,28.382529,11.0053129,0,3,3,3,False,False
+286,Stow,42.429688,-71.512514,Middlesex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,4235,5902,340.703111,61.8626956,16.5236733,0,5,1,4,False,False
+287,Sturbridge,42.10481,-72.08774,Worcester,79600,M5,"Worcester, MA-CT",Other metro,5841,7837,210.496629,34.2337376,16.2829338,0,3,1,4,False,False
+288,Sudbury,42.383367,-71.42107,Middlesex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,11365,16841,693.816174,71.8865484,14.3801447,0,5,1,3,False,False
+289,Sunderland,42.466691,-72.546751,Franklin,78100,M5,"Springfield, MA-CT",Other metro,3091,3777,265.611814,50.5019642,8.5840708,0,5,1,2,False,False
+290,Sutton,42.132051,-71.750318,Worcester,79600,M5,"Worcester, MA-CT",Other metro,5821,8250,254.5118,35.9970127,15.3508772,0,4,1,4,False,False
+291,Swampscott,42.468059,-70.89126,Essex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,10959,14412,4769.02713,50.2153906,9.76619906,0,5,4,2,False,False
+292,Swansea,41.758163,-71.214181,Bristol,77200,M5,"Providence-Warwick, RI-MA",Other metro,12371,15901,701.164124,17.5658942,16.2004523,0,1,1,4,False,False
+293,Taunton,41.903324,-71.094987,Bristol,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,42057,55976,1198.42425,15.1442308,16.670776,0,1,2,4,False,False
+294,Templeton,42.563482,-72.075472,Worcester,74500,M5,"Leominster-Gardner, MA",Other metro,5022,6799,213.275197,13.5956284,21.3633597,0,1,1,5,False,False
+295,Tewksbury,42.612088,-71.227845,Middlesex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,21638,28851,1392.15402,25.2489689,16.7830376,0,2,2,4,False,False
+296,Tisbury,41.473071,-70.617422,Dukes,78500,M6,"Vineyard Haven, MA",Micropolitan,2948,3755,576.00859,33.2354021,3.21264661,0,3,1,1,False,False
+297,Tolland,42.102146,-73.034555,Hampden,78100,M5,"Springfield, MA-CT",Other metro,324,426,13.5036612,29.8780488,17.1052632,0,3,1,4,False,False
+298,Topsfield,42.641387,-70.943383,Essex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,4407,6141,516.093789,51.9709794,10.531768,0,5,1,3,False,False
+299,Townsend,42.665002,-71.711937,Middlesex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,6399,9198,281.2414,28.205578,22.7889757,0,3,1,5,False,False
+300,Truro,42.013557,-70.064151,Barnstable,70900,M5,"Barnstable Town, MA",Other metro,1723,2087,99.6038753,40.5289053,3.11850312,0,4,1,1,False,False
+301,Tyngsborough,42.667762,-71.42882,Middlesex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,7721,11081,659.622597,30.6345427,19.4200944,0,3,1,5,False,False
+302,Tyringham,42.240876,-73.181328,Berkshire,,,,Outside NECTAs,285,350,18.78287,46.484375,12.5560538,0,5,1,3,False,False
+303,Upton,42.176526,-71.603588,Worcester,79600,M5,"Worcester, MA-CT",Other metro,4001,5642,261.215797,44.9006623,18.8645347,0,5,1,5,False,False
+304,Uxbridge,42.061166,-71.643628,Worcester,79600,M5,"Worcester, MA-CT",Other metro,7899,11156,377.070236,26.8667035,19.2928778,0,3,1,5,False,False
+305,Wakefield,42.504361,-71.064061,Middlesex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,19197,24804,3355.51948,39.700922,10.3654385,0,4,4,3,False,False
+306,Wales,42.061313,-72.234411,Hampden,78100,M5,"Springfield, MA-CT",Other metro,1302,1737,110.271712,14.8241206,21.3080169,0,1,1,5,False,False
+307,Walpole,42.146286,-71.255604,Norfolk,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,16925,22824,1115.86976,39.8390848,11.4248592,0,4,2,3,False,False
+308,Waltham,42.388921,-71.242268,Middlesex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,50053,59226,4647.72816,38.4470836,12.0937218,7.98635734,4,4,3,False,False
+309,Ware,42.275462,-72.280158,Hampshire,78100,M5,"Springfield, MA-CT",Other metro,7307,9707,282.385455,13.6217211,20.7314567,0,1,1,5,False,False
+310,Wareham,41.76104,-70.701779,Plymouth,70900,M5,"Barnstable Town, MA",Other metro,15346,20335,567.731308,16.3094393,10.7918131,0,1,1,3,False,False
+311,Warren,42.199604,-72.200006,Worcester,,,,Outside NECTAs,3494,4776,173.45827,9.83916746,25.0678733,0,1,1,5,False,False
+312,Warwick,42.679971,-72.339882,Franklin,70450,M6,"Athol, MA",Micropolitan,565,750,20.0808589,25,25.1412429,0,2,1,5,False,False
+313,Washington,42.369768,-73.15517,Berkshire,76600,M5,"Pittsfield, MA",Other metro,400,544,14.3150361,25.3968254,10.1045296,0,2,1,3,False,False
+314,Watertown,42.369451,-71.177925,Middlesex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,28327,32986,8248.56214,47.2490119,8.63916352,1.99478567,5,5,2,False,False
+315,Wayland,42.360427,-71.361099,Middlesex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,9341,13100,870.779048,68.3318466,9.47838129,0,5,2,2,False,False
+316,Webster,42.047075,-71.845805,Worcester,79600,M5,"Worcester, MA-CT",Other metro,12599,16415,1328.39686,15.9263847,20.5495356,0,1,2,5,False,False
+317,Wellesley,42.305932,-71.282917,Norfolk,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,19938,26613,2655.72298,75.8873552,5.99487754,11.3891707,5,3,1,False,True
+318,Wellfleet,41.916805,-70.0271,Barnstable,70900,M5,"Barnstable Town, MA",Other metro,2259,2749,138.950667,40.2810304,2.68256334,0,4,1,1,False,False
+319,Wendell,42.556308,-72.407153,Franklin,,,,Outside NECTAs,733,986,30.9546981,41.1214953,10.9401709,0,4,1,3,False,False
+320,Wenham,42.600668,-70.88326,Essex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,3464,4440,579.710145,50.645027,10,21.4189189,5,1,3,False,True
+321,West Boylston,42.369417,-71.785036,Worcester,79600,M5,"Worcester, MA-CT",Other metro,5883,7481,577.549602,29.6467863,13.2946112,0,3,1,3,False,False
+322,West Bridgewater,42.021617,-71.026717,Plymouth,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,5125,6634,432.887439,20.1722282,11.8853695,0,2,1,3,False,False
+323,West Brookfield,42.256691,-72.158169,Worcester,79600,M5,"Worcester, MA-CT",Other metro,2932,3804,185.787546,21.4626975,19.3693694,0,2,1,5,False,False
+324,West Newbury,42.799565,-70.964428,Essex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,2903,4149,308.544657,57.2299964,11.9036801,0,5,1,3,False,False
+325,West Springfield,42.125451,-72.649734,Hampden,78100,M5,"Springfield, MA-CT",Other metro,21360,27899,1667.60311,21.5567613,17.1618852,0,2,3,4,False,False
+326,West Stockbridge,42.312354,-73.388044,Berkshire,,,,Outside NECTAs,1107,1416,76.7354902,43.8461538,9.56284153,0,4,1,2,False,False
+327,West Tisbury,41.394406,-70.656447,Dukes,78500,M6,"Vineyard Haven, MA",Micropolitan,1834,2467,98.5617259,52.9513889,2.54957507,0,5,1,1,False,False
+328,Westborough,42.268426,-71.613309,Worcester,79600,M5,"Worcester, MA-CT",Other metro,12885,17997,873.640777,53.1553398,16.5955484,0,5,2,4,False,False
+329,Westfield,42.138838,-72.755911,Hampden,78100,M5,"Springfield, MA-CT",Other metro,30534,40072,866.215603,24.2108573,17.270574,4.70403274,2,2,4,False,False
+330,Westford,42.585541,-71.44025,Middlesex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,14153,20754,686.218754,56.8135593,22.1956821,0,5,1,5,False,False
+331,Westhampton,42.314078,-72.777977,Hampshire,78100,M5,"Springfield, MA-CT",Other metro,1095,1468,54.0162638,34.946757,10.3651355,0,3,1,3,False,False
+332,Westminster,42.5546,-71.90544,Worcester,74500,M5,"Leominster-Gardner, MA",Other metro,5057,6907,194.892777,28.5190774,24.4394619,0,3,1,5,False,False
+333,Weston,42.360502,-71.303433,Middlesex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,8254,11469,681.866825,75.0983318,6.7651633,4.40317377,5,1,2,False,False
+334,Westport,41.579794,-71.081822,Bristol,77200,M5,"Providence-Warwick, RI-MA",Other metro,11113,14183,284.684866,25.2953919,16.0983018,0,2,1,4,False,False
+335,Westwood,42.219645,-71.216768,Norfolk,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,10190,14117,1297.39914,57.4146442,7.9204893,0,5,2,2,False,False
+336,Weymouth,42.2073,-70.943687,Norfolk,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,42132,53988,3220.28035,26.0496332,7.66522306,0,2,4,2,False,False
+337,Whately,42.430995,-72.642437,Franklin,78100,M5,"Springfield, MA-CT",Other metro,1230,1573,78.0451501,37.6344086,12.3126338,0,4,1,3,False,False
+338,Whitman,42.078974,-70.93939,Plymouth,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,10169,13882,2001.44175,21.7218103,10.9849485,0,2,3,3,False,False
+339,Wilbraham,42.126883,-72.430952,Hampden,78100,M5,"Springfield, MA-CT",Other metro,9854,13473,611.186717,44.4420601,12.3464567,0,5,1,3,False,False
+340,Williamsburg,42.405414,-72.726043,Hampshire,78100,M5,"Springfield, MA-CT",Other metro,1909,2427,95.0422932,39.4127612,10.6039326,0,4,1,3,False,False
+341,Williamstown,42.695743,-73.222118,Berkshire,76150,M6,"North Adams, MA-VT",Micropolitan,7131,8424,180.258062,53.562603,6.71482076,23.1481481,5,1,2,False,True
+342,Wilmington,42.564647,-71.164516,Middlesex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,15463,21363,1258.64608,31.4053672,13.2689463,0,3,2,3,False,False
+343,Winchendon,42.66816,-72.055644,Worcester,74500,M5,"Leominster-Gardner, MA",Other metro,6704,9611,223.433686,14.002642,29.6705726,0,1,1,5,False,False
+344,Winchester,42.452752,-71.144319,Middlesex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,15468,20810,3449.93369,64.9054054,8.36922475,0,5,4,2,False,False
+345,Windsor,42.519837,-73.04969,Berkshire,76600,M5,"Pittsfield, MA",Other metro,642,875,25.0078596,30.9210526,19.8257081,0,3,1,5,False,False
+346,Winthrop,42.375541,-70.970646,Suffolk,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,14890,18303,9192.86791,28.9933872,3.86422977,0,3,5,1,False,False
+347,Woburn,42.488703,-71.154383,Middlesex,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,29396,37258,2945.29644,29.4606582,11.8548824,0,3,3,3,False,False
+348,Worcester,42.269478,-71.807783,Worcester,79600,M5,"Worcester, MA-CT",Other metro,131921,172648,4620.95177,23.3173055,15.0190384,4.01800195,2,4,4,False,False
+349,Worthington,42.397559,-72.943392,Hampshire,78100,M5,"Springfield, MA-CT",Other metro,959,1270,39.7421454,36.3309353,18.5471406,0,4,1,5,False,False
+350,Wrentham,42.052671,-71.356858,Norfolk,71650,M5,"Boston-Cambridge-Newton, MA-NH",Boston metro excluding Boston,7619,10554,486.225007,39.142016,14.662868,0,4,1,4,False,False
+351,Yarmouth,41.674949,-70.226014,Barnstable,70900,M5,"Barnstable Town, MA",Other metro,20537,24807,1026.94983,26.2077545,5.06805676,0,2,2,1,False,False

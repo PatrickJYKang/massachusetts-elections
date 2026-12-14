@@ -1,0 +1,340 @@
+[
+  {
+    "id": "voteview",
+    "source": "voteview",
+    "authors": [
+      "Lewis, Jeffrey B.",
+      "Poole, Keith",
+      "Rosenthal, Howard",
+      "Boche, Adam",
+      "Rudkin, Aaron",
+      "Sonnet, Luke"
+    ],
+    "authors_mla": "Lewis, Jeffrey B., et al.",
+    "title": "Voteview: Congressional Roll-Call Votes Database",
+    "container": "Voteview",
+    "publisher": "UCLA Department of Political Science",
+    "version": "data snapshot of 2026-12-10 (files Last-Modified 2026-12-10T07:17Z)",
+    "date": "2026",
+    "doi": null,
+    "url": "https://voteview.com/data",
+    "access_date": "2026-12-10",
+    "mla9": "Lewis, Jeffrey B., et al. Voteview: Congressional Roll-Call Votes Database. 2026, voteview.com/data. Accessed 10 Dec. 2026.",
+    "files_used": "https://voteview.com/static/data/out/{members,votes,rollcalls,parties}/{H,S}{106..119}_*.csv"
+  },
+  {
+    "id": "census_cd_106_cbf",
+    "source": "voteview (district overlay)",
+    "authors": [
+      "U.S. Census Bureau"
+    ],
+    "title": "Cartographic Boundary Files: 106th Congressional Districts, Massachusetts (cd25_106)",
+    "container": "TIGER/Line and Cartographic Boundary Files",
+    "publisher": "U.S. Department of Commerce, U.S. Census Bureau",
+    "version": "2000",
+    "date": "2000",
+    "doi": null,
+    "url": "https://www2.census.gov/geo/tiger/PREVGENZ/cd/cd106shp/cd25_106_shp.zip",
+    "access_date": "2026-12-10",
+    "mla9": "U.S. Census Bureau. Cartographic Boundary Files: 106th Congressional Districts, Massachusetts (cd25_106). U.S. Department of Commerce, 2000, www2.census.gov/geo/tiger/PREVGENZ/cd/cd106shp/cd25_106_shp.zip. Accessed 10 Dec. 2026.",
+    "files_used": "cd25_106_shp.zip"
+  },
+  {
+    "id": "census_tiger_2010_cd108",
+    "source": "voteview (district overlay)",
+    "authors": [
+      "U.S. Census Bureau"
+    ],
+    "title": "TIGER/Line Shapefiles: 108th Congressional Districts, Massachusetts (tl_2010_25_cd108)",
+    "container": "TIGER/Line and Cartographic Boundary Files",
+    "publisher": "U.S. Department of Commerce, U.S. Census Bureau",
+    "version": "2010",
+    "date": "2010",
+    "doi": null,
+    "url": "https://www2.census.gov/geo/tiger/TIGER2010/CD/108/tl_2010_25_cd108.zip",
+    "access_date": "2026-12-10",
+    "mla9": "U.S. Census Bureau. TIGER/Line Shapefiles: 108th Congressional Districts, Massachusetts (tl_2010_25_cd108). U.S. Department of Commerce, 2010, www2.census.gov/geo/tiger/TIGER2010/CD/108/tl_2010_25_cd108.zip. Accessed 10 Dec. 2026.",
+    "files_used": "tl_2010_25_cd108.zip"
+  },
+  {
+    "id": "census_tiger_2013_cd113",
+    "source": "voteview (district overlay)",
+    "authors": [
+      "U.S. Census Bureau"
+    ],
+    "title": "TIGER/Line Shapefiles: 113th Congressional Districts (tl_2013_us_cd113)",
+    "container": "TIGER/Line and Cartographic Boundary Files",
+    "publisher": "U.S. Department of Commerce, U.S. Census Bureau",
+    "version": "2013",
+    "date": "2013",
+    "doi": null,
+    "url": "https://www2.census.gov/geo/tiger/TIGER2013/CD/tl_2013_us_cd113.zip",
+    "access_date": "2026-12-10",
+    "mla9": "U.S. Census Bureau. TIGER/Line Shapefiles: 113th Congressional Districts (tl_2013_us_cd113). U.S. Department of Commerce, 2013, www2.census.gov/geo/tiger/TIGER2013/CD/tl_2013_us_cd113.zip. Accessed 10 Dec. 2026.",
+    "files_used": "tl_2013_us_cd113.zip"
+  },
+  {
+    "id": "census_tiger_2022_cd118",
+    "source": "voteview (district overlay)",
+    "authors": [
+      "U.S. Census Bureau"
+    ],
+    "title": "TIGER/Line Shapefiles: 118th Congressional Districts, Massachusetts (tl_2022_25_cd118)",
+    "container": "TIGER/Line and Cartographic Boundary Files",
+    "publisher": "U.S. Department of Commerce, U.S. Census Bureau",
+    "version": "2022",
+    "date": "2022",
+    "doi": null,
+    "url": "https://www2.census.gov/geo/tiger/TIGER2022/CD/tl_2022_25_cd118.zip",
+    "access_date": "2026-12-10",
+    "mla9": "U.S. Census Bureau. TIGER/Line Shapefiles: 118th Congressional Districts, Massachusetts (tl_2022_25_cd118). U.S. Department of Commerce, 2022, www2.census.gov/geo/tiger/TIGER2022/CD/tl_2022_25_cd118.zip. Accessed 10 Dec. 2026.",
+    "files_used": "tl_2022_25_cd118.zip"
+  },
+  {
+    "id": "census_tiger_2024_cd119",
+    "source": "voteview (district overlay)",
+    "authors": [
+      "U.S. Census Bureau"
+    ],
+    "title": "TIGER/Line Shapefiles: 119th Congressional Districts, Massachusetts (tl_2024_25_cd119)",
+    "container": "TIGER/Line and Cartographic Boundary Files",
+    "publisher": "U.S. Department of Commerce, U.S. Census Bureau",
+    "version": "2024",
+    "date": "2024",
+    "doi": null,
+    "url": "https://www2.census.gov/geo/tiger/TIGER2024/CD/tl_2024_25_cd119.zip",
+    "access_date": "2026-12-10",
+    "mla9": "U.S. Census Bureau. TIGER/Line Shapefiles: 119th Congressional Districts, Massachusetts (tl_2024_25_cd119). U.S. Department of Commerce, 2024, www2.census.gov/geo/tiger/TIGER2024/CD/tl_2024_25_cd119.zip. Accessed 10 Dec. 2026.",
+    "files_used": "tl_2024_25_cd119.zip"
+  },
+  {
+    "id": "medsl_president_1976_2024",
+    "source": "medsl",
+    "authors": [
+      "MIT Election Data and Science Lab"
+    ],
+    "title": "U.S. President 1976–2024",
+    "container": "Harvard Dataverse",
+    "publisher": "Harvard Dataverse",
+    "version": "V10.1",
+    "date": "2017",
+    "doi": "10.7910/DVN/42MVDX",
+    "url": "https://doi.org/10.7910/DVN/42MVDX",
+    "access_date": "2026-12-10",
+    "mla9": "MIT Election Data and Science Lab. “U.S. President 1976–2024.” Harvard Dataverse, V10.1, 2017, https://doi.org/10.7910/DVN/42MVDX. Accessed 10 Dec. 2026.",
+    "files_used": "1976-2024-president.csv (file id 13887042)"
+  },
+  {
+    "id": "medsl_senate_1976_2024",
+    "source": "medsl",
+    "authors": [
+      "MIT Election Data and Science Lab"
+    ],
+    "title": "U.S. Senate statewide 1976–2024",
+    "container": "Harvard Dataverse",
+    "publisher": "Harvard Dataverse",
+    "version": "V8.0",
+    "date": "2017",
+    "doi": "10.7910/DVN/PEJ5QU",
+    "url": "https://doi.org/10.7910/DVN/PEJ5QU",
+    "access_date": "2026-12-10",
+    "mla9": "MIT Election Data and Science Lab. “U.S. Senate statewide 1976–2024.” Harvard Dataverse, V8, 2017, https://doi.org/10.7910/DVN/PEJ5QU. Accessed 10 Dec. 2026.",
+    "files_used": "1976-2024-senate-state.csv (file id 13887039)"
+  },
+  {
+    "id": "medsl_precinct_2016_president",
+    "source": "medsl",
+    "authors": [
+      "MIT Election Data and Science Lab"
+    ],
+    "title": "U.S. President Precinct-Level Returns 2016",
+    "container": "Harvard Dataverse",
+    "publisher": "Harvard Dataverse",
+    "version": "V11.2",
+    "date": "2018",
+    "doi": "10.7910/DVN/LYWX3D",
+    "url": "https://doi.org/10.7910/DVN/LYWX3D",
+    "access_date": "2026-12-10",
+    "mla9": "MIT Election Data and Science Lab. “U.S. President Precinct-Level Returns 2016.” Harvard Dataverse, V11.2, 2018, https://doi.org/10.7910/DVN/LYWX3D. Accessed 10 Dec. 2026.",
+    "files_used": "2016-precinct-president.zip",
+    "retrieved_via": "https://github.com/MEDSL/official-precinct-returns @ 5965d5e572dfb9affaf8b295e6ddee94773a6cf8"
+  },
+  {
+    "id": "medsl_precinct_2016_senate",
+    "source": "medsl",
+    "authors": [
+      "MIT Election Data and Science Lab"
+    ],
+    "title": "U.S. Senate Precinct-Level Returns 2016",
+    "container": "Harvard Dataverse",
+    "publisher": "Harvard Dataverse",
+    "version": "V11.1",
+    "date": "2018",
+    "doi": "10.7910/DVN/NLTQAD",
+    "url": "https://doi.org/10.7910/DVN/NLTQAD",
+    "access_date": "2026-12-10",
+    "mla9": "MIT Election Data and Science Lab. “U.S. Senate Precinct-Level Returns 2016.” Harvard Dataverse, V11.1, 2018, https://doi.org/10.7910/DVN/NLTQAD. Accessed 10 Dec. 2026.",
+    "files_used": "2016-precinct-senate.zip (no MA rows)",
+    "retrieved_via": "https://github.com/MEDSL/official-precinct-returns @ 5965d5e572dfb9affaf8b295e6ddee94773a6cf8",
+    "notes": "Dataverse file gated by guestbook; GitHub copy used."
+  },
+  {
+    "id": "medsl_precinct_2016_house",
+    "source": "medsl",
+    "authors": [
+      "MIT Election Data and Science Lab"
+    ],
+    "title": "U.S. House of Representatives Precinct-Level Returns 2016",
+    "container": "Harvard Dataverse",
+    "publisher": "Harvard Dataverse",
+    "version": "V12.0",
+    "date": "2018",
+    "doi": "10.7910/DVN/PSKDUJ",
+    "url": "https://doi.org/10.7910/DVN/PSKDUJ",
+    "access_date": "2026-12-10",
+    "mla9": "MIT Election Data and Science Lab. “U.S. House of Representatives Precinct-Level Returns 2016.” Harvard Dataverse, V12, 2018, https://doi.org/10.7910/DVN/PSKDUJ. Accessed 10 Dec. 2026.",
+    "files_used": "2016-precinct-house.tab (file id 6412765; MA extract kept)"
+  },
+  {
+    "id": "medsl_precinct_2016_state",
+    "source": "medsl",
+    "authors": [
+      "MIT Election Data and Science Lab"
+    ],
+    "title": "State Precinct-Level Returns 2016",
+    "container": "Harvard Dataverse",
+    "publisher": "Harvard Dataverse",
+    "version": "V10.1",
+    "date": "2018",
+    "doi": "10.7910/DVN/GSZG1O",
+    "url": "https://doi.org/10.7910/DVN/GSZG1O",
+    "access_date": "2026-12-10",
+    "mla9": "MIT Election Data and Science Lab. “State Precinct-Level Returns 2016.” Harvard Dataverse, V10.1, 2018, https://doi.org/10.7910/DVN/GSZG1O. Accessed 10 Dec. 2026.",
+    "files_used": "2016-precinct-state.zip",
+    "retrieved_via": "https://github.com/MEDSL/official-precinct-returns @ 5965d5e572dfb9affaf8b295e6ddee94773a6cf8"
+  },
+  {
+    "id": "medsl_precinct_2018_states",
+    "source": "medsl",
+    "authors": [
+      "MIT Election Data and Science Lab"
+    ],
+    "title": "Precinct-Level Returns 2018 by Individual State",
+    "container": "Harvard Dataverse",
+    "publisher": "Harvard Dataverse",
+    "version": "V1.1",
+    "date": "2022",
+    "doi": "10.7910/DVN/NVQYMG",
+    "url": "https://doi.org/10.7910/DVN/NVQYMG",
+    "access_date": "2026-12-10",
+    "mla9": "MIT Election Data and Science Lab. “Precinct-Level Returns 2018 by Individual State.” Harvard Dataverse, V1.1, 2022, https://doi.org/10.7910/DVN/NVQYMG. Accessed 10 Dec. 2026.",
+    "files_used": "2018-ma-precinct-general",
+    "retrieved_via": "https://github.com/MEDSL/2018-elections-official @ 42055b11dcd5477bc125cdec5a18fbcc60fb6bed (individual_states/2018-ma-precinct-general.zip)",
+    "notes": "Dataverse file gated by guestbook; MEDSL GitHub copy used."
+  },
+  {
+    "id": "medsl_precinct_2020_states",
+    "source": "medsl",
+    "authors": [
+      "MIT Election Data and Science Lab"
+    ],
+    "title": "Precinct-Level Returns 2020 by Individual State",
+    "container": "Harvard Dataverse",
+    "publisher": "Harvard Dataverse",
+    "version": "V8.0",
+    "date": "2022",
+    "doi": "10.7910/DVN/NT66Z3",
+    "url": "https://doi.org/10.7910/DVN/NT66Z3",
+    "access_date": "2026-12-10",
+    "mla9": "MIT Election Data and Science Lab. “Precinct-Level Returns 2020 by Individual State.” Harvard Dataverse, V8, 2022, https://doi.org/10.7910/DVN/NT66Z3. Accessed 10 Dec. 2026.",
+    "files_used": "2020-ma-precinct-general",
+    "retrieved_via": "https://github.com/MEDSL/2020-elections-official @ ad22f37e3f1e3355f078ba5a1efce6c221333ef1 (individual_states/2020-ma-precinct-general.zip)",
+    "notes": "Dataverse file gated by guestbook; GitHub copy (2022-03-14) used, may predate corrections in Dataverse V8."
+  },
+  {
+    "id": "medsl_precinct_2022_states",
+    "source": "medsl",
+    "authors": [
+      "MIT Election Data + Science Lab"
+    ],
+    "title": "Precinct-Level Returns 2022 by Individual State",
+    "container": "Harvard Dataverse",
+    "publisher": "Harvard Dataverse",
+    "version": "V5.0",
+    "date": "2025",
+    "doi": "10.7910/DVN/UYQIEP",
+    "url": "https://doi.org/10.7910/DVN/UYQIEP",
+    "access_date": "2026-12-10",
+    "mla9": "MIT Election Data + Science Lab. “Precinct-Level Returns 2022 by Individual State.” Harvard Dataverse, V5, 2025, https://doi.org/10.7910/DVN/UYQIEP. Accessed 10 Dec. 2026.",
+    "files_used": "ma22_cleaned.csv (file id 10855170)"
+  },
+  {
+    "id": "medsl_precinct_2024_states",
+    "source": "medsl",
+    "authors": [
+      "MIT Election Data and Science Lab"
+    ],
+    "title": "Precinct-Level Returns 2024 by Individual State",
+    "container": "Harvard Dataverse",
+    "publisher": "Harvard Dataverse",
+    "version": "V1.0",
+    "date": "2026",
+    "doi": "10.7910/DVN/NYTPDU",
+    "url": "https://doi.org/10.7910/DVN/NYTPDU",
+    "access_date": "2026-12-10",
+    "mla9": "MIT Election Data and Science Lab. “Precinct-Level Returns 2024 by Individual State.” Harvard Dataverse, V1, 2026, https://doi.org/10.7910/DVN/NYTPDU. Accessed 10 Dec. 2026.",
+    "files_used": "2024-ma-precinct-general.csv (file id 13731133)"
+  },
+  {
+    "id": "medsl_county_returns_github",
+    "source": "medsl",
+    "authors": [
+      "MIT Election Data and Science Lab"
+    ],
+    "title": "county-returns: County Presidential Returns 2000-2016",
+    "container": "GitHub",
+    "publisher": "GitHub",
+    "version": "commit f44e3fc105ab3a229b810d769349436bff9bd580",
+    "date": "2020",
+    "doi": null,
+    "url": "https://github.com/MEDSL/county-returns",
+    "access_date": "2026-12-10",
+    "mla9": "MIT Election Data and Science Lab. county-returns: County Presidential Returns 2000-2016. GitHub, 2020, github.com/MEDSL/county-returns. Accessed 10 Dec. 2026.",
+    "files_used": "countypres_2000-2016.csv",
+    "notes": "Earlier release of County Presidential Election Returns 2000-2024 (doi:10.7910/DVN/VOQCHQ, V20), which is guestbook-gated and was not downloaded."
+  },
+  {
+    "id": "medsl_primary_precinct_github",
+    "source": "medsl",
+    "authors": [
+      "MIT Election Data and Science Lab"
+    ],
+    "title": "primary-precinct-returns: 2016 and 2018 Primary Precinct Returns",
+    "container": "GitHub",
+    "publisher": "GitHub",
+    "version": "commit ad791b6359cfbabd9ee15f2c2e5e96fb47653aa2",
+    "date": "2021",
+    "doi": null,
+    "url": "https://github.com/MEDSL/primary-precinct-returns",
+    "access_date": "2026-12-10",
+    "mla9": "MIT Election Data and Science Lab. primary-precinct-returns: 2016 and 2018 Primary Precinct Returns. GitHub, 2021, github.com/MEDSL/primary-precinct-returns. Accessed 10 Dec. 2026.",
+    "files_used": "MA/MA_precinct_primary.csv.zip"
+  },
+  {
+    "id": "openelections_ma",
+    "source": "openelections",
+    "authors": [
+      "OpenElections"
+    ],
+    "title": "openelections-data-ma",
+    "container": "GitHub",
+    "publisher": "GitHub",
+    "version": "commit 52a4725aba0f7af3bd6ec1c12a562d480195b7de (2026-11-21)",
+    "date": "2026",
+    "doi": null,
+    "url": "https://github.com/openelections/openelections-data-ma",
+    "access_date": "2026-12-10",
+    "mla9": "OpenElections. openelections-data-ma. GitHub, 2026, github.com/openelections/openelections-data-ma. Accessed 10 Dec. 2026.",
+    "files_used": "all 43 CSVs under 2000/-2024/ at the pinned commit"
+  }
+]

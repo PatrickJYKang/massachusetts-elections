@@ -1,0 +1,109 @@
+election_id,choice,votes,named_pct,stage,date,office,district,year,withdrawn_flag,field5,field10,incumbent
+98836,Al Gore,341586,61.4172209,Democratic Primary,2000-03-07,President,Statewide,2000,False,2,2,False
+98836,Bill Bradley,212452,38.1989057,Democratic Primary,2000-03-07,President,Statewide,2000,False,2,2,False
+98836,"Lyndon H. LaRouche, Jr.",2135,0.383873363,Democratic Primary,2000-03-07,President,Statewide,2000,False,2,2,False
+102538,Christopher F. Gabrieli,249187,27.258606,Democratic Primary,2006-09-19,Governor,Statewide,2006,False,3,3,False
+102538,Deval L. Patrick,453306,49.5872162,Democratic Primary,2006-09-19,Governor,Statewide,2006,False,3,3,False
+102538,Thomas F. Reilly,211666,23.1541778,Democratic Primary,2006-09-19,Governor,Statewide,2006,False,3,3,False
+102540,Andrea C. Silbert,191638,23.301776,Democratic Primary,2006-09-19,Lieutenant Governor,Statewide,2006,False,3,3,False
+102540,Deborah B. Goldberg,279771,34.0181027,Democratic Primary,2006-09-19,Lieutenant Governor,Statewide,2006,False,3,3,False
+102540,Timothy P. Murray,351009,42.6801213,Democratic Primary,2006-09-19,Lieutenant Governor,Statewide,2006,False,3,3,False
+102548,John Bonifaz,129012,16.9296644,Democratic Primary,2006-09-19,Secretary of the Commonwealth,Statewide,2006,False,2,2,False
+102548,William Francis Galvin,633035,83.0703356,Democratic Primary,2006-09-19,Secretary of the Commonwealth,Statewide,2006,False,2,2,True
+103505,Edward J. O'Reilly,154395,31.075334,Democratic Primary,2008-09-16,U.S. Senate,Statewide,2008,False,2,2,False
+103505,John F. Kerry,342446,68.924666,Democratic Primary,2008-09-16,U.S. Senate,Statewide,2008,False,2,2,True
+104708,Alan A. Khazei,89294,13.4031605,Special Democratic Primary,2009-12-08,U.S. Senate,Statewide,2009,False,4,4,False
+104708,Martha Coakley,311548,46.7638123,Special Democratic Primary,2009-12-08,U.S. Senate,Statewide,2009,False,4,4,False
+104708,Michael E. Capuano,185157,27.7923376,Special Democratic Primary,2009-12-08,U.S. Senate,Statewide,2009,False,4,4,False
+104708,Stephen G. Pagliuca,80217,12.0406895,Special Democratic Primary,2009-12-08,U.S. Senate,Statewide,2009,False,4,4,False
+104727,Guy William Glodis,125974,31.3585017,Democratic Primary,2010-09-14,Auditor,Statewide,2010,False,3,3,False
+104727,Mike Lake,76764,19.1087369,Democratic Primary,2010-09-14,Auditor,Statewide,2010,False,3,3,False
+104727,Suzanne M. Bump,198984,49.5327615,Democratic Primary,2010-09-14,Auditor,Statewide,2010,False,3,3,False
+104760,Stephen J. Murphy,157285,39.060424,Democratic Primary,2010-09-14,Treasurer,Statewide,2010,False,2,2,False
+104760,Steven Grossman,245386,60.939576,Democratic Primary,2010-09-14,Treasurer,Statewide,2010,False,2,2,False
+105767,Barack Obama,511680,41.0130466,Democratic Primary,2008-02-05,President,Statewide,2008,False,2,2,False
+105767,Bill Richardson,1846,0.147963735,Democratic Primary,2008-02-05,President,Statewide,2008,True,2,2,False
+105767,Christopher J. Dodd,1120,0.0897721471,Democratic Primary,2008-02-05,President,Statewide,2008,True,2,2,False
+105767,Dennis J. Kucinich,2992,0.239819879,Democratic Primary,2008-02-05,President,Statewide,2008,False,2,2,False
+105767,Hillary Clinton,705185,56.5231889,Democratic Primary,2008-02-05,President,Statewide,2008,False,2,2,False
+105767,John Edwards,20101,1.61116958,Democratic Primary,2008-02-05,President,Statewide,2008,True,2,2,False
+105767,"Joseph R. Biden, Jr.",3216,0.257774308,Democratic Primary,2008-02-05,President,Statewide,2008,True,2,2,False
+105767,Mike Gravel,1463,0.117264867,Democratic Primary,2008-02-05,President,Statewide,2008,False,2,2,False
+109125,Robert B. Reich,185315,24.8348276,Democratic Primary,2002-09-17,Governor,Statewide,2002,False,4,4,False
+109125,Shannon P. O'Brien,243039,32.5706589,Democratic Primary,2002-09-17,Governor,Statewide,2002,False,4,4,False
+109125,Steven Grossman,5976,0.800868412,Democratic Primary,2002-09-17,Governor,Statewide,2002,True,4,4,False
+109125,Thomas F. Birmingham,179703,24.0827403,Democratic Primary,2002-09-17,Governor,Statewide,2002,False,4,4,False
+109125,Warren E. Tolman,132157,17.7109047,Democratic Primary,2002-09-17,Governor,Statewide,2002,False,4,4,False
+109129,Christopher F. Gabrieli,306043,46.2605281,Democratic Primary,2002-09-17,Lieutenant Governor,Statewide,2002,False,3,3,False
+109129,John P. Slattery,150313,22.7208554,Democratic Primary,2002-09-17,Lieutenant Governor,Statewide,2002,False,3,3,False
+109129,Lois G. Pines,205208,31.0186165,Democratic Primary,2002-09-17,Lieutenant Governor,Statewide,2002,False,3,3,False
+109157,James W. Segel,153940,24.3270322,Democratic Primary,2002-09-17,Treasurer,Statewide,2002,False,4,4,False
+109157,Michael P. Cahill,116737,18.4478677,Democratic Primary,2002-09-17,Treasurer,Statewide,2002,False,4,4,False
+109157,Stephen J. Murphy,135612,21.430671,Democratic Primary,2002-09-17,Treasurer,Statewide,2002,False,4,4,False
+109157,Timothy P. Cahill,226505,35.7944292,Democratic Primary,2002-09-17,Treasurer,Statewide,2002,False,4,4,False
+110411,Al Sharpton,6123,1.00476373,Democratic Primary,2004-03-02,President,Statewide,2004,False,2,2,False
+110411,Carol Moseley Braun,1019,0.167214476,Democratic Primary,2004-03-02,President,Statewide,2004,False,2,2,False
+110411,Dennis J. Kucinich,25198,4.13490713,Democratic Primary,2004-03-02,President,Statewide,2004,False,2,2,False
+110411,Howard Dean,17076,2.80211422,Democratic Primary,2004-03-02,President,Statewide,2004,False,2,2,False
+110411,John Edwards,108051,17.730806,Democratic Primary,2004-03-02,President,Statewide,2004,False,2,2,False
+110411,John F. Kerry,440964,72.3607107,Democratic Primary,2004-03-02,President,Statewide,2004,False,2,2,False
+110411,Joseph Lieberman,5432,0.891372947,Democratic Primary,2004-03-02,President,Statewide,2004,False,2,2,False
+110411,"Lyndon H. LaRouche, Jr.",970,0.159173741,Democratic Primary,2004-03-02,President,Statewide,2004,False,2,2,False
+110411,Richard E. Gephardt,1455,0.238760611,Democratic Primary,2004-03-02,President,Statewide,2004,False,2,2,False
+110411,Wesley K. Clark,3109,0.510176453,Democratic Primary,2004-03-02,President,Statewide,2004,False,2,2,False
+124762,Edward J. Markey,311219,57.4677687,Special Democratic Primary,2013-04-30,U.S. Senate,Statewide,2013,False,2,2,False
+124762,Stephen F. Lynch,230335,42.5322313,Special Democratic Primary,2013-04-30,U.S. Senate,Statewide,2013,False,2,2,False
+125499,Maura Healey,322380,62.2314365,Democratic Primary,2014-09-09,Attorney General,Statewide,2014,False,2,2,False
+125499,Warren E. Tolman,195654,37.7685635,Democratic Primary,2014-09-09,Attorney General,Statewide,2014,False,2,2,False
+125511,Donald M. Berwick,113988,21.1191356,Democratic Primary,2014-09-09,Governor,Statewide,2014,False,3,3,False
+125511,Martha Coakley,229156,42.4568958,Democratic Primary,2014-09-09,Governor,Statewide,2014,False,3,3,False
+125511,Steven Grossman,196594,36.4239687,Democratic Primary,2014-09-09,Governor,Statewide,2014,False,3,3,False
+125513,Leland Cheung,128645,29.4238735,Democratic Primary,2014-09-09,Lieutenant Governor,Statewide,2014,False,3,3,False
+125513,Michael E. Lake,86006,19.6714187,Democratic Primary,2014-09-09,Lieutenant Governor,Statewide,2014,False,3,3,False
+125513,Stephen J. Kerrigan,222562,50.9047078,Democratic Primary,2014-09-09,Lieutenant Governor,Statewide,2014,False,3,3,False
+125527,Barry R. Finegold,149470,31.5013899,Democratic Primary,2014-09-09,Treasurer,Statewide,2014,False,3,3,False
+125527,Deborah B. Goldberg,202819,42.7449013,Democratic Primary,2014-09-09,Treasurer,Statewide,2014,False,3,3,False
+125527,Thomas P. Conroy,122198,25.7537087,Democratic Primary,2014-09-09,Treasurer,Statewide,2014,False,3,3,False
+126693,Bernie Sanders,589803,49.0295963,Democratic Primary,2016-03-01,President,Statewide,2016,False,2,2,False
+126693,Hillary Clinton,606822,50.4443648,Democratic Primary,2016-03-01,President,Statewide,2016,False,2,2,False
+126693,Martin O'Malley,4783,0.397604894,Democratic Primary,2016-03-01,President,Statewide,2016,False,2,2,False
+126693,Roque De La Fuente,1545,0.128433945,Democratic Primary,2016-03-01,President,Statewide,2016,False,2,2,False
+131766,Bob Massie,192375,35.5770369,Democratic Primary,2018-09-04,Governor,Statewide,2018,False,2,2,False
+131766,Jay M. Gonzalez,348353,64.4229631,Democratic Primary,2018-09-04,Governor,Statewide,2018,False,2,2,False
+131769,Jimmy Tingle,214204,41.0888535,Democratic Primary,2018-09-04,Lieutenant Governor,Statewide,2018,False,2,2,False
+131769,Quentin Palfrey,307115,58.9111465,Democratic Primary,2018-09-04,Lieutenant Governor,Statewide,2018,False,2,2,False
+131781,Josh Zakim,208977,32.4387128,Democratic Primary,2018-09-04,Secretary of the Commonwealth,Statewide,2018,False,2,2,False
+131781,William Francis Galvin,435244,67.5612872,Democratic Primary,2018-09-04,Secretary of the Commonwealth,Statewide,2018,False,2,2,True
+136227,Amy Klobuchar,17297,1.22949917,Democratic Primary,2020-03-03,President,Statewide,2020,True,4,4,False
+136227,Andrew Yang,2708,0.192489087,Democratic Primary,2020-03-03,President,Statewide,2020,True,4,4,False
+136227,Bernie Sanders,376990,26.7970683,Democratic Primary,2020-03-03,President,Statewide,2020,False,4,4,False
+136227,Cory Booker,426,0.0302807796,Democratic Primary,2020-03-03,President,Statewide,2020,True,4,4,False
+136227,Deval Patrick,6923,0.492098209,Democratic Primary,2020-03-03,President,Statewide,2020,True,4,4,False
+136227,Elizabeth A. Warren,303864,21.5991521,Democratic Primary,2020-03-03,President,Statewide,2020,False,4,4,False
+136227,John K. Delaney,675,0.0479801085,Democratic Primary,2020-03-03,President,Statewide,2020,True,4,4,False
+136227,"Joseph R. Biden, Jr.",473861,33.6828181,Democratic Primary,2020-03-03,President,Statewide,2020,False,4,4,False
+136227,Julian Castro,305,0.0216799009,Democratic Primary,2020-03-03,President,Statewide,2020,False,4,4,False
+136227,Marianne Williamson,617,0.0438573733,Democratic Primary,2020-03-03,President,Statewide,2020,False,4,4,False
+136227,Michael Bennet,1257,0.0893496243,Democratic Primary,2020-03-03,President,Statewide,2020,True,4,4,False
+136227,Michael R. Bloomberg,166200,11.8137689,Democratic Primary,2020-03-03,President,Statewide,2020,False,4,4,False
+136227,Pete Buttigieg,38400,2.72953506,Democratic Primary,2020-03-03,President,Statewide,2020,True,4,4,False
+136227,Tom Steyer,6762,0.480654065,Democratic Primary,2020-03-03,President,Statewide,2020,True,4,4,False
+136227,Tulsi Gabbard,10548,0.749769162,Democratic Primary,2020-03-03,President,Statewide,2020,False,4,4,False
+139797,Edward J. Markey,782694,55.4295058,Democratic Primary,2020-09-01,U.S. Senate,Statewide,2020,False,2,2,True
+139797,"Joseph P. Kennedy, III",629359,44.5704942,Democratic Primary,2020-09-01,U.S. Senate,Statewide,2020,False,2,2,False
+152275,Andrea Joy Campbell,365362,50.103811,Democratic Primary,2022-09-06,Attorney General,Statewide,2022,False,2,2,False
+152275,Quentin Palfrey,115200,15.7979183,Democratic Primary,2022-09-06,Attorney General,Statewide,2022,True,2,2,False
+152275,Shannon Erika Liss-Riordan,248648,34.0982707,Democratic Primary,2022-09-06,Attorney General,Statewide,2022,False,2,2,False
+152277,Christopher S. Dempsey,311156,45.5070764,Democratic Primary,2022-09-06,Auditor,Statewide,2022,False,2,2,False
+152277,Diana DiZoglio,372597,54.4929236,Democratic Primary,2022-09-06,Auditor,Statewide,2022,False,2,2,False
+152287,Eric P. Lesser,233241,32.7045039,Democratic Primary,2022-09-06,Lieutenant Governor,Statewide,2022,False,3,3,False
+152287,Kimberley Driscoll,332712,46.6520934,Democratic Primary,2022-09-06,Lieutenant Governor,Statewide,2022,False,3,3,False
+152287,Tami L. Gouveia,147224,20.6434027,Democratic Primary,2022-09-06,Lieutenant Governor,Statewide,2022,False,3,3,False
+152293,Tanisha M. Sullivan,223420,29.8543362,Democratic Primary,2022-09-06,Secretary of the Commonwealth,Statewide,2022,False,2,2,False
+152293,William Francis Galvin,524947,70.1456638,Democratic Primary,2022-09-06,Secretary of the Commonwealth,Statewide,2022,False,2,2,True
+160657,Cenk Uyger,82,0.0140577534,Democratic Primary,2024-03-05,President,Statewide,2024,False,2,1,False
+160657,Dean Phillips,29728,5.0964499,Democratic Primary,2024-03-05,President,Statewide,2024,False,2,1,False
+160657,"Joseph R. Biden, Jr.",533096,91.3918547,Democratic Primary,2024-03-05,President,Statewide,2024,False,2,1,True
+160657,Marianne Williamson,20402,3.49763761,Democratic Primary,2024-03-05,President,Statewide,2024,False,2,1,False
+172905,Edward J. Markey,580628,64.8872518,Democratic Primary,2026-09-01,U.S. Senate,Statewide,2026,False,2,2,True
+172905,Seth W. Moulton,314198,35.1127482,Democratic Primary,2026-09-01,U.S. Senate,Statewide,2026,False,2,2,False

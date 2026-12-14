@@ -1,0 +1,799 @@
+series,spec,sample,n,dates,within_r2,weight,fixed_effects,term,beta,se_county_name,se_town_id,se_date
+State,baseline,all,3510,10,0.386122702,registered,date,ba00_10,7.25964507,3.83210736,2.77674333,5.86663254e-15
+State,baseline,all,3510,10,0.386122702,registered,date,log2_density,8.47113497,2.59778615,2.10287774,7.94976347e-15
+State,baseline,all,3510,10,0.386122702,registered,date,mfg00_10,-27.2353332,7.85087797,7.38481676,3.42667988e-14
+State,baseline,all,3510,10,0.386122702,registered,date,middle_ba00_10,-2.49051505,3.54007973,2.60647511,4.32983511
+State,baseline,all,3510,10,0.386122702,registered,date,middle_log2_density,-2.59999601,2.48096211,2.22730951,1.91535971
+State,baseline,all,3510,10,0.386122702,registered,date,middle_mfg00_10,4.62053443,11.7606137,7.81684251,4.07574004
+State,baseline,all,3510,10,0.386122702,registered,date,late_ba00_10,13.9644723,2.48759704,2.16908009,3.4107423
+State,baseline,all,3510,10,0.386122702,registered,date,late_log2_density,-6.72595999,2.09605396,1.65327603,1.30006147
+State,baseline,all,3510,10,0.386122702,registered,date,late_mfg00_10,-0.879452207,8.9514037,6.40764377,3.41815756
+State,baseline,all,3510,10,0.161813014,registered,date+town_id,middle_ba00_10,-2.7417107,3.53172219,2.59636041,4.29309795
+State,baseline,all,3510,10,0.161813014,registered,date+town_id,middle_log2_density,-2.8803859,2.48875332,2.22992851,1.87286672
+State,baseline,all,3510,10,0.161813014,registered,date+town_id,middle_mfg00_10,4.22477111,11.7942465,7.82059058,4.06476878
+State,baseline,all,3510,10,0.161813014,registered,date+town_id,late_ba00_10,13.7168034,2.47667893,2.14692916,3.38768626
+State,baseline,all,3510,10,0.161813014,registered,date+town_id,late_log2_density,-7.19094016,2.11511451,1.63880159,1.29605899
+State,baseline,all,3510,10,0.161813014,registered,date+town_id,late_mfg00_10,-1.59109079,9.01370749,6.40971386,3.40209707
+State,demographics,all,3504,10,0.472394944,registered,date,ba00_10,-1.87596528,6.82005851,6.34842612,4.56563401
+State,demographics,all,3504,10,0.472394944,registered,date,log2_density,2.80790897,2.71978151,2.28786138,1.16798783
+State,demographics,all,3504,10,0.472394944,registered,date,mfg00_10,-20.0991001,8.39626827,7.32579901,1.12982207
+State,demographics,all,3504,10,0.472394944,registered,date,middle_ba00_10,-3.47697267,3.95671384,2.77287165,4.28179386
+State,demographics,all,3504,10,0.472394944,registered,date,middle_log2_density,-0.738614462,2.7828445,2.16087611,1.93906766
+State,demographics,all,3504,10,0.472394944,registered,date,middle_mfg00_10,6.73293533,11.7677305,7.81378924,4.21504652
+State,demographics,all,3504,10,0.472394944,registered,date,late_ba00_10,13.3671616,2.93244713,2.40624605,3.35610538
+State,demographics,all,3504,10,0.472394944,registered,date,late_log2_density,-1.83010565,3.00905308,1.69177186,1.16885696
+State,demographics,all,3504,10,0.472394944,registered,date,late_mfg00_10,5.70928849,10.4826953,6.46076231,3.538612
+State,demographics,all,3504,10,0.472394944,registered,date,ba_10,18.0546211,5.70796303,5.53261707,5.4938997
+State,demographics,all,3504,10,0.472394944,registered,date,65plus_10,29.4484414,8.62835109,5.35128497,4.42242217
+State,demographics,all,3504,10,0.472394944,registered,date,income_rank_10,-3.79091167,2.7223358,1.7094428,1.79115524
+State,demographics,all,3504,10,0.472394944,registered,date,owner_10,-6.53519762,3.44039888,2.52643789,1.41285736
+State,demographics,all,3504,10,0.472394944,registered,date,hisp_10,0.643755716,2.19317188,2.03874522,1.61498759
+State,demographics,all,3504,10,0.472394944,registered,date,nh_black_10,-3.59617588,6.68127765,4.47314327,0.882915305
+State,demographics,all,3504,10,0.472394944,registered,date,nh_asian_10,-2.41348536,2.77590215,4.06424154,2.73272015
+State,demographics,all,3504,10,0.171707768,registered,date+town_id,middle_ba00_10,-3.69080942,3.8228116,2.64099392,4.17861391
+State,demographics,all,3504,10,0.171707768,registered,date+town_id,middle_log2_density,-1.55402144,2.71264677,1.95398362,1.86230061
+State,demographics,all,3504,10,0.171707768,registered,date+town_id,middle_mfg00_10,6.19604037,12.1411662,7.84821004,3.85872071
+State,demographics,all,3504,10,0.171707768,registered,date+town_id,late_ba00_10,12.5956056,3.04510025,2.35122848,4.1228955
+State,demographics,all,3504,10,0.171707768,registered,date+town_id,late_log2_density,-4.37671902,2.70805132,1.71056789,1.29011187
+State,demographics,all,3504,10,0.171707768,registered,date+town_id,late_mfg00_10,4.98688066,10.2681679,6.50400628,3.69535644
+State,demographics,all,3504,10,0.171707768,registered,date+town_id,ba_10,9.15086644,4.32588376,3.41840554,5.23139139
+State,demographics,all,3504,10,0.171707768,registered,date+town_id,65plus_10,19.3213977,6.26196606,5.76698059,5.77840674
+State,demographics,all,3504,10,0.171707768,registered,date+town_id,income_rank_10,1.37175505,1.92967777,1.45897696,1.60907528
+State,demographics,all,3504,10,0.171707768,registered,date+town_id,owner_10,-1.04149996,2.65042973,3.72598027,5.52561504
+State,demographics,all,3504,10,0.171707768,registered,date+town_id,hisp_10,-3.00365936,5.40176225,5.81079853,5.32008786
+State,demographics,all,3504,10,0.171707768,registered,date+town_id,nh_black_10,0.132632414,5.02543892,5.15985358,10.7688283
+State,demographics,all,3504,10,0.171707768,registered,date+town_id,nh_asian_10,2.11847827,6.00154752,5.7617383,10.30868
+State,competition,all,3504,10,0.489060743,registered,date,ba00_10,-2.01830411,6.62324966,6.36581848,4.97787901
+State,competition,all,3504,10,0.489060743,registered,date,log2_density,2.27600143,2.73502219,2.34136731,1.11411491
+State,competition,all,3504,10,0.489060743,registered,date,mfg00_10,-17.4850992,7.79046135,7.52793221,1.14357867
+State,competition,all,3504,10,0.489060743,registered,date,middle_ba00_10,-3.14312999,4.01958164,2.70528054,4.53959352
+State,competition,all,3504,10,0.489060743,registered,date,middle_log2_density,-0.284849051,2.74257467,2.21808341,1.74524545
+State,competition,all,3504,10,0.489060743,registered,date,middle_mfg00_10,6.47356708,11.159511,7.91007191,4.23507466
+State,competition,all,3504,10,0.489060743,registered,date,late_ba00_10,12.9261477,2.83302839,2.41536098,3.69226415
+State,competition,all,3504,10,0.489060743,registered,date,late_log2_density,-1.39389511,2.84804284,1.74156888,1.17589808
+State,competition,all,3504,10,0.489060743,registered,date,late_mfg00_10,3.46686423,10.2351285,6.66461062,3.6753642
+State,competition,all,3504,10,0.489060743,registered,date,ba_10,18.6376451,5.45900619,5.53976707,5.8297295
+State,competition,all,3504,10,0.489060743,registered,date,65plus_10,28.5986271,8.2429648,5.29806191,5.02659271
+State,competition,all,3504,10,0.489060743,registered,date,income_rank_10,-3.78783906,2.76057676,1.71562239,1.76662286
+State,competition,all,3504,10,0.489060743,registered,date,owner_10,-6.86942704,3.46454361,2.52264751,1.42106661
+State,competition,all,3504,10,0.489060743,registered,date,hisp_10,0.501376779,2.32958577,2.1440822,1.55245619
+State,competition,all,3504,10,0.489060743,registered,date,nh_black_10,-3.9034676,6.84921711,4.53296608,1.26795113
+State,competition,all,3504,10,0.489060743,registered,date,nh_asian_10,-1.93840374,2.93280711,4.23281655,2.63340887
+State,competition,all,3504,10,0.489060743,registered,date,d_house,19.3998603,5.13013832,3.26315727,5.71602639
+State,competition,all,3504,10,0.489060743,registered,date,r_house,-7.91778378,5.2373063,3.54726298,5.7571396
+State,competition,all,3504,10,0.217846569,registered,date+town_id,middle_ba00_10,-3.08050202,3.97798697,2.56559429,4.28697919
+State,competition,all,3504,10,0.217846569,registered,date+town_id,middle_log2_density,-0.44913082,2.82835225,2.12048924,1.53922683
+State,competition,all,3504,10,0.217846569,registered,date+town_id,middle_mfg00_10,7.21289785,11.4989378,8.12418592,3.28881868
+State,competition,all,3504,10,0.217846569,registered,date+town_id,late_ba00_10,12.5492474,2.78221805,2.18439828,4.10323403
+State,competition,all,3504,10,0.217846569,registered,date+town_id,late_log2_density,-3.18563454,2.50895073,1.66210336,1.07988717
+State,competition,all,3504,10,0.217846569,registered,date+town_id,late_mfg00_10,4.53639431,10.0614289,6.71686193,4.03225694
+State,competition,all,3504,10,0.217846569,registered,date+town_id,ba_10,8.26660451,4.4715064,3.33091,4.73859442
+State,competition,all,3504,10,0.217846569,registered,date+town_id,65plus_10,20.7526227,5.09388762,5.35869602,5.81640344
+State,competition,all,3504,10,0.217846569,registered,date+town_id,income_rank_10,1.77002892,1.96168753,1.42700032,1.42435221
+State,competition,all,3504,10,0.217846569,registered,date+town_id,owner_10,-0.485684705,2.62294863,3.56289966,5.65274258
+State,competition,all,3504,10,0.217846569,registered,date+town_id,hisp_10,-4.40596841,4.16878037,4.98507137,4.78418501
+State,competition,all,3504,10,0.217846569,registered,date+town_id,nh_black_10,1.96916723,3.94014012,4.28644434,8.22742989
+State,competition,all,3504,10,0.217846569,registered,date+town_id,nh_asian_10,0.870581788,5.2671766,5.25032399,10.2875238
+State,competition,all,3504,10,0.217846569,registered,date+town_id,d_house,23.8524279,4.40065376,2.55406112,5.14865589
+State,competition,all,3504,10,0.217846569,registered,date+town_id,r_house,2.40880511,5.15679729,3.25151469,6.35992703
+State,competition,no Boston,3494,10,0.21985591,registered,date+town_id,middle_ba00_10,-2.66570443,4.07454033,2.66702774,4.39323649
+State,competition,no Boston,3494,10,0.21985591,registered,date+town_id,middle_log2_density,-1.80114341,2.76195969,2.19446133,1.23799442
+State,competition,no Boston,3494,10,0.21985591,registered,date+town_id,middle_mfg00_10,12.2090688,11.4548048,7.55678763,4.56788048
+State,competition,no Boston,3494,10,0.21985591,registered,date+town_id,late_ba00_10,12.4986547,2.95344394,2.20719307,3.91270252
+State,competition,no Boston,3494,10,0.21985591,registered,date+town_id,late_log2_density,-3.09242304,2.5445696,1.91838706,1.27913293
+State,competition,no Boston,3494,10,0.21985591,registered,date+town_id,late_mfg00_10,7.13034548,9.76545059,6.42739985,4.18194138
+State,competition,no Boston,3494,10,0.21985591,registered,date+town_id,ba_10,7.90156865,4.11372854,3.24437699,4.86393198
+State,competition,no Boston,3494,10,0.21985591,registered,date+town_id,65plus_10,21.4789153,5.10635428,5.42385101,5.50827258
+State,competition,no Boston,3494,10,0.21985591,registered,date+town_id,income_rank_10,2.30667938,1.81430742,1.32555012,1.29785851
+State,competition,no Boston,3494,10,0.21985591,registered,date+town_id,owner_10,-0.656167812,2.75453022,3.60069621,5.54820805
+State,competition,no Boston,3494,10,0.21985591,registered,date+town_id,hisp_10,-7.52501215,4.39583733,4.79820284,4.44006751
+State,competition,no Boston,3494,10,0.21985591,registered,date+town_id,nh_black_10,-1.91184139,4.04004438,4.22998336,6.23633718
+State,competition,no Boston,3494,10,0.21985591,registered,date+town_id,nh_asian_10,-0.71884291,5.09850231,5.29305312,9.4118409
+State,competition,no Boston,3494,10,0.21985591,registered,date+town_id,d_house,22.2680566,4.20027058,2.36420758,4.99867144
+State,competition,no Boston,3494,10,0.21985591,registered,date+town_id,r_house,4.3496705,4.75023557,2.89528052,6.25979701
+State,competition,no campuses,3444,10,0.223771034,registered,date+town_id,middle_ba00_10,-4.15582847,4.40693616,2.72237732,4.40934645
+State,competition,no campuses,3444,10,0.223771034,registered,date+town_id,middle_log2_density,-0.798541582,2.98997584,2.28527215,1.5376284
+State,competition,no campuses,3444,10,0.223771034,registered,date+town_id,middle_mfg00_10,7.49126103,11.5496406,8.26596002,3.22290585
+State,competition,no campuses,3444,10,0.223771034,registered,date+town_id,late_ba00_10,12.2906897,3.03175646,2.35500864,4.06106976
+State,competition,no campuses,3444,10,0.223771034,registered,date+town_id,late_log2_density,-3.23225052,2.5311643,1.76410359,1.12053237
+State,competition,no campuses,3444,10,0.223771034,registered,date+town_id,late_mfg00_10,4.42110829,10.0408167,6.83216731,4.15489225
+State,competition,no campuses,3444,10,0.223771034,registered,date+town_id,ba_10,8.85634071,4.59228115,3.33820038,4.27232186
+State,competition,no campuses,3444,10,0.223771034,registered,date+town_id,65plus_10,20.551361,5.15083698,5.44900872,5.72500752
+State,competition,no campuses,3444,10,0.223771034,registered,date+town_id,income_rank_10,1.19969072,1.94089335,1.48956148,1.44959365
+State,competition,no campuses,3444,10,0.223771034,registered,date+town_id,owner_10,-0.897390577,2.81138632,3.58978279,5.65791704
+State,competition,no campuses,3444,10,0.223771034,registered,date+town_id,hisp_10,-3.39134871,3.90993972,4.93843276,4.52669125
+State,competition,no campuses,3444,10,0.223771034,registered,date+town_id,nh_black_10,2.30289198,3.85415911,4.1028955,8.25890873
+State,competition,no campuses,3444,10,0.223771034,registered,date+town_id,nh_asian_10,-0.138626131,4.86745302,5.21410019,9.55574978
+State,competition,no campuses,3444,10,0.223771034,registered,date+town_id,d_house,23.7099261,4.50126831,2.59982542,4.96503705
+State,competition,no campuses,3444,10,0.223771034,registered,date+town_id,r_house,0.797861539,4.79232602,3.10711614,5.96331934
+State,competition,small MOE,3352,10,0.223173439,registered,date+town_id,middle_ba00_10,-3.02228922,3.96689134,2.5623674,4.27986738
+State,competition,small MOE,3352,10,0.223173439,registered,date+town_id,middle_log2_density,-0.0373085334,2.80663634,2.1297709,1.54241614
+State,competition,small MOE,3352,10,0.223173439,registered,date+town_id,middle_mfg00_10,7.77561492,11.4322903,8.13932626,3.23716928
+State,competition,small MOE,3352,10,0.223173439,registered,date+town_id,late_ba00_10,12.5979567,2.77266545,2.19601732,4.08658003
+State,competition,small MOE,3352,10,0.223173439,registered,date+town_id,late_log2_density,-3.14811574,2.57209617,1.68746204,1.06315461
+State,competition,small MOE,3352,10,0.223173439,registered,date+town_id,late_mfg00_10,4.90350794,10.083255,6.76366056,4.01276159
+State,competition,small MOE,3352,10,0.223173439,registered,date+town_id,ba_10,8.86170372,4.51383303,3.34279126,4.96355219
+State,competition,small MOE,3352,10,0.223173439,registered,date+town_id,65plus_10,23.7858872,5.02831717,5.53415912,6.33421151
+State,competition,small MOE,3352,10,0.223173439,registered,date+town_id,income_rank_10,2.50400955,1.99832958,1.51468106,1.26744407
+State,competition,small MOE,3352,10,0.223173439,registered,date+town_id,owner_10,-0.681086459,2.74044741,3.61707307,5.64662056
+State,competition,small MOE,3352,10,0.223173439,registered,date+town_id,hisp_10,-3.57056449,4.17329846,5.07746461,4.72781583
+State,competition,small MOE,3352,10,0.223173439,registered,date+town_id,nh_black_10,3.42075241,3.96166259,4.25781912,8.71019282
+State,competition,small MOE,3352,10,0.223173439,registered,date+town_id,nh_asian_10,1.03539883,5.2986405,5.24767966,10.3513278
+State,competition,small MOE,3352,10,0.223173439,registered,date+town_id,d_house,24.1764813,4.37341218,2.55825275,5.18459213
+State,competition,small MOE,3352,10,0.223173439,registered,date+town_id,r_house,2.66512308,5.07807537,3.26581573,6.32964585
+State,competition,no 2020,3154,9,0.193544084,registered,date+town_id,middle_ba00_10,-3.48954154,4.23638373,2.58141515,4.27240001
+State,competition,no 2020,3154,9,0.193544084,registered,date+town_id,middle_log2_density,0.128805379,2.84989375,2.18321989,1.41776947
+State,competition,no 2020,3154,9,0.193544084,registered,date+town_id,middle_mfg00_10,7.68275139,11.3793537,8.09630029,3.3409918
+State,competition,no 2020,3154,9,0.193544084,registered,date+town_id,late_ba00_10,8.69065699,3.5181665,2.27871316,3.0642908
+State,competition,no 2020,3154,9,0.193544084,registered,date+town_id,late_log2_density,-3.81659335,2.3715301,1.66879464,1.04752548
+State,competition,no 2020,3154,9,0.193544084,registered,date+town_id,late_mfg00_10,8.90600826,10.1872504,6.59185522,1.89437651
+State,competition,no 2020,3154,9,0.193544084,registered,date+town_id,ba_10,6.83358256,4.05324253,3.45973896,5.40741377
+State,competition,no 2020,3154,9,0.193544084,registered,date+town_id,65plus_10,20.3055168,4.47813939,5.68937609,5.88108739
+State,competition,no 2020,3154,9,0.193544084,registered,date+town_id,income_rank_10,1.55105159,2.27952181,1.4454494,1.33583884
+State,competition,no 2020,3154,9,0.193544084,registered,date+town_id,owner_10,-1.67362483,3.8074039,3.69866119,6.43881214
+State,competition,no 2020,3154,9,0.193544084,registered,date+town_id,hisp_10,-8.25092981,5.63389373,5.11522187,3.28904757
+State,competition,no 2020,3154,9,0.193544084,registered,date+town_id,nh_black_10,-3.05611147,4.23813004,4.26194151,7.19638763
+State,competition,no 2020,3154,9,0.193544084,registered,date+town_id,nh_asian_10,3.64194077,6.72332629,5.94791179,10.9963181
+State,competition,no 2020,3154,9,0.193544084,registered,date+town_id,d_house,28.9414779,5.0744378,2.9189001,4.67230665
+State,competition,no 2020,3154,9,0.193544084,registered,date+town_id,r_house,5.89708814,5.92655912,3.5177354,7.76381113
+State,baseline,all,3510,10,0.309296523,equal,date,ba00_10,8.98097396,3.19106551,1.88720489,3.77840374e-14
+State,baseline,all,3510,10,0.309296523,equal,date,log2_density,2.11700097,3.75461325,1.59248064,9.68647202e-15
+State,baseline,all,3510,10,0.309296523,equal,date,mfg00_10,-36.8859225,10.1108704,6.00354025,7.399076e-14
+State,baseline,all,3510,10,0.309296523,equal,date,middle_ba00_10,-5.80930277,2.45910925,1.53626793,4.28129971
+State,baseline,all,3510,10,0.309296523,equal,date,middle_log2_density,-9.61788669,1.60919902,1.2453277,2.16707448
+State,baseline,all,3510,10,0.309296523,equal,date,middle_mfg00_10,-3.5102787,11.500565,4.97563089,5.22397789
+State,baseline,all,3510,10,0.309296523,equal,date,late_ba00_10,9.44545376,2.25673484,1.54905056,3.43448986
+State,baseline,all,3510,10,0.309296523,equal,date,late_log2_density,-8.33899367,1.69188129,1.18231176,0.651216369
+State,baseline,all,3510,10,0.309296523,equal,date,late_mfg00_10,-5.32144345,9.84769633,4.70119678,2.8678353
+State,baseline,all,3510,10,0.112367985,equal,date+town_id,middle_ba00_10,-5.80930277,2.45910925,1.53626793,4.28129971
+State,baseline,all,3510,10,0.112367985,equal,date+town_id,middle_log2_density,-9.61788669,1.60919902,1.2453277,2.16707448
+State,baseline,all,3510,10,0.112367985,equal,date+town_id,middle_mfg00_10,-3.5102787,11.500565,4.97563089,5.22397789
+State,baseline,all,3510,10,0.112367985,equal,date+town_id,late_ba00_10,9.44545376,2.25673484,1.54905056,3.43448986
+State,baseline,all,3510,10,0.112367985,equal,date+town_id,late_log2_density,-8.33899367,1.69188129,1.18231176,0.651216369
+State,baseline,all,3510,10,0.112367985,equal,date+town_id,late_mfg00_10,-5.32144345,9.84769633,4.70119678,2.8678353
+State,demographics,all,3504,10,0.450431847,equal,date,ba00_10,9.99053607,5.2798117,4.39837451,4.93400058
+State,demographics,all,3504,10,0.450431847,equal,date,log2_density,0.685332778,3.23708681,2.43645455,0.916607621
+State,demographics,all,3504,10,0.450431847,equal,date,mfg00_10,-19.3327344,9.81468402,6.13817393,1.53199931
+State,demographics,all,3504,10,0.450431847,equal,date,middle_ba00_10,-6.23804608,2.76960194,1.69139136,4.28368824
+State,demographics,all,3504,10,0.450431847,equal,date,middle_log2_density,-9.29263475,1.57466,1.44187623,2.37102568
+State,demographics,all,3504,10,0.450431847,equal,date,middle_mfg00_10,-2.12784408,11.2936332,5.43157213,5.15797867
+State,demographics,all,3504,10,0.450431847,equal,date,late_ba00_10,8.70459344,2.54844642,1.74699584,3.5329575
+State,demographics,all,3504,10,0.450431847,equal,date,late_log2_density,-6.80012258,2.35685183,1.6158576,0.827756914
+State,demographics,all,3504,10,0.450431847,equal,date,late_mfg00_10,-7.3859988,11.8233833,5.77126422,3.03246073
+State,demographics,all,3504,10,0.450431847,equal,date,ba_10,13.8018884,4.3834505,3.69507079,4.86708422
+State,demographics,all,3504,10,0.450431847,equal,date,65plus_10,20.6099933,8.76506324,5.27104333,3.55672717
+State,demographics,all,3504,10,0.450431847,equal,date,income_rank_10,-8.19531272,2.14688145,1.57822318,1.80145722
+State,demographics,all,3504,10,0.450431847,equal,date,owner_10,-4.35121359,4.79106891,3.41415044,2.12813443
+State,demographics,all,3504,10,0.450431847,equal,date,hisp_10,4.48326895,2.88853759,2.42402671,1.50820184
+State,demographics,all,3504,10,0.450431847,equal,date,nh_black_10,7.11939165,5.53667211,4.34413427,1.78610585
+State,demographics,all,3504,10,0.450431847,equal,date,nh_asian_10,0.344126513,4.22014443,4.54014023,2.8897291
+State,demographics,all,3504,10,0.115551798,equal,date+town_id,middle_ba00_10,-6.27655469,2.68802297,1.60217757,4.29717618
+State,demographics,all,3504,10,0.115551798,equal,date+town_id,middle_log2_density,-8.86602003,1.76515654,1.28993888,1.95257663
+State,demographics,all,3504,10,0.115551798,equal,date+town_id,middle_mfg00_10,-3.26223083,11.5362547,5.01872066,5.07270776
+State,demographics,all,3504,10,0.115551798,equal,date+town_id,late_ba00_10,8.98503349,2.64539817,1.68414479,3.69539442
+State,demographics,all,3504,10,0.115551798,equal,date+town_id,late_log2_density,-6.71563328,1.91324215,1.43161816,1.47480917
+State,demographics,all,3504,10,0.115551798,equal,date+town_id,late_mfg00_10,-3.1805048,9.8716084,4.78057506,3.06570056
+State,demographics,all,3504,10,0.115551798,equal,date+town_id,ba_10,0.037685063,2.27370382,2.64187627,2.52679481
+State,demographics,all,3504,10,0.115551798,equal,date+town_id,65plus_10,3.00369095,6.24838911,3.79741918,3.21940166
+State,demographics,all,3504,10,0.115551798,equal,date+town_id,income_rank_10,0.383735112,0.960256468,0.989705558,1.29736883
+State,demographics,all,3504,10,0.115551798,equal,date+town_id,owner_10,2.43731995,2.15991242,2.3716576,3.24624694
+State,demographics,all,3504,10,0.115551798,equal,date+town_id,hisp_10,-7.75929224,3.9514973,4.47474364,5.15530895
+State,demographics,all,3504,10,0.115551798,equal,date+town_id,nh_black_10,-5.85809342,4.29239196,5.45177929,6.24469403
+State,demographics,all,3504,10,0.115551798,equal,date+town_id,nh_asian_10,0.772981108,7.30454977,5.13043621,7.23524008
+State,competition,all,3504,10,0.463663171,equal,date,ba00_10,10.1155894,5.16410522,4.32014115,4.85041626
+State,competition,all,3504,10,0.463663171,equal,date,log2_density,0.44541142,3.15824488,2.41967886,0.920061346
+State,competition,all,3504,10,0.463663171,equal,date,mfg00_10,-18.2887571,9.50163947,6.05284106,1.37075268
+State,competition,all,3504,10,0.463663171,equal,date,middle_ba00_10,-5.88969635,2.62921042,1.63154021,4.39723755
+State,competition,all,3504,10,0.463663171,equal,date,middle_log2_density,-8.21433429,1.53358813,1.42637314,2.34281183
+State,competition,all,3504,10,0.463663171,equal,date,middle_mfg00_10,-2.81134199,10.8732981,5.39142582,5.74948207
+State,competition,all,3504,10,0.463663171,equal,date,late_ba00_10,8.52248388,2.48316781,1.7567889,3.9447206
+State,competition,all,3504,10,0.463663171,equal,date,late_log2_density,-6.30538198,2.26068078,1.59200883,0.886463615
+State,competition,all,3504,10,0.463663171,equal,date,late_mfg00_10,-9.03217765,11.5055598,5.8319365,3.11308313
+State,competition,all,3504,10,0.463663171,equal,date,ba_10,13.716958,4.48184576,3.64693532,4.84857081
+State,competition,all,3504,10,0.463663171,equal,date,65plus_10,20.0284806,8.14486889,5.08292783,3.87469349
+State,competition,all,3504,10,0.463663171,equal,date,income_rank_10,-8.07512284,2.18560909,1.552665,1.73442063
+State,competition,all,3504,10,0.463663171,equal,date,owner_10,-4.36881432,4.48513082,3.35150382,2.14671957
+State,competition,all,3504,10,0.463663171,equal,date,hisp_10,4.1007523,2.94624352,2.53541998,1.45311306
+State,competition,all,3504,10,0.463663171,equal,date,nh_black_10,6.97570278,5.46000232,4.30453838,1.7717158
+State,competition,all,3504,10,0.463663171,equal,date,nh_asian_10,0.127735728,4.05539862,4.45779894,2.91038931
+State,competition,all,3504,10,0.463663171,equal,date,d_house,15.2928421,6.71552167,2.91602533,7.19409041
+State,competition,all,3504,10,0.463663171,equal,date,r_house,-16.0493868,6.28485613,3.14241061,8.62619797
+State,competition,all,3504,10,0.142457242,equal,date+town_id,middle_ba00_10,-5.7201664,2.69442816,1.57224703,4.35645213
+State,competition,all,3504,10,0.142457242,equal,date+town_id,middle_log2_density,-8.22169069,1.61640983,1.27221213,1.87365919
+State,competition,all,3504,10,0.142457242,equal,date+town_id,middle_mfg00_10,-1.27576405,11.1920402,4.94200006,5.42566972
+State,competition,all,3504,10,0.142457242,equal,date+town_id,late_ba00_10,9.27348472,2.47940951,1.64596272,3.83522332
+State,competition,all,3504,10,0.142457242,equal,date+town_id,late_log2_density,-6.25676096,1.6188441,1.40929021,1.22133863
+State,competition,all,3504,10,0.142457242,equal,date+town_id,late_mfg00_10,-2.75077772,9.36698906,4.76481395,3.45751787
+State,competition,all,3504,10,0.142457242,equal,date+town_id,ba_10,-0.195497155,2.29159143,2.63371841,2.29705574
+State,competition,all,3504,10,0.142457242,equal,date+town_id,65plus_10,3.22670464,6.04169674,3.70931829,3.36235641
+State,competition,all,3504,10,0.142457242,equal,date+town_id,income_rank_10,0.302196523,0.929351617,0.984188313,1.21553286
+State,competition,all,3504,10,0.142457242,equal,date+town_id,owner_10,2.93312069,2.2988444,2.37410437,2.95768552
+State,competition,all,3504,10,0.142457242,equal,date+town_id,hisp_10,-7.58946438,3.66798953,4.46358842,4.56629986
+State,competition,all,3504,10,0.142457242,equal,date+town_id,nh_black_10,-4.12674379,4.51545295,5.36998696,4.9284026
+State,competition,all,3504,10,0.142457242,equal,date+town_id,nh_asian_10,0.490971462,5.93781664,4.96795365,6.89145569
+State,competition,all,3504,10,0.142457242,equal,date+town_id,d_house,19.662966,5.77636655,2.16439226,6.92792073
+State,competition,all,3504,10,0.142457242,equal,date+town_id,r_house,-0.260123844,5.92988395,2.34880023,8.27870581
+State,competition,no Boston,3494,10,0.142747866,equal,date+town_id,middle_ba00_10,-5.66680781,2.69812115,1.57520951,4.37263148
+State,competition,no Boston,3494,10,0.142747866,equal,date+town_id,middle_log2_density,-8.32200136,1.62109587,1.28082873,1.89231953
+State,competition,no Boston,3494,10,0.142747866,equal,date+town_id,middle_mfg00_10,-0.962541366,11.2345927,4.94508969,5.47370823
+State,competition,no Boston,3494,10,0.142747866,equal,date+town_id,late_ba00_10,9.28085699,2.48380598,1.64846009,3.83440264
+State,competition,no Boston,3494,10,0.142747866,equal,date+town_id,late_log2_density,-6.26204686,1.62099645,1.42180488,1.2432439
+State,competition,no Boston,3494,10,0.142747866,equal,date+town_id,late_mfg00_10,-2.65476106,9.3972189,4.77230845,3.43136496
+State,competition,no Boston,3494,10,0.142747866,equal,date+town_id,ba_10,-0.215333751,2.28795645,2.63316961,2.305138
+State,competition,no Boston,3494,10,0.142747866,equal,date+town_id,65plus_10,3.24085013,6.04408043,3.7110445,3.35683967
+State,competition,no Boston,3494,10,0.142747866,equal,date+town_id,income_rank_10,0.319161695,0.928538106,0.986030012,1.20849503
+State,competition,no Boston,3494,10,0.142747866,equal,date+town_id,owner_10,2.92130203,2.2997815,2.37376247,2.95273458
+State,competition,no Boston,3494,10,0.142747866,equal,date+town_id,hisp_10,-7.72236923,3.70877094,4.46704954,4.59953138
+State,competition,no Boston,3494,10,0.142747866,equal,date+town_id,nh_black_10,-4.3712935,4.51195944,5.41205425,4.92845985
+State,competition,no Boston,3494,10,0.142747866,equal,date+town_id,nh_asian_10,0.444732401,5.92541031,4.97664597,6.85589443
+State,competition,no Boston,3494,10,0.142747866,equal,date+town_id,d_house,19.6219958,5.77462795,2.16740631,6.96044865
+State,competition,no Boston,3494,10,0.142747866,equal,date+town_id,r_house,-0.118482128,5.92812252,2.34641629,8.28169547
+State,competition,no campuses,3444,10,0.144967868,equal,date+town_id,middle_ba00_10,-6.32784217,2.67276653,1.56981485,4.38185081
+State,competition,no campuses,3444,10,0.144967868,equal,date+town_id,middle_log2_density,-8.5552301,1.73785151,1.2854163,1.92346001
+State,competition,no campuses,3444,10,0.144967868,equal,date+town_id,middle_mfg00_10,-0.636225212,11.1245687,4.95742457,5.25359321
+State,competition,no campuses,3444,10,0.144967868,equal,date+town_id,late_ba00_10,9.08726982,2.4208355,1.65038315,3.78012011
+State,competition,no campuses,3444,10,0.144967868,equal,date+town_id,late_log2_density,-6.47812745,1.72093441,1.43736354,1.18134673
+State,competition,no campuses,3444,10,0.144967868,equal,date+town_id,late_mfg00_10,-2.33472514,9.41343534,4.79937595,3.47751575
+State,competition,no campuses,3444,10,0.144967868,equal,date+town_id,ba_10,-0.0755788452,2.2706561,2.65620229,2.23239495
+State,competition,no campuses,3444,10,0.144967868,equal,date+town_id,65plus_10,3.18341387,6.34992821,3.75515119,3.37643011
+State,competition,no campuses,3444,10,0.144967868,equal,date+town_id,income_rank_10,0.279219294,0.901010024,0.995876924,1.23198634
+State,competition,no campuses,3444,10,0.144967868,equal,date+town_id,owner_10,2.61575184,2.37069156,2.37341944,2.90445688
+State,competition,no campuses,3444,10,0.144967868,equal,date+town_id,hisp_10,-7.35911754,3.78943265,4.47744163,4.51805059
+State,competition,no campuses,3444,10,0.144967868,equal,date+town_id,nh_black_10,-4.08580273,4.47108483,5.38972925,4.88948225
+State,competition,no campuses,3444,10,0.144967868,equal,date+town_id,nh_asian_10,0.0527785818,5.17349534,4.93992537,6.2100025
+State,competition,no campuses,3444,10,0.144967868,equal,date+town_id,d_house,19.4171981,5.63061397,2.17193546,7.00914338
+State,competition,no campuses,3444,10,0.144967868,equal,date+town_id,r_house,-0.305694809,5.78648793,2.36583616,8.0236544
+State,competition,small MOE,3352,10,0.153125562,equal,date+town_id,middle_ba00_10,-6.02705002,2.68791851,1.55746084,4.25063903
+State,competition,small MOE,3352,10,0.153125562,equal,date+town_id,middle_log2_density,-7.39072183,1.70778153,1.27716033,2.06932072
+State,competition,small MOE,3352,10,0.153125562,equal,date+town_id,middle_mfg00_10,-1.77103688,11.0426258,5.08090222,5.4232032
+State,competition,small MOE,3352,10,0.153125562,equal,date+town_id,late_ba00_10,8.67989074,2.4569779,1.58378633,3.62081053
+State,competition,small MOE,3352,10,0.153125562,equal,date+town_id,late_log2_density,-6.79580577,1.8561213,1.32558927,1.05625986
+State,competition,small MOE,3352,10,0.153125562,equal,date+town_id,late_mfg00_10,-4.40864343,9.58278945,4.60039188,3.8304664
+State,competition,small MOE,3352,10,0.153125562,equal,date+town_id,ba_10,0.440192738,2.66248563,2.70309581,2.14750742
+State,competition,small MOE,3352,10,0.153125562,equal,date+town_id,65plus_10,5.90087787,7.72123437,4.08102105,4.93884406
+State,competition,small MOE,3352,10,0.153125562,equal,date+town_id,income_rank_10,0.927641006,0.884344263,1.12468603,0.810933586
+State,competition,small MOE,3352,10,0.153125562,equal,date+town_id,owner_10,-0.0353211536,2.50210695,2.45621574,3.00342352
+State,competition,small MOE,3352,10,0.153125562,equal,date+town_id,hisp_10,-7.85050797,4.61385174,4.68247592,3.9362277
+State,competition,small MOE,3352,10,0.153125562,equal,date+town_id,nh_black_10,-0.0375321311,4.94182295,5.14214776,5.78222264
+State,competition,small MOE,3352,10,0.153125562,equal,date+town_id,nh_asian_10,0.998713334,6.25968363,5.04977843,7.40200657
+State,competition,small MOE,3352,10,0.153125562,equal,date+town_id,d_house,22.6337986,5.64550273,2.10745285,6.40415588
+State,competition,small MOE,3352,10,0.153125562,equal,date+town_id,r_house,2.4290371,5.20251748,2.32902037,7.75033577
+State,competition,no 2020,3154,9,0.117473533,equal,date+town_id,middle_ba00_10,-5.78502188,2.77266077,1.57792384,4.42306701
+State,competition,no 2020,3154,9,0.117473533,equal,date+town_id,middle_log2_density,-8.19040215,1.6805502,1.27454851,1.82930385
+State,competition,no 2020,3154,9,0.117473533,equal,date+town_id,middle_mfg00_10,-0.820694872,11.3626908,4.92178355,5.68233277
+State,competition,no 2020,3154,9,0.117473533,equal,date+town_id,late_ba00_10,5.59991765,2.82836849,1.66573869,2.7515217
+State,competition,no 2020,3154,9,0.117473533,equal,date+town_id,late_log2_density,-6.37331401,2.0051226,1.37693877,1.51841166
+State,competition,no 2020,3154,9,0.117473533,equal,date+town_id,late_mfg00_10,0.659156915,9.58126236,4.58763821,2.57448073
+State,competition,no 2020,3154,9,0.117473533,equal,date+town_id,ba_10,-0.980250841,2.40002489,2.84629004,2.62670135
+State,competition,no 2020,3154,9,0.117473533,equal,date+town_id,65plus_10,1.98489157,6.12929707,3.81264669,3.45060574
+State,competition,no 2020,3154,9,0.117473533,equal,date+town_id,income_rank_10,0.581889538,0.983618198,1.01646517,1.34339485
+State,competition,no 2020,3154,9,0.117473533,equal,date+town_id,owner_10,2.4872278,2.84320384,2.47888605,3.19030367
+State,competition,no 2020,3154,9,0.117473533,equal,date+town_id,hisp_10,-9.73842796,4.15760139,4.74382713,5.21910535
+State,competition,no 2020,3154,9,0.117473533,equal,date+town_id,nh_black_10,-4.90278167,5.2897458,5.95828605,5.43863738
+State,competition,no 2020,3154,9,0.117473533,equal,date+town_id,nh_asian_10,2.39685072,7.78111292,5.34786304,7.3281798
+State,competition,no 2020,3154,9,0.117473533,equal,date+town_id,d_house,23.5463434,7.03272593,2.31011978,7.81581866
+State,competition,no 2020,3154,9,0.117473533,equal,date+town_id,r_house,1.94656458,6.85388846,2.69979559,10.2181061
+Presidential,baseline,all,2106,6,0.518347056,registered,date,ba00_10,17.3138202,3.40976329,2.68679511,5.6057933e-15
+Presidential,baseline,all,2106,6,0.518347056,registered,date,log2_density,5.62498539,2.67410881,1.63140757,9.97497588e-15
+Presidential,baseline,all,2106,6,0.518347056,registered,date,mfg00_10,-10.2376951,7.66204511,5.05049767,1.74774023e-14
+Presidential,baseline,all,2106,6,0.518347056,registered,date,middle_ba00_10,-2.03608222,0.881448032,1.78952356,5.77722628
+Presidential,baseline,all,2106,6,0.518347056,registered,date,middle_log2_density,2.02360694,1.35276735,0.919082117,2.2202886
+Presidential,baseline,all,2106,6,0.518347056,registered,date,middle_mfg00_10,-6.37433712,4.11236312,2.80943998,5.09723539
+Presidential,baseline,all,2106,6,0.518347056,registered,date,late_ba00_10,12.4163253,1.43787383,2.02827785,9.98256982
+Presidential,baseline,all,2106,6,0.518347056,registered,date,late_log2_density,-3.01825988,1.9212581,1.187848,3.02772193
+Presidential,baseline,all,2106,6,0.518347056,registered,date,late_mfg00_10,-15.0866021,6.18720743,3.95183652,6.05350479
+Presidential,baseline,all,2106,6,0.171817263,registered,date+town_id,middle_ba00_10,-2.09883935,0.917681984,1.7598247,5.76222587
+Presidential,baseline,all,2106,6,0.171817263,registered,date+town_id,middle_log2_density,1.83239556,1.35993116,0.915558126,2.21058172
+Presidential,baseline,all,2106,6,0.171817263,registered,date+town_id,middle_mfg00_10,-6.20469316,4.06679011,2.82939672,5.08610763
+Presidential,baseline,all,2106,6,0.171817263,registered,date+town_id,late_ba00_10,12.2931115,1.46745215,1.97100249,9.9119237
+Presidential,baseline,all,2106,6,0.171817263,registered,date+town_id,late_log2_density,-3.42551354,1.92909682,1.16032092,2.95446568
+Presidential,baseline,all,2106,6,0.171817263,registered,date+town_id,late_mfg00_10,-15.0366017,6.01417535,3.88119537,6.05833765
+Presidential,demographics,all,2103,6,0.574850927,registered,date,ba00_10,0.996557198,5.73309388,6.08358382,7.0000098
+Presidential,demographics,all,2103,6,0.574850927,registered,date,log2_density,1.72865835,3.00753647,1.79778073,1.72901655
+Presidential,demographics,all,2103,6,0.574850927,registered,date,mfg00_10,-6.47299802,6.82456148,4.56533282,0.762744459
+Presidential,demographics,all,2103,6,0.574850927,registered,date,middle_ba00_10,-2.72449046,0.962719048,1.9457965,5.70913164
+Presidential,demographics,all,2103,6,0.574850927,registered,date,middle_log2_density,3.05675767,1.5137129,0.858559506,2.31214829
+Presidential,demographics,all,2103,6,0.574850927,registered,date,middle_mfg00_10,-4.26789533,4.09052207,2.76436839,5.10240066
+Presidential,demographics,all,2103,6,0.574850927,registered,date,late_ba00_10,11.4886598,1.39161118,2.35817627,9.81877421
+Presidential,demographics,all,2103,6,0.574850927,registered,date,late_log2_density,0.590376191,2.57407092,1.22707199,2.78732496
+Presidential,demographics,all,2103,6,0.574850927,registered,date,late_mfg00_10,-5.93589394,6.91943444,3.94164549,5.77879598
+Presidential,demographics,all,2103,6,0.574850927,registered,date,ba_10,21.2398182,6.74398688,5.77787826,8.74510746
+Presidential,demographics,all,2103,6,0.574850927,registered,date,65plus_10,18.5618969,8.16376943,6.03281404,2.65005835
+Presidential,demographics,all,2103,6,0.574850927,registered,date,income_rank_10,-1.69680775,2.63706488,1.77725692,1.62655679
+Presidential,demographics,all,2103,6,0.574850927,registered,date,owner_10,-8.63403949,3.65174525,2.64439664,1.56549572
+Presidential,demographics,all,2103,6,0.574850927,registered,date,hisp_10,-5.31386446,1.8547255,1.96402326,1.38134795
+Presidential,demographics,all,2103,6,0.574850927,registered,date,nh_black_10,-6.78824709,7.45776148,5.04124233,1.99856517
+Presidential,demographics,all,2103,6,0.574850927,registered,date,nh_asian_10,-5.37378198,2.99832807,5.52297896,3.64503841
+Presidential,demographics,all,2103,6,0.204990574,registered,date+town_id,middle_ba00_10,-1.66942808,1.30646821,1.67504013,5.46201562
+Presidential,demographics,all,2103,6,0.204990574,registered,date+town_id,middle_log2_density,2.02032604,1.32071577,0.719649448,2.44290347
+Presidential,demographics,all,2103,6,0.204990574,registered,date+town_id,middle_mfg00_10,-5.02993155,3.37610519,2.65158673,5.07924666
+Presidential,demographics,all,2103,6,0.204990574,registered,date+town_id,late_ba00_10,14.4941055,2.18914765,1.91398488,9.69683591
+Presidential,demographics,all,2103,6,0.204990574,registered,date+town_id,late_log2_density,-1.14592904,2.15661608,1.34354146,2.68722742
+Presidential,demographics,all,2103,6,0.204990574,registered,date+town_id,late_mfg00_10,-7.75739411,6.01893391,3.98686787,4.66148698
+Presidential,demographics,all,2103,6,0.204990574,registered,date+town_id,ba_10,10.5227306,6.72046393,3.60544075,3.83357491
+Presidential,demographics,all,2103,6,0.204990574,registered,date+town_id,65plus_10,13.6549465,7.45238445,6.19402973,5.09360789
+Presidential,demographics,all,2103,6,0.204990574,registered,date+town_id,income_rank_10,0.620588473,1.28781997,1.39555086,3.57862555
+Presidential,demographics,all,2103,6,0.204990574,registered,date+town_id,owner_10,18.2505875,4.93083639,4.17912004,3.12955104
+Presidential,demographics,all,2103,6,0.204990574,registered,date+town_id,hisp_10,4.23962302,4.60735022,5.6748911,4.58974561
+Presidential,demographics,all,2103,6,0.204990574,registered,date+town_id,nh_black_10,1.72673911,10.2149531,8.42027144,5.72915726
+Presidential,demographics,all,2103,6,0.204990574,registered,date+town_id,nh_asian_10,-14.2915947,7.16140658,6.90331446,11.9148769
+Presidential,competition,all,2103,6,0.574850927,registered,date,ba00_10,0.996557198,5.73309388,6.08358382,7.0000098
+Presidential,competition,all,2103,6,0.574850927,registered,date,log2_density,1.72865835,3.00753647,1.79778073,1.72901655
+Presidential,competition,all,2103,6,0.574850927,registered,date,mfg00_10,-6.47299802,6.82456148,4.56533282,0.762744459
+Presidential,competition,all,2103,6,0.574850927,registered,date,middle_ba00_10,-2.72449046,0.962719048,1.9457965,5.70913164
+Presidential,competition,all,2103,6,0.574850927,registered,date,middle_log2_density,3.05675767,1.5137129,0.858559506,2.31214829
+Presidential,competition,all,2103,6,0.574850927,registered,date,middle_mfg00_10,-4.26789533,4.09052207,2.76436839,5.10240066
+Presidential,competition,all,2103,6,0.574850927,registered,date,late_ba00_10,11.4886598,1.39161118,2.35817627,9.81877421
+Presidential,competition,all,2103,6,0.574850927,registered,date,late_log2_density,0.590376191,2.57407092,1.22707199,2.78732496
+Presidential,competition,all,2103,6,0.574850927,registered,date,late_mfg00_10,-5.93589394,6.91943444,3.94164549,5.77879598
+Presidential,competition,all,2103,6,0.574850927,registered,date,ba_10,21.2398182,6.74398688,5.77787826,8.74510746
+Presidential,competition,all,2103,6,0.574850927,registered,date,65plus_10,18.5618969,8.16376943,6.03281404,2.65005835
+Presidential,competition,all,2103,6,0.574850927,registered,date,income_rank_10,-1.69680775,2.63706488,1.77725692,1.62655679
+Presidential,competition,all,2103,6,0.574850927,registered,date,owner_10,-8.63403949,3.65174525,2.64439664,1.56549572
+Presidential,competition,all,2103,6,0.574850927,registered,date,hisp_10,-5.31386446,1.8547255,1.96402326,1.38134795
+Presidential,competition,all,2103,6,0.574850927,registered,date,nh_black_10,-6.78824709,7.45776148,5.04124233,1.99856517
+Presidential,competition,all,2103,6,0.574850927,registered,date,nh_asian_10,-5.37378198,2.99832807,5.52297896,3.64503841
+Presidential,competition,all,2103,6,0.204990574,registered,date+town_id,middle_ba00_10,-1.66942808,1.30646821,1.67504013,5.46201562
+Presidential,competition,all,2103,6,0.204990574,registered,date+town_id,middle_log2_density,2.02032604,1.32071577,0.719649448,2.44290347
+Presidential,competition,all,2103,6,0.204990574,registered,date+town_id,middle_mfg00_10,-5.02993155,3.37610519,2.65158673,5.07924666
+Presidential,competition,all,2103,6,0.204990574,registered,date+town_id,late_ba00_10,14.4941055,2.18914765,1.91398488,9.69683591
+Presidential,competition,all,2103,6,0.204990574,registered,date+town_id,late_log2_density,-1.14592904,2.15661608,1.34354146,2.68722742
+Presidential,competition,all,2103,6,0.204990574,registered,date+town_id,late_mfg00_10,-7.75739411,6.01893391,3.98686787,4.66148698
+Presidential,competition,all,2103,6,0.204990574,registered,date+town_id,ba_10,10.5227306,6.72046393,3.60544075,3.83357491
+Presidential,competition,all,2103,6,0.204990574,registered,date+town_id,65plus_10,13.6549465,7.45238445,6.19402973,5.09360789
+Presidential,competition,all,2103,6,0.204990574,registered,date+town_id,income_rank_10,0.620588473,1.28781997,1.39555086,3.57862555
+Presidential,competition,all,2103,6,0.204990574,registered,date+town_id,owner_10,18.2505875,4.93083639,4.17912004,3.12955104
+Presidential,competition,all,2103,6,0.204990574,registered,date+town_id,hisp_10,4.23962302,4.60735022,5.6748911,4.58974561
+Presidential,competition,all,2103,6,0.204990574,registered,date+town_id,nh_black_10,1.72673911,10.2149531,8.42027144,5.72915726
+Presidential,competition,all,2103,6,0.204990574,registered,date+town_id,nh_asian_10,-14.2915947,7.16140658,6.90331446,11.9148769
+Presidential,competition,no Boston,2097,6,0.21390361,registered,date+town_id,middle_ba00_10,-1.80850962,1.28965719,1.65628755,5.47036599
+Presidential,competition,no Boston,2097,6,0.21390361,registered,date+town_id,middle_log2_density,1.97641004,1.41613525,0.859635156,2.55259016
+Presidential,competition,no Boston,2097,6,0.21390361,registered,date+town_id,middle_mfg00_10,-3.94973934,3.22186225,2.53516251,5.43911326
+Presidential,competition,no Boston,2097,6,0.21390361,registered,date+town_id,late_ba00_10,13.8461467,2.09569761,1.80046763,9.69736171
+Presidential,competition,no Boston,2097,6,0.21390361,registered,date+town_id,late_log2_density,-0.295641251,2.33357507,1.44030173,2.49818987
+Presidential,competition,no Boston,2097,6,0.21390361,registered,date+town_id,late_mfg00_10,-7.44927972,5.34723183,3.77937529,4.56917115
+Presidential,competition,no Boston,2097,6,0.21390361,registered,date+town_id,ba_10,10.1245835,6.33609231,3.58881542,3.83340186
+Presidential,competition,no Boston,2097,6,0.21390361,registered,date+town_id,65plus_10,12.713469,7.79332807,6.20721778,4.67733103
+Presidential,competition,no Boston,2097,6,0.21390361,registered,date+town_id,income_rank_10,1.47880645,1.06064441,1.1401115,3.41446635
+Presidential,competition,no Boston,2097,6,0.21390361,registered,date+town_id,owner_10,18.2021378,5.48641062,4.19165142,2.70376101
+Presidential,competition,no Boston,2097,6,0.21390361,registered,date+town_id,hisp_10,0.131104151,6.38611654,4.94191807,3.11538434
+Presidential,competition,no Boston,2097,6,0.21390361,registered,date+town_id,nh_black_10,-5.52474365,7.06128864,4.93578419,4.51507558
+Presidential,competition,no Boston,2097,6,0.21390361,registered,date+town_id,nh_asian_10,-16.3272261,6.84686899,6.87464383,11.9735169
+Presidential,competition,no campuses,2067,6,0.20619129,registered,date+town_id,middle_ba00_10,-2.29751866,1.29062384,1.78507993,5.42861825
+Presidential,competition,no campuses,2067,6,0.20619129,registered,date+town_id,middle_log2_density,1.70078872,1.28659184,0.701476654,2.35460051
+Presidential,competition,no campuses,2067,6,0.20619129,registered,date+town_id,middle_mfg00_10,-5.12569025,3.50060548,2.77599571,4.98782009
+Presidential,competition,no campuses,2067,6,0.20619129,registered,date+town_id,late_ba00_10,13.7724171,2.00194391,1.96890324,9.78901427
+Presidential,competition,no campuses,2067,6,0.20619129,registered,date+town_id,late_log2_density,-1.25478413,2.10658684,1.35634758,2.64846817
+Presidential,competition,no campuses,2067,6,0.20619129,registered,date+town_id,late_mfg00_10,-8.2176867,6.0466248,4.0726387,4.84590078
+Presidential,competition,no campuses,2067,6,0.20619129,registered,date+town_id,ba_10,10.546989,6.36039359,3.58181959,3.66387648
+Presidential,competition,no campuses,2067,6,0.20619129,registered,date+town_id,65plus_10,13.9590251,7.75756959,6.28194366,4.86360735
+Presidential,competition,no campuses,2067,6,0.20619129,registered,date+town_id,income_rank_10,-0.0518017889,1.41301208,1.50069741,3.1510157
+Presidential,competition,no campuses,2067,6,0.20619129,registered,date+town_id,owner_10,17.8638013,4.92032236,4.22595869,3.224266
+Presidential,competition,no campuses,2067,6,0.20619129,registered,date+town_id,hisp_10,4.02654121,4.14985962,5.6931175,3.95890298
+Presidential,competition,no campuses,2067,6,0.20619129,registered,date+town_id,nh_black_10,1.52658975,10.0782111,8.30207968,5.48092448
+Presidential,competition,no campuses,2067,6,0.20619129,registered,date+town_id,nh_asian_10,-12.1891242,6.62102549,6.641728,10.8175503
+Presidential,competition,small MOE,2030,6,0.210853131,registered,date+town_id,middle_ba00_10,-1.67146398,1.31401578,1.66657721,5.45965658
+Presidential,competition,small MOE,2030,6,0.210853131,registered,date+town_id,middle_log2_density,2.01148708,1.33465546,0.721768902,2.49303466
+Presidential,competition,small MOE,2030,6,0.210853131,registered,date+town_id,middle_mfg00_10,-5.29127686,3.36114002,2.65649379,4.78372894
+Presidential,competition,small MOE,2030,6,0.210853131,registered,date+town_id,late_ba00_10,14.5184172,2.18379506,1.90657476,9.62083314
+Presidential,competition,small MOE,2030,6,0.210853131,registered,date+town_id,late_log2_density,-1.41860339,2.16695666,1.36193675,2.84200767
+Presidential,competition,small MOE,2030,6,0.210853131,registered,date+town_id,late_mfg00_10,-8.02445492,5.93602886,3.98074244,4.43700679
+Presidential,competition,small MOE,2030,6,0.210853131,registered,date+town_id,ba_10,10.4613954,6.96089039,3.6820538,4.10587233
+Presidential,competition,small MOE,2030,6,0.210853131,registered,date+town_id,65plus_10,16.9883418,7.1429484,6.37465022,4.902141
+Presidential,competition,small MOE,2030,6,0.210853131,registered,date+town_id,income_rank_10,1.57051974,1.13239017,1.45339742,3.35952979
+Presidential,competition,small MOE,2030,6,0.210853131,registered,date+town_id,owner_10,19.1853406,5.0030678,4.24726456,2.7500716
+Presidential,competition,small MOE,2030,6,0.210853131,registered,date+town_id,hisp_10,5.47067849,4.50407128,5.8177095,4.56271181
+Presidential,competition,small MOE,2030,6,0.210853131,registered,date+town_id,nh_black_10,3.44705716,10.7681841,8.86957852,5.96662523
+Presidential,competition,small MOE,2030,6,0.210853131,registered,date+town_id,nh_asian_10,-13.3482012,7.21910295,6.97609882,11.7896007
+Presidential,competition,no 2020,1753,5,0.0967883276,registered,date+town_id,middle_ba00_10,-2.39794166,1.16135042,1.66852858,5.60023393
+Presidential,competition,no 2020,1753,5,0.0967883276,registered,date+town_id,middle_log2_density,2.07345949,1.28558068,0.77132184,2.44181464
+Presidential,competition,no 2020,1753,5,0.0967883276,registered,date+town_id,middle_mfg00_10,-5.51945226,3.62314692,2.67034046,5.12773198
+Presidential,competition,no 2020,1753,5,0.0967883276,registered,date+town_id,late_ba00_10,-0.24877326,1.36423212,1.90728152,2.04604989
+Presidential,competition,no 2020,1753,5,0.0967883276,registered,date+town_id,late_log2_density,-5.14996432,1.83229491,1.45320711,1.44931711
+Presidential,competition,no 2020,1753,5,0.0967883276,registered,date+town_id,late_mfg00_10,-1.9704458,6.17688471,3.74026014,1.48879241
+Presidential,competition,no 2020,1753,5,0.0967883276,registered,date+town_id,ba_10,5.00969407,3.48815445,3.37584569,2.9127609
+Presidential,competition,no 2020,1753,5,0.0967883276,registered,date+town_id,65plus_10,6.19116129,6.67685917,5.93747293,5.17912643
+Presidential,competition,no 2020,1753,5,0.0967883276,registered,date+town_id,income_rank_10,-0.182958935,1.40525538,1.23451019,3.57476098
+Presidential,competition,no 2020,1753,5,0.0967883276,registered,date+town_id,owner_10,14.884844,5.10002933,4.09665457,6.65339132
+Presidential,competition,no 2020,1753,5,0.0967883276,registered,date+town_id,hisp_10,-3.96951322,3.17244563,4.05280969,2.92149209
+Presidential,competition,no 2020,1753,5,0.0967883276,registered,date+town_id,nh_black_10,-1.44668578,7.17615328,5.17703317,7.21771366
+Presidential,competition,no 2020,1753,5,0.0967883276,registered,date+town_id,nh_asian_10,-1.95073592,4.22168662,6.44955202,12.9054179
+Presidential,baseline,all,2106,6,0.383363217,equal,date,ba00_10,14.5629164,3.1216881,2.01805895,2.89467474e-14
+Presidential,baseline,all,2106,6,0.383363217,equal,date,log2_density,-2.16222692,3.32466074,1.23642192,9.17077678e-15
+Presidential,baseline,all,2106,6,0.383363217,equal,date,mfg00_10,-25.9918639,8.02180917,4.46471622,1.70969142e-14
+Presidential,baseline,all,2106,6,0.383363217,equal,date,middle_ba00_10,-1.14514108,1.5960095,1.36363153,5.36953679
+Presidential,baseline,all,2106,6,0.383363217,equal,date,middle_log2_density,-0.930028445,1.04542042,0.831012012,1.48770991
+Presidential,baseline,all,2106,6,0.383363217,equal,date,middle_mfg00_10,-3.19809499,3.56815385,3.48853952,7.93662237
+Presidential,baseline,all,2106,6,0.383363217,equal,date,late_ba00_10,12.4075463,2.40838085,1.68698636,9.6277369
+Presidential,baseline,all,2106,6,0.383363217,equal,date,late_log2_density,-2.79351227,1.08037993,1.07381978,0.908993833
+Presidential,baseline,all,2106,6,0.383363217,equal,date,late_mfg00_10,-7.33322353,6.46082708,4.42884923,5.6599321
+Presidential,baseline,all,2106,6,0.100984023,equal,date+town_id,middle_ba00_10,-1.14514108,1.5960095,1.36363153,5.36953679
+Presidential,baseline,all,2106,6,0.100984023,equal,date+town_id,middle_log2_density,-0.930028445,1.04542042,0.831012012,1.48770991
+Presidential,baseline,all,2106,6,0.100984023,equal,date+town_id,middle_mfg00_10,-3.19809499,3.56815385,3.48853952,7.93662237
+Presidential,baseline,all,2106,6,0.100984023,equal,date+town_id,late_ba00_10,12.4075463,2.40838085,1.68698636,9.6277369
+Presidential,baseline,all,2106,6,0.100984023,equal,date+town_id,late_log2_density,-2.79351227,1.08037993,1.07381978,0.908993833
+Presidential,baseline,all,2106,6,0.100984023,equal,date+town_id,late_mfg00_10,-7.33322353,6.46082708,4.42884923,5.6599321
+Presidential,demographics,all,2103,6,0.488243992,equal,date,ba00_10,9.18167525,3.7040208,4.46198571,5.07322777
+Presidential,demographics,all,2103,6,0.488243992,equal,date,log2_density,-2.88089122,2.20911049,1.88329705,0.262507545
+Presidential,demographics,all,2103,6,0.488243992,equal,date,mfg00_10,-12.951207,7.95506775,4.5528071,2.84583297
+Presidential,demographics,all,2103,6,0.488243992,equal,date,middle_ba00_10,-1.17590064,1.76323963,1.48284102,5.39420123
+Presidential,demographics,all,2103,6,0.488243992,equal,date,middle_log2_density,-1.37634936,1.04235058,0.918699641,1.61761063
+Presidential,demographics,all,2103,6,0.488243992,equal,date,middle_mfg00_10,-2.8209109,3.95810303,3.66583192,8.24716343
+Presidential,demographics,all,2103,6,0.488243992,equal,date,late_ba00_10,11.6178695,2.20508332,1.87523646,9.71598803
+Presidential,demographics,all,2103,6,0.488243992,equal,date,late_log2_density,-3.74206563,2.06174636,1.38693194,1.45718675
+Presidential,demographics,all,2103,6,0.488243992,equal,date,late_mfg00_10,-11.7660808,8.57577247,4.59508094,5.87912815
+Presidential,demographics,all,2103,6,0.488243992,equal,date,ba_10,18.4244306,5.29263144,3.90207507,6.80976238
+Presidential,demographics,all,2103,6,0.488243992,equal,date,65plus_10,7.53218197,9.03839752,5.33208586,2.37453941
+Presidential,demographics,all,2103,6,0.488243992,equal,date,income_rank_10,-7.72537672,2.69362634,1.61884817,1.94589507
+Presidential,demographics,all,2103,6,0.488243992,equal,date,owner_10,-5.12264135,4.41100215,3.29418564,1.59127041
+Presidential,demographics,all,2103,6,0.488243992,equal,date,hisp_10,-0.322774753,3.56696098,2.49240032,1.00657014
+Presidential,demographics,all,2103,6,0.488243992,equal,date,nh_black_10,4.0226473,6.75961335,4.80648394,2.28679527
+Presidential,demographics,all,2103,6,0.488243992,equal,date,nh_asian_10,-1.15408945,5.03558444,5.55056085,3.10241721
+Presidential,demographics,all,2103,6,0.122482769,equal,date+town_id,middle_ba00_10,-0.838184465,1.63639659,1.31594518,5.25447636
+Presidential,demographics,all,2103,6,0.122482769,equal,date+town_id,middle_log2_density,-0.026781536,1.16828217,0.946389055,0.961228834
+Presidential,demographics,all,2103,6,0.122482769,equal,date+town_id,middle_mfg00_10,-2.2189681,3.43017273,3.55539018,8.25436985
+Presidential,demographics,all,2103,6,0.122482769,equal,date+town_id,late_ba00_10,13.6408854,2.0421589,1.54410913,9.35530171
+Presidential,demographics,all,2103,6,0.122482769,equal,date+town_id,late_log2_density,0.275867644,1.40141107,1.39295814,1.37433523
+Presidential,demographics,all,2103,6,0.122482769,equal,date+town_id,late_mfg00_10,-5.01348616,6.24660545,4.31396825,5.75498352
+Presidential,demographics,all,2103,6,0.122482769,equal,date+town_id,ba_10,4.32199773,3.74659935,2.80678553,3.49981728
+Presidential,demographics,all,2103,6,0.122482769,equal,date+town_id,65plus_10,8.69838424,5.35940428,4.4495519,7.47446567
+Presidential,demographics,all,2103,6,0.122482769,equal,date+town_id,income_rank_10,-1.88151436,1.28545926,1.20575549,1.7433422
+Presidential,demographics,all,2103,6,0.122482769,equal,date+town_id,owner_10,6.54163161,5.07912782,3.8558485,2.24511511
+Presidential,demographics,all,2103,6,0.122482769,equal,date+town_id,hisp_10,-3.34430558,5.56318838,4.28583597,5.60325292
+Presidential,demographics,all,2103,6,0.122482769,equal,date+town_id,nh_black_10,-13.4071455,5.8037153,5.16966186,7.18379936
+Presidential,demographics,all,2103,6,0.122482769,equal,date+town_id,nh_asian_10,-17.8399384,4.08619552,5.60015529,7.6354098
+Presidential,competition,all,2103,6,0.488243992,equal,date,ba00_10,9.18167525,3.7040208,4.46198571,5.07322777
+Presidential,competition,all,2103,6,0.488243992,equal,date,log2_density,-2.88089122,2.20911049,1.88329705,0.262507545
+Presidential,competition,all,2103,6,0.488243992,equal,date,mfg00_10,-12.951207,7.95506775,4.5528071,2.84583297
+Presidential,competition,all,2103,6,0.488243992,equal,date,middle_ba00_10,-1.17590064,1.76323963,1.48284102,5.39420123
+Presidential,competition,all,2103,6,0.488243992,equal,date,middle_log2_density,-1.37634936,1.04235058,0.918699641,1.61761063
+Presidential,competition,all,2103,6,0.488243992,equal,date,middle_mfg00_10,-2.8209109,3.95810303,3.66583192,8.24716343
+Presidential,competition,all,2103,6,0.488243992,equal,date,late_ba00_10,11.6178695,2.20508332,1.87523646,9.71598803
+Presidential,competition,all,2103,6,0.488243992,equal,date,late_log2_density,-3.74206563,2.06174636,1.38693194,1.45718675
+Presidential,competition,all,2103,6,0.488243992,equal,date,late_mfg00_10,-11.7660808,8.57577247,4.59508094,5.87912815
+Presidential,competition,all,2103,6,0.488243992,equal,date,ba_10,18.4244306,5.29263144,3.90207507,6.80976238
+Presidential,competition,all,2103,6,0.488243992,equal,date,65plus_10,7.53218197,9.03839752,5.33208586,2.37453941
+Presidential,competition,all,2103,6,0.488243992,equal,date,income_rank_10,-7.72537672,2.69362634,1.61884817,1.94589507
+Presidential,competition,all,2103,6,0.488243992,equal,date,owner_10,-5.12264135,4.41100215,3.29418564,1.59127041
+Presidential,competition,all,2103,6,0.488243992,equal,date,hisp_10,-0.322774753,3.56696098,2.49240032,1.00657014
+Presidential,competition,all,2103,6,0.488243992,equal,date,nh_black_10,4.0226473,6.75961335,4.80648394,2.28679527
+Presidential,competition,all,2103,6,0.488243992,equal,date,nh_asian_10,-1.15408945,5.03558444,5.55056085,3.10241721
+Presidential,competition,all,2103,6,0.122482769,equal,date+town_id,middle_ba00_10,-0.838184465,1.63639659,1.31594518,5.25447636
+Presidential,competition,all,2103,6,0.122482769,equal,date+town_id,middle_log2_density,-0.026781536,1.16828217,0.946389055,0.961228834
+Presidential,competition,all,2103,6,0.122482769,equal,date+town_id,middle_mfg00_10,-2.2189681,3.43017273,3.55539018,8.25436985
+Presidential,competition,all,2103,6,0.122482769,equal,date+town_id,late_ba00_10,13.6408854,2.0421589,1.54410913,9.35530171
+Presidential,competition,all,2103,6,0.122482769,equal,date+town_id,late_log2_density,0.275867644,1.40141107,1.39295814,1.37433523
+Presidential,competition,all,2103,6,0.122482769,equal,date+town_id,late_mfg00_10,-5.01348616,6.24660545,4.31396825,5.75498352
+Presidential,competition,all,2103,6,0.122482769,equal,date+town_id,ba_10,4.32199773,3.74659935,2.80678553,3.49981728
+Presidential,competition,all,2103,6,0.122482769,equal,date+town_id,65plus_10,8.69838424,5.35940428,4.4495519,7.47446567
+Presidential,competition,all,2103,6,0.122482769,equal,date+town_id,income_rank_10,-1.88151436,1.28545926,1.20575549,1.7433422
+Presidential,competition,all,2103,6,0.122482769,equal,date+town_id,owner_10,6.54163161,5.07912782,3.8558485,2.24511511
+Presidential,competition,all,2103,6,0.122482769,equal,date+town_id,hisp_10,-3.34430558,5.56318838,4.28583597,5.60325292
+Presidential,competition,all,2103,6,0.122482769,equal,date+town_id,nh_black_10,-13.4071455,5.8037153,5.16966186,7.18379936
+Presidential,competition,all,2103,6,0.122482769,equal,date+town_id,nh_asian_10,-17.8399384,4.08619552,5.60015529,7.6354098
+Presidential,competition,no Boston,2097,6,0.122731982,equal,date+town_id,middle_ba00_10,-0.822043472,1.63328303,1.31443913,5.26298865
+Presidential,competition,no Boston,2097,6,0.122731982,equal,date+town_id,middle_log2_density,-0.0580410859,1.17681929,0.951715866,0.979827337
+Presidential,competition,no Boston,2097,6,0.122731982,equal,date+town_id,middle_mfg00_10,-2.11527801,3.42871918,3.55844857,8.23235713
+Presidential,competition,no Boston,2097,6,0.122731982,equal,date+town_id,late_ba00_10,13.6252985,2.04583907,1.5431598,9.39036926
+Presidential,competition,no Boston,2097,6,0.122731982,equal,date+town_id,late_log2_density,0.298859867,1.41498758,1.40277009,1.44449362
+Presidential,competition,no Boston,2097,6,0.122731982,equal,date+town_id,late_mfg00_10,-5.02718797,6.25293996,4.31549871,5.63333303
+Presidential,competition,no Boston,2097,6,0.122731982,equal,date+town_id,ba_10,4.31414389,3.74274955,2.80795166,3.52853852
+Presidential,competition,no Boston,2097,6,0.122731982,equal,date+town_id,65plus_10,8.67366731,5.36463976,4.45322236,7.48401352
+Presidential,competition,no Boston,2097,6,0.122731982,equal,date+town_id,income_rank_10,-1.86426638,1.28798754,1.2076565,1.72184131
+Presidential,competition,no Boston,2097,6,0.122731982,equal,date+town_id,owner_10,6.53958384,5.08370891,3.8596009,2.23095627
+Presidential,competition,no Boston,2097,6,0.122731982,equal,date+town_id,hisp_10,-3.47135386,5.63283995,4.28758862,5.6311108
+Presidential,competition,no Boston,2097,6,0.122731982,equal,date+town_id,nh_black_10,-13.8029252,5.66382836,5.18002675,7.46977816
+Presidential,competition,no Boston,2097,6,0.122731982,equal,date+town_id,nh_asian_10,-17.8796121,4.08635836,5.6057421,7.6153601
+Presidential,competition,no campuses,2067,6,0.121380043,equal,date+town_id,middle_ba00_10,-0.963901185,1.73498244,1.35812833,5.28677239
+Presidential,competition,no campuses,2067,6,0.121380043,equal,date+town_id,middle_log2_density,-0.120364959,1.14599956,0.962570665,0.985347168
+Presidential,competition,no campuses,2067,6,0.121380043,equal,date+town_id,middle_mfg00_10,-2.01420272,3.42551835,3.57378883,8.1821048
+Presidential,competition,no campuses,2067,6,0.121380043,equal,date+town_id,late_ba00_10,13.3485986,2.1163674,1.57906502,9.36218691
+Presidential,competition,no campuses,2067,6,0.121380043,equal,date+town_id,late_log2_density,0.191494363,1.36699279,1.4226392,1.38850744
+Presidential,competition,no campuses,2067,6,0.121380043,equal,date+town_id,late_mfg00_10,-4.98242672,6.40896299,4.35093941,5.68942554
+Presidential,competition,no campuses,2067,6,0.121380043,equal,date+town_id,ba_10,4.35075436,3.70966078,2.8374469,3.40612148
+Presidential,competition,no campuses,2067,6,0.121380043,equal,date+town_id,65plus_10,9.12544504,5.34507411,4.50180407,7.68711436
+Presidential,competition,no campuses,2067,6,0.121380043,equal,date+town_id,income_rank_10,-2.03205624,1.3917081,1.21175164,1.57078903
+Presidential,competition,no campuses,2067,6,0.121380043,equal,date+town_id,owner_10,6.38119828,5.13450626,3.86573661,2.37048683
+Presidential,competition,no campuses,2067,6,0.121380043,equal,date+town_id,hisp_10,-3.54298929,5.60943328,4.27295884,5.70662227
+Presidential,competition,no campuses,2067,6,0.121380043,equal,date+town_id,nh_black_10,-13.8408273,5.80740051,5.16306602,7.08827559
+Presidential,competition,no campuses,2067,6,0.121380043,equal,date+town_id,nh_asian_10,-16.5638127,4.46602114,5.62140743,7.50327866
+Presidential,competition,small MOE,2030,6,0.13527245,equal,date+town_id,middle_ba00_10,-0.754314786,1.61825275,1.28597782,4.89662552
+Presidential,competition,small MOE,2030,6,0.13527245,equal,date+town_id,middle_log2_density,-0.225200059,1.10737286,0.86618137,1.34096461
+Presidential,competition,small MOE,2030,6,0.13527245,equal,date+town_id,middle_mfg00_10,-5.10482005,3.68171651,3.35203954,7.13632068
+Presidential,competition,small MOE,2030,6,0.13527245,equal,date+town_id,late_ba00_10,13.5723155,1.91337038,1.46696846,9.02840861
+Presidential,competition,small MOE,2030,6,0.13527245,equal,date+town_id,late_log2_density,-0.60087928,1.40888053,1.1674287,1.22900251
+Presidential,competition,small MOE,2030,6,0.13527245,equal,date+town_id,late_mfg00_10,-8.20621824,6.22167288,3.76859004,5.95863779
+Presidential,competition,small MOE,2030,6,0.13527245,equal,date+town_id,ba_10,4.50847007,3.24870654,2.61732608,3.02689615
+Presidential,competition,small MOE,2030,6,0.13527245,equal,date+town_id,65plus_10,11.7830947,4.68480484,3.64218339,7.24623505
+Presidential,competition,small MOE,2030,6,0.13527245,equal,date+town_id,income_rank_10,-0.230196631,1.22871943,1.19255413,1.94243379
+Presidential,competition,small MOE,2030,6,0.13527245,equal,date+town_id,owner_10,7.81862819,5.54297355,3.67899344,2.05503632
+Presidential,competition,small MOE,2030,6,0.13527245,equal,date+town_id,hisp_10,-3.72853886,6.20769719,4.37145874,5.91505293
+Presidential,competition,small MOE,2030,6,0.13527245,equal,date+town_id,nh_black_10,-8.77326706,7.45799148,5.44202987,6.33174941
+Presidential,competition,small MOE,2030,6,0.13527245,equal,date+town_id,nh_asian_10,-15.7260519,3.1988739,5.15254924,8.9511653
+Presidential,competition,no 2020,1753,5,0.022819292,equal,date+town_id,middle_ba00_10,-1.08039396,1.63095443,1.30950469,5.34177705
+Presidential,competition,no 2020,1753,5,0.022819292,equal,date+town_id,middle_log2_density,0.03616897,1.19592448,0.941656549,0.984963918
+Presidential,competition,no 2020,1753,5,0.022819292,equal,date+town_id,middle_mfg00_10,-2.41333062,3.45882454,3.53747625,8.41471441
+Presidential,competition,no 2020,1753,5,0.022819292,equal,date+town_id,late_ba00_10,1.04067545,2.03273025,1.51969176,1.22235511
+Presidential,competition,no 2020,1753,5,0.022819292,equal,date+town_id,late_log2_density,2.02579803,1.91829381,1.41162589,0.856138421
+Presidential,competition,no 2020,1753,5,0.022819292,equal,date+town_id,late_mfg00_10,3.77664578,8.17440613,4.3167974,2.15040974
+Presidential,competition,no 2020,1753,5,0.022819292,equal,date+town_id,ba_10,2.25998066,2.52195395,2.97343197,1.78883806
+Presidential,competition,no 2020,1753,5,0.022819292,equal,date+town_id,65plus_10,6.9084057,6.16075695,4.74884653,8.14483409
+Presidential,competition,no 2020,1753,5,0.022819292,equal,date+town_id,income_rank_10,-0.987142567,1.36500825,1.31213958,1.61482087
+Presidential,competition,no 2020,1753,5,0.022819292,equal,date+town_id,owner_10,5.4263092,5.02165785,4.38792847,3.46967379
+Presidential,competition,no 2020,1753,5,0.022819292,equal,date+town_id,hisp_10,-9.10341158,4.59977948,4.52635036,7.6962868
+Presidential,competition,no 2020,1753,5,0.022819292,equal,date+town_id,nh_black_10,-13.1260884,7.00550599,5.77133725,7.87489538
+Presidential,competition,no 2020,1753,5,0.022819292,equal,date+town_id,nh_asian_10,-13.8939175,5.39928842,6.02661094,9.43384504
+All,baseline,all,5967,17,0.427719846,registered,date,ba00_10,12.2751417,3.54735894,2.54839923,3.66404159
+All,baseline,all,5967,17,0.427719846,registered,date,log2_density,7.04401833,2.55002159,1.74379787,1.03728601
+All,baseline,all,5967,17,0.427719846,registered,date,mfg00_10,-18.7644402,6.83499369,5.67473732,6.19435435
+All,baseline,all,5967,17,0.427719846,registered,date,middle_ba00_10,-3.45262591,2.11769778,1.929809,4.98738439
+All,baseline,all,5967,17,0.427719846,registered,date,middle_log2_density,-0.719976487,1.69229751,1.42620024,1.66186652
+All,baseline,all,5967,17,0.427719846,registered,date,middle_mfg00_10,-3.31586401,6.50664718,4.62521105,7.02176877
+All,baseline,all,5967,17,0.427719846,registered,date,late_ba00_10,11.7316719,1.85644961,1.87724341,5.52555444
+All,baseline,all,5967,17,0.427719846,registered,date,late_log2_density,-5.01396747,1.81851706,1.20358437,1.64707554
+All,baseline,all,5967,17,0.427719846,registered,date,late_mfg00_10,-8.42610391,6.1980897,4.41283185,6.86578913
+All,baseline,all,5967,17,0.135240095,registered,date+town_id,middle_ba00_10,-3.63659316,2.10967824,1.9039169,4.94355431
+All,baseline,all,5967,17,0.135240095,registered,date+town_id,middle_log2_density,-0.968575129,1.70041494,1.42496781,1.63558333
+All,baseline,all,5967,17,0.135240095,registered,date+town_id,middle_mfg00_10,-3.52032969,6.50504439,4.62320648,7.00364546
+All,baseline,all,5967,17,0.135240095,registered,date+town_id,late_ba00_10,11.5335059,1.86022708,1.83535769,5.47340698
+All,baseline,all,5967,17,0.135240095,registered,date+town_id,late_log2_density,-5.45124477,1.84171931,1.17995564,1.61685162
+All,baseline,all,5967,17,0.135240095,registered,date+town_id,late_mfg00_10,-8.89200011,6.1369907,4.37164447,6.87159417
+All,demographics,all,5958,17,0.492769432,registered,date,ba00_10,2.11667173,5.73545193,5.93020584,5.25685534
+All,demographics,all,5958,17,0.492769432,registered,date,log2_density,2.15265212,2.62516567,1.83883461,1.31860469
+All,demographics,all,5958,17,0.492769432,registered,date,mfg00_10,-13.2232037,6.46175066,5.19925566,6.20629394
+All,demographics,all,5958,17,0.492769432,registered,date,middle_ba00_10,-4.31936629,2.46800604,2.0959257,4.98125724
+All,demographics,all,5958,17,0.492769432,registered,date,middle_log2_density,0.776080686,1.93618513,1.3512753,1.62399641
+All,demographics,all,5958,17,0.492769432,registered,date,middle_mfg00_10,-1.23696791,6.58283377,4.57850251,7.09989057
+All,demographics,all,5958,17,0.492769432,registered,date,late_ba00_10,11.0131564,2.18967072,2.11846644,5.51276967
+All,demographics,all,5958,17,0.492769432,registered,date,late_log2_density,-0.691501043,2.67074437,1.27983533,1.47524471
+All,demographics,all,5958,17,0.492769432,registered,date,late_mfg00_10,-1.34662587,7.61917415,4.45957372,7.03976078
+All,demographics,all,5958,17,0.492769432,registered,date,ba_10,16.8183979,5.63775488,5.31989046,4.69299363
+All,demographics,all,5958,17,0.492769432,registered,date,65plus_10,25.2547429,8.10932468,5.37064613,3.07119914
+All,demographics,all,5958,17,0.492769432,registered,date,income_rank_10,-2.4497886,2.62439136,1.67209719,1.29776827
+All,demographics,all,5958,17,0.492769432,registered,date,owner_10,-7.55899337,3.20481207,2.4059884,1.03185601
+All,demographics,all,5958,17,0.492769432,registered,date,hisp_10,-1.71699588,2.01793277,1.93047728,1.31120696
+All,demographics,all,5958,17,0.492769432,registered,date,nh_black_10,-4.61101647,6.72501214,4.51513745,0.852758079
+All,demographics,all,5958,17,0.492769432,registered,date,nh_asian_10,-3.34104225,2.72726658,4.26977106,2.33372998
+All,demographics,all,5958,17,0.145158961,registered,date+town_id,middle_ba00_10,-3.32508026,1.87619743,1.76495929,4.91753453
+All,demographics,all,5958,17,0.145158961,registered,date+town_id,middle_log2_density,-0.248649401,1.6947196,1.12386183,1.59049232
+All,demographics,all,5958,17,0.145158961,registered,date+town_id,middle_mfg00_10,-2.01498716,6.09599894,4.50880693,6.98752187
+All,demographics,all,5958,17,0.145158961,registered,date+town_id,late_ba00_10,13.0247551,1.63227513,1.72429793,5.88817253
+All,demographics,all,5958,17,0.145158961,registered,date+town_id,late_log2_density,-3.11888799,2.06294158,1.31335354,1.53529945
+All,demographics,all,5958,17,0.145158961,registered,date+town_id,late_mfg00_10,-3.14039952,6.44668556,4.52500267,7.00161863
+All,demographics,all,5958,17,0.145158961,registered,date+town_id,ba_10,6.84190656,4.3476667,2.86761614,3.94807687
+All,demographics,all,5958,17,0.145158961,registered,date+town_id,65plus_10,16.0584244,5.39464622,4.54446149,3.71419299
+All,demographics,all,5958,17,0.145158961,registered,date+town_id,income_rank_10,1.33603283,1.54911018,1.24468555,1.32605685
+All,demographics,all,5958,17,0.145158961,registered,date+town_id,owner_10,4.64187109,2.36272895,3.13730831,4.23043254
+All,demographics,all,5958,17,0.145158961,registered,date+town_id,hisp_10,2.8857229,2.41896615,4.97566322,3.58956422
+All,demographics,all,5958,17,0.145158961,registered,date+town_id,nh_black_10,0.585461755,6.32542321,5.27341131,5.18412529
+All,demographics,all,5958,17,0.145158961,registered,date+town_id,nh_asian_10,-10.6910878,4.82048663,5.23839272,8.70493014
+All,competition,all,5958,17,0.503551239,registered,date,ba00_10,1.95045283,5.58413507,5.93432535,5.26762057
+All,competition,all,5958,17,0.503551239,registered,date,log2_density,1.85531042,2.6207011,1.85976959,1.23412134
+All,competition,all,5958,17,0.503551239,registered,date,mfg00_10,-11.898158,6.12019691,5.30744479,5.13363591
+All,competition,all,5958,17,0.503551239,registered,date,middle_ba00_10,-4.09913076,2.51353153,2.0436893,4.85959782
+All,competition,all,5958,17,0.503551239,registered,date,middle_log2_density,1.01687607,1.86684301,1.37651179,1.49233317
+All,competition,all,5958,17,0.503551239,registered,date,middle_mfg00_10,-1.24882029,6.25185135,4.60178008,6.16271859
+All,competition,all,5958,17,0.503551239,registered,date,late_ba00_10,10.7740689,2.14434978,2.11492313,5.47514213
+All,competition,all,5958,17,0.503551239,registered,date,late_log2_density,-0.428187111,2.54393002,1.29081267,1.41393
+All,competition,all,5958,17,0.503551239,registered,date,late_mfg00_10,-2.4843223,7.58408749,4.54837325,6.08353752
+All,competition,all,5958,17,0.503551239,registered,date,ba_10,17.1840439,5.45166403,5.33089897,4.86717288
+All,competition,all,5958,17,0.503551239,registered,date,65plus_10,24.7447779,7.89608071,5.35602508,3.35920139
+All,competition,all,5958,17,0.503551239,registered,date,income_rank_10,-2.43714785,2.65259685,1.68306697,1.29137042
+All,competition,all,5958,17,0.503551239,registered,date,owner_10,-7.76704546,3.26328995,2.41268145,1.02448818
+All,competition,all,5958,17,0.503551239,registered,date,hisp_10,-1.81787919,2.12246732,2.02346939,1.27890086
+All,competition,all,5958,17,0.503551239,registered,date,nh_black_10,-4.82387349,6.8253346,4.55516018,1.02301247
+All,competition,all,5958,17,0.503551239,registered,date,nh_asian_10,-2.97949213,2.84012723,4.3823377,2.2879087
+All,competition,all,5958,17,0.503551239,registered,date,d_house,20.1805931,4.39243437,3.07462071,6.09805125
+All,competition,all,5958,17,0.503551239,registered,date,r_house,-9.10455129,5.74672114,3.71991568,5.22348234
+All,competition,all,5958,17,0.179050409,registered,date+town_id,middle_ba00_10,-2.97548393,1.93264533,1.68404912,4.73090162
+All,competition,all,5958,17,0.179050409,registered,date+town_id,middle_log2_density,0.286238371,1.69661639,1.20103379,1.39441551
+All,competition,all,5958,17,0.179050409,registered,date+town_id,middle_mfg00_10,-1.43577187,5.75725171,4.61962758,5.79313275
+All,competition,all,5958,17,0.179050409,registered,date+town_id,late_ba00_10,12.9849018,1.56450011,1.58856943,5.79121516
+All,competition,all,5958,17,0.179050409,registered,date+town_id,late_log2_density,-2.48923045,1.90628081,1.23599208,1.4037867
+All,competition,all,5958,17,0.179050409,registered,date+town_id,late_mfg00_10,-3.25038505,6.66187783,4.62408689,5.827356
+All,competition,all,5958,17,0.179050409,registered,date+town_id,ba_10,6.35755598,4.38473454,2.87141935,3.74777052
+All,competition,all,5958,17,0.179050409,registered,date+town_id,65plus_10,16.6477205,5.20509384,4.37788164,3.88310103
+All,competition,all,5958,17,0.179050409,registered,date+town_id,income_rank_10,1.64380827,1.56542839,1.22803688,1.27422904
+All,competition,all,5958,17,0.179050409,registered,date+town_id,owner_10,5.05994604,2.4318915,3.06372666,4.25131426
+All,competition,all,5958,17,0.179050409,registered,date+town_id,hisp_10,2.1886354,2.5090387,4.66339853,3.6686044
+All,competition,all,5958,17,0.179050409,registered,date+town_id,nh_black_10,1.28037748,5.75107575,4.64021888,4.27519947
+All,competition,all,5958,17,0.179050409,registered,date+town_id,nh_asian_10,-11.0530585,4.50225825,4.91286796,8.6029267
+All,competition,all,5958,17,0.179050409,registered,date+town_id,d_house,24.8296577,3.3054042,2.30283062,5.82907615
+All,competition,all,5958,17,0.179050409,registered,date+town_id,r_house,-0.842448029,6.01311717,3.51358795,5.25177863
+All,competition,no Boston,5941,17,0.179644167,registered,date+town_id,middle_ba00_10,-2.8081716,1.93972284,1.74353525,4.84976363
+All,competition,no Boston,5941,17,0.179644167,registered,date+town_id,middle_log2_density,-0.484122487,1.71608842,1.25217593,1.48597398
+All,competition,no Boston,5941,17,0.179644167,registered,date+town_id,middle_mfg00_10,1.6699413,5.36554465,4.11835905,6.63669278
+All,competition,no Boston,5941,17,0.179644167,registered,date+town_id,late_ba00_10,12.7299031,1.63882161,1.56551059,5.79110099
+All,competition,no Boston,5941,17,0.179644167,registered,date+town_id,late_log2_density,-2.12660743,2.11613068,1.46526334,1.62787756
+All,competition,no Boston,5941,17,0.179644167,registered,date+town_id,late_mfg00_10,-1.79627037,6.1015265,4.33596133,6.36236839
+All,competition,no Boston,5941,17,0.179644167,registered,date+town_id,ba_10,5.93607189,3.98368717,2.78561297,3.78179575
+All,competition,no Boston,5941,17,0.179644167,registered,date+town_id,65plus_10,16.8118965,5.46531319,4.43411728,3.60471501
+All,competition,no Boston,5941,17,0.179644167,registered,date+town_id,income_rank_10,2.19817371,1.34704037,1.08683289,1.20284671
+All,competition,no Boston,5941,17,0.179644167,registered,date+town_id,owner_10,4.83074384,2.77330191,3.0576395,4.18317226
+All,competition,no Boston,5941,17,0.179644167,registered,date+town_id,hisp_10,-0.941165375,3.8526634,4.27559048,3.32869986
+All,competition,no Boston,5941,17,0.179644167,registered,date+town_id,nh_black_10,-3.35025415,4.30215872,2.82467537,3.52006543
+All,competition,no Boston,5941,17,0.179644167,registered,date+town_id,nh_asian_10,-12.6492991,4.25105728,4.92275534,8.33059002
+All,competition,no Boston,5941,17,0.179644167,registered,date+town_id,d_house,23.132742,3.06027813,1.99485749,5.76301618
+All,competition,no Boston,5941,17,0.179644167,registered,date+town_id,r_house,0.713667135,5.97914566,3.37854137,5.47619661
+All,competition,no campuses,5856,17,0.182747765,registered,date+town_id,middle_ba00_10,-3.65764657,2.28949165,1.82652439,4.6389408
+All,competition,no campuses,5856,17,0.182747765,registered,date+town_id,middle_log2_density,0.0458959412,1.7661659,1.29590008,1.3982604
+All,competition,no campuses,5856,17,0.182747765,registered,date+town_id,middle_mfg00_10,-1.34670474,5.84147396,4.74289919,5.86070695
+All,competition,no campuses,5856,17,0.182747765,registered,date+town_id,late_ba00_10,12.6993004,1.64482428,1.73303144,5.59885345
+All,competition,no campuses,5856,17,0.182747765,registered,date+town_id,late_log2_density,-2.48050612,1.89103515,1.28843054,1.4018307
+All,competition,no campuses,5856,17,0.182747765,registered,date+town_id,late_mfg00_10,-3.4602696,6.67635961,4.74296784,5.93924079
+All,competition,no campuses,5856,17,0.182747765,registered,date+town_id,ba_10,6.68341743,4.35988358,2.85851353,3.66698726
+All,competition,no campuses,5856,17,0.182747765,registered,date+town_id,65plus_10,16.7775758,5.2599812,4.45354192,3.69257366
+All,competition,no campuses,5856,17,0.182747765,registered,date+town_id,income_rank_10,1.0891621,1.54814813,1.30787755,1.22830656
+All,competition,no campuses,5856,17,0.182747765,registered,date+town_id,owner_10,4.87232944,2.48155351,3.10318523,4.19979488
+All,competition,no campuses,5856,17,0.182747765,registered,date+town_id,hisp_10,2.51562578,2.60181713,4.69030534,3.32347199
+All,competition,no campuses,5856,17,0.182747765,registered,date+town_id,nh_black_10,1.28538605,5.7163339,4.58127505,4.2606132
+All,competition,no campuses,5856,17,0.182747765,registered,date+town_id,nh_asian_10,-10.9451945,4.51052876,4.99518566,8.06522654
+All,competition,no campuses,5856,17,0.182747765,registered,date+town_id,d_house,24.5741457,3.43765222,2.35174142,5.60423636
+All,competition,no campuses,5856,17,0.182747765,registered,date+town_id,r_house,-2.67801551,5.68794402,3.27248109,5.12926969
+All,competition,small MOE,5693,17,0.18286003,registered,date+town_id,middle_ba00_10,-2.94487222,1.92254693,1.67787793,4.73204275
+All,competition,small MOE,5693,17,0.18286003,registered,date+town_id,middle_log2_density,0.41516536,1.69072827,1.20562634,1.39030423
+All,competition,small MOE,5693,17,0.18286003,registered,date+town_id,middle_mfg00_10,-1.43888074,5.76731031,4.63086339,5.83230936
+All,competition,small MOE,5693,17,0.18286003,registered,date+town_id,late_ba00_10,13.0362136,1.53924235,1.59348445,5.7903618
+All,competition,small MOE,5693,17,0.18286003,registered,date+town_id,late_log2_density,-2.66630664,1.95701595,1.25906846,1.41639225
+All,competition,small MOE,5693,17,0.18286003,registered,date+town_id,late_mfg00_10,-3.33951632,6.68523621,4.65699446,5.86726987
+All,competition,small MOE,5693,17,0.18286003,registered,date+town_id,ba_10,6.68341373,4.5002297,2.9108191,3.8943924
+All,competition,small MOE,5693,17,0.18286003,registered,date+town_id,65plus_10,19.2150613,5.11308465,4.49933664,4.13075442
+All,competition,small MOE,5693,17,0.18286003,registered,date+town_id,income_rank_10,2.3662298,1.53022565,1.28889775,1.14834114
+All,competition,small MOE,5693,17,0.18286003,registered,date+town_id,owner_10,5.27687448,2.56658726,3.1216978,4.3113454
+All,competition,small MOE,5693,17,0.18286003,registered,date+town_id,hisp_10,3.18995923,2.39356885,4.78633211,3.70523113
+All,competition,small MOE,5693,17,0.18286003,registered,date+town_id,nh_black_10,2.7581958,6.11598118,4.86733874,4.52621691
+All,competition,small MOE,5693,17,0.18286003,registered,date+town_id,nh_asian_10,-10.6655835,4.60624851,4.95277179,8.62126469
+All,competition,small MOE,5693,17,0.18286003,registered,date+town_id,d_house,25.0857912,3.30682725,2.31171404,5.8590027
+All,competition,small MOE,5693,17,0.18286003,registered,date+town_id,r_house,-0.625115575,5.92216075,3.54021349,5.16576598
+All,competition,no 2020,5258,15,0.124675433,registered,date+town_id,middle_ba00_10,-3.47306425,2.1459397,1.67490605,4.74421058
+All,competition,no 2020,5258,15,0.124675433,registered,date+town_id,middle_log2_density,0.589183349,1.69865106,1.2479307,1.35767352
+All,competition,no 2020,5258,15,0.124675433,registered,date+town_id,middle_mfg00_10,-1.47249855,5.77373933,4.5435247,5.6693046
+All,competition,no 2020,5258,15,0.124675433,registered,date+town_id,late_ba00_10,5.8084243,2.09897839,1.57505479,4.28147798
+All,competition,no 2020,5258,15,0.124675433,registered,date+town_id,late_log2_density,-4.11299397,1.57635217,1.13873648,1.38260673
+All,competition,no 2020,5258,15,0.124675433,registered,date+town_id,late_mfg00_10,0.600492612,6.46402743,4.26334858,5.1785116
+All,competition,no 2020,5258,15,0.124675433,registered,date+town_id,ba_10,3.06542932,2.89334599,2.85459113,3.89558896
+All,competition,no 2020,5258,15,0.124675433,registered,date+town_id,65plus_10,14.151997,4.1530412,4.44771003,4.33651946
+All,competition,no 2020,5258,15,0.124675433,registered,date+town_id,income_rank_10,1.23872734,1.7876368,1.13414956,1.16114205
+All,competition,no 2020,5258,15,0.124675433,registered,date+town_id,owner_10,2.93989749,3.05870274,3.0230399,4.84111946
+All,competition,no 2020,5258,15,0.124675433,registered,date+town_id,hisp_10,-2.5663549,3.70028453,4.42261739,3.46630336
+All,competition,no 2020,5258,15,0.124675433,registered,date+town_id,nh_black_10,-2.86509529,4.45900934,3.17117731,4.15292138
+All,competition,no 2020,5258,15,0.124675433,registered,date+town_id,nh_asian_10,-5.76550889,4.01913704,5.12744466,9.41351209
+All,competition,no 2020,5258,15,0.124675433,registered,date+town_id,d_house,28.4483718,4.71894241,2.63084882,6.06461309
+All,competition,no 2020,5258,15,0.124675433,registered,date+town_id,r_house,1.3226335,6.33592984,3.50477504,6.31916229
+All,baseline,all,5967,17,0.322553339,equal,date,ba00_10,11.7719452,2.95860752,1.81584346,2.03425236
+All,baseline,all,5967,17,0.322553339,equal,date,log2_density,-0.022612977,3.47126028,1.33443477,1.55949825
+All,baseline,all,5967,17,0.322553339,equal,date,mfg00_10,-31.4388932,7.78137219,4.86139297,3.9701707
+All,baseline,all,5967,17,0.322553339,equal,date,middle_ba00_10,-4.62784635,1.68390912,1.19736965,3.87071658
+All,baseline,all,5967,17,0.322553339,equal,date,middle_log2_density,-5.53650684,1.13583915,0.84245768,2.14300321
+All,baseline,all,5967,17,0.322553339,equal,date,middle_mfg00_10,-4.70713064,5.61790073,3.36208859,5.7536333
+All,baseline,all,5967,17,0.322553339,equal,date,late_ba00_10,9.50249421,2.02922086,1.43996887,4.59817403
+All,baseline,all,5967,17,0.322553339,equal,date,late_log2_density,-5.77729522,1.32134941,0.981957852,1.66031767
+All,baseline,all,5967,17,0.322553339,equal,date,late_mfg00_10,-7.80771323,6.55344114,3.92347328,5.05112791
+All,baseline,all,5967,17,0.0866105963,equal,date+town_id,middle_ba00_10,-4.62784635,1.68390912,1.19736965,3.87071658
+All,baseline,all,5967,17,0.0866105963,equal,date+town_id,middle_log2_density,-5.53650684,1.13583915,0.84245768,2.14300321
+All,baseline,all,5967,17,0.0866105963,equal,date+town_id,middle_mfg00_10,-4.70713064,5.61790073,3.36208859,5.7536333
+All,baseline,all,5967,17,0.0866105963,equal,date+town_id,late_ba00_10,9.50249421,2.02922086,1.43996887,4.59817403
+All,baseline,all,5967,17,0.0866105963,equal,date+town_id,late_log2_density,-5.77729522,1.32134941,0.981957852,1.66031767
+All,baseline,all,5967,17,0.0866105963,equal,date+town_id,late_mfg00_10,-7.80771323,6.55344114,3.92347328,5.05112791
+All,demographics,all,5958,17,0.442970442,equal,date,ba00_10,11.0271908,4.09940944,4.24852718,4.07584808
+All,demographics,all,5958,17,0.442970442,equal,date,log2_density,-1.32134581,2.77627455,2.15996456,1.58181603
+All,demographics,all,5958,17,0.442970442,equal,date,mfg00_10,-15.8819567,7.80228602,4.93633514,4.02103605
+All,demographics,all,5958,17,0.442970442,equal,date,middle_ba00_10,-4.8595268,1.93803635,1.34391972,3.89216413
+All,demographics,all,5958,17,0.442970442,equal,date,middle_log2_density,-5.52328426,1.07135497,0.986740842,2.14671821
+All,demographics,all,5958,17,0.442970442,equal,date,middle_mfg00_10,-3.6319632,5.68238624,3.7150629,5.8140746
+All,demographics,all,5958,17,0.442970442,equal,date,late_ba00_10,8.76891666,2.09822976,1.61587082,4.63530058
+All,demographics,all,5958,17,0.442970442,equal,date,late_log2_density,-5.03581584,2.06143142,1.38434253,1.5788465
+All,demographics,all,5958,17,0.442970442,equal,date,late_mfg00_10,-10.56707,8.95014051,4.77966901,5.03854136
+All,demographics,all,5958,17,0.442970442,equal,date,ba_10,14.338236,4.56704157,3.65460293,3.7788879
+All,demographics,all,5958,17,0.442970442,equal,date,65plus_10,15.8730316,8.54605299,5.12381859,2.5798842
+All,demographics,all,5958,17,0.442970442,equal,date,income_rank_10,-7.55446817,2.31571372,1.57962479,1.27282438
+All,demographics,all,5958,17,0.442970442,equal,date,owner_10,-4.89739028,4.59584693,3.37833449,1.35372238
+All,demographics,all,5958,17,0.442970442,equal,date,hisp_10,2.32327457,3.06470948,2.34289614,1.18028004
+All,demographics,all,5958,17,0.442970442,equal,date,nh_black_10,6.47937105,5.88180419,4.37648991,1.44252692
+All,demographics,all,5958,17,0.442970442,equal,date,nh_asian_10,-0.650485624,4.1279747,4.71806557,2.43138686
+All,demographics,all,5958,17,0.0944759289,equal,date+town_id,middle_ba00_10,-4.45760491,1.69116994,1.15953962,3.91268661
+All,demographics,all,5958,17,0.0944759289,equal,date+town_id,middle_log2_density,-4.30646287,1.18773379,0.883881297,2.09035565
+All,demographics,all,5958,17,0.0944759289,equal,date+town_id,middle_mfg00_10,-3.641852,5.41801181,3.39476627,5.69228893
+All,demographics,all,5958,17,0.0944759289,equal,date+town_id,late_ba00_10,10.4015381,1.96792723,1.36953784,4.69762955
+All,demographics,all,5958,17,0.0944759289,equal,date+town_id,late_log2_density,-2.76183081,1.44769671,1.20694963,1.96726154
+All,demographics,all,5958,17,0.0944759289,equal,date+town_id,late_mfg00_10,-4.54320347,6.5493397,3.99357734,4.91465393
+All,demographics,all,5958,17,0.0944759289,equal,date+town_id,ba_10,0.485598047,2.04864177,2.1182748,1.87327098
+All,demographics,all,5958,17,0.0944759289,equal,date+town_id,65plus_10,7.77225856,4.60491816,3.11079831,3.4729267
+All,demographics,all,5958,17,0.0944759289,equal,date+town_id,income_rank_10,0.044454022,0.738094605,0.839830668,1.10632724
+All,demographics,all,5958,17,0.0944759289,equal,date+town_id,owner_10,3.12768421,1.80848731,2.16380866,2.56007335
+All,demographics,all,5958,17,0.0944759289,equal,date+town_id,hisp_10,-5.87019298,3.86353591,3.62792495,3.96555531
+All,demographics,all,5958,17,0.0944759289,equal,date+town_id,nh_black_10,-9.12186545,4.76608286,4.50600971,3.64373545
+All,demographics,all,5958,17,0.0944759289,equal,date+town_id,nh_asian_10,-13.4177819,3.94361142,4.30583467,8.20834778
+All,competition,all,5958,17,0.453422812,equal,date,ba00_10,11.0260235,4.06653258,4.20984518,3.94940005
+All,competition,all,5958,17,0.453422812,equal,date,log2_density,-1.4554328,2.72592854,2.14610713,1.47060196
+All,competition,all,5958,17,0.453422812,equal,date,mfg00_10,-15.3353518,7.61953858,4.89245776,3.45452854
+All,competition,all,5958,17,0.453422812,equal,date,middle_ba00_10,-4.62335459,1.87999354,1.30922244,3.82009232
+All,competition,all,5958,17,0.453422812,equal,date,middle_log2_density,-4.87680565,0.982465879,0.97344244,1.96661647
+All,competition,all,5958,17,0.453422812,equal,date,middle_mfg00_10,-3.95691498,5.51433978,3.63691222,5.59844373
+All,competition,all,5958,17,0.453422812,equal,date,late_ba00_10,8.68142578,2.09691158,1.62561132,4.74361699
+All,competition,all,5958,17,0.453422812,equal,date,late_log2_density,-4.73661142,1.98539336,1.37139034,1.47737514
+All,competition,all,5958,17,0.453422812,equal,date,late_mfg00_10,-11.5459289,8.89719891,4.8237468,4.72160781
+All,competition,all,5958,17,0.453422812,equal,date,ba_10,14.345739,4.65107198,3.63312658,3.74703462
+All,competition,all,5958,17,0.453422812,equal,date,65plus_10,15.4025073,8.12696573,5.01060225,2.71171555
+All,competition,all,5958,17,0.453422812,equal,date,income_rank_10,-7.48471081,2.33980643,1.56846854,1.23998327
+All,competition,all,5958,17,0.453422812,equal,date,owner_10,-4.91305619,4.40459656,3.33899897,1.36075219
+All,competition,all,5958,17,0.453422812,equal,date,hisp_10,2.07777997,3.07957782,2.41856356,1.14044617
+All,competition,all,5958,17,0.453422812,equal,date,nh_black_10,6.37429936,5.83005791,4.35689077,1.43414229
+All,competition,all,5958,17,0.453422812,equal,date,nh_asian_10,-0.719945191,4.0165525,4.67377566,2.45176478
+All,competition,all,5958,17,0.453422812,equal,date,d_house,17.436638,6.407744,2.81581461,6.68518414
+All,competition,all,5958,17,0.453422812,equal,date,r_house,-17.8562509,7.60407885,3.15953954,8.86387843
+All,competition,all,5958,17,0.121681756,equal,date+town_id,middle_ba00_10,-4.09004998,1.67423732,1.13099794,3.78333383
+All,competition,all,5958,17,0.121681756,equal,date+town_id,middle_log2_density,-3.82604876,1.00126845,0.862365992,1.86573001
+All,competition,all,5958,17,0.121681756,equal,date+town_id,middle_mfg00_10,-2.65115279,5.11872367,3.33098717,5.13273449
+All,competition,all,5958,17,0.121681756,equal,date+town_id,late_ba00_10,10.5896487,1.94372628,1.35155003,4.71643468
+All,competition,all,5958,17,0.121681756,equal,date+town_id,late_log2_density,-2.48957464,1.27413546,1.19507692,1.76832406
+All,competition,all,5958,17,0.121681756,equal,date+town_id,late_mfg00_10,-4.38334419,6.53975203,4.01393984,4.49036536
+All,competition,all,5958,17,0.121681756,equal,date+town_id,ba_10,0.380472263,2.10549272,2.11320339,1.76742023
+All,competition,all,5958,17,0.121681756,equal,date+town_id,65plus_10,7.75638707,4.50902719,3.02604032,3.49622432
+All,competition,all,5958,17,0.121681756,equal,date+town_id,income_rank_10,-0.031525072,0.760598395,0.840555686,1.05762376
+All,competition,all,5958,17,0.121681756,equal,date+town_id,owner_10,3.39989278,2.01348329,2.17595214,2.35584281
+All,competition,all,5958,17,0.121681756,equal,date+town_id,hisp_10,-5.55548292,3.84593787,3.68443443,3.60311165
+All,competition,all,5958,17,0.121681756,equal,date+town_id,nh_black_10,-8.16832629,4.60680677,4.40783183,3.23583358
+All,competition,all,5958,17,0.121681756,equal,date+town_id,nh_asian_10,-13.4013401,3.47310085,4.2972095,7.85347985
+All,competition,all,5958,17,0.121681756,equal,date+town_id,d_house,23.2018976,4.62760548,1.89693455,5.89172118
+All,competition,all,5958,17,0.121681756,equal,date+town_id,r_house,-5.44176898,7.74697532,2.53323622,8.62369246
+All,competition,no Boston,5941,17,0.121824666,equal,date+town_id,middle_ba00_10,-4.0568359,1.67465301,1.13122598,3.79107359
+All,competition,no Boston,5941,17,0.121824666,equal,date+town_id,middle_log2_density,-3.88879449,1.00802864,0.867258203,1.88194769
+All,competition,no Boston,5941,17,0.121824666,equal,date+town_id,middle_mfg00_10,-2.45221089,5.13971905,3.33137017,5.15721554
+All,competition,no Boston,5941,17,0.121824666,equal,date+town_id,late_ba00_10,10.5850548,1.94796216,1.35191441,4.72487509
+All,competition,no Boston,5941,17,0.121824666,equal,date+town_id,late_log2_density,-2.47814165,1.28143071,1.20409654,1.78786446
+All,competition,no Boston,5941,17,0.121824666,equal,date+town_id,late_mfg00_10,-4.35030619,6.55802397,4.01728273,4.48340485
+All,competition,no Boston,5941,17,0.121824666,equal,date+town_id,ba_10,0.364079019,2.10182973,2.11274282,1.77663921
+All,competition,no Boston,5941,17,0.121824666,equal,date+town_id,65plus_10,7.75897422,4.51539882,3.02711035,3.49574514
+All,competition,no Boston,5941,17,0.121824666,equal,date+town_id,income_rank_10,-0.0159289717,0.762478889,0.841206847,1.05232513
+All,competition,no Boston,5941,17,0.121824666,equal,date+town_id,owner_10,3.39243082,2.01263882,2.17552143,2.35332115
+All,competition,no Boston,5941,17,0.121824666,equal,date+town_id,hisp_10,-5.6756808,3.91436688,3.68674879,3.62098304
+All,competition,no Boston,5941,17,0.121824666,equal,date+town_id,nh_black_10,-8.4576074,4.55096965,4.42334331,3.32586756
+All,competition,no Boston,5941,17,0.121824666,equal,date+town_id,nh_asian_10,-13.4475242,3.4662273,4.30296524,7.84463799
+All,competition,no Boston,5941,17,0.121824666,equal,date+town_id,d_house,23.1509711,4.63598344,1.90009696,5.9054241
+All,competition,no Boston,5941,17,0.121824666,equal,date+town_id,r_house,-5.34707331,7.74688214,2.53274005,8.63450237
+All,competition,no campuses,5856,17,0.122296495,equal,date+town_id,middle_ba00_10,-4.43699183,1.72255295,1.15419946,3.73159
+All,competition,no campuses,5856,17,0.122296495,equal,date+town_id,middle_log2_density,-4.00168409,1.04304969,0.875664737,1.9345564
+All,competition,no campuses,5856,17,0.122296495,equal,date+town_id,middle_mfg00_10,-2.29957396,5.09179913,3.3558327,5.15148143
+All,competition,no campuses,5856,17,0.122296495,equal,date+town_id,late_ba00_10,10.4064849,1.91132191,1.36974797,4.62796675
+All,competition,no campuses,5856,17,0.122296495,equal,date+town_id,late_log2_density,-2.59944905,1.30952622,1.2206667,1.81113356
+All,competition,no campuses,5856,17,0.122296495,equal,date+town_id,late_mfg00_10,-4.15594216,6.64043431,4.04712227,4.57004167
+All,competition,no campuses,5856,17,0.122296495,equal,date+town_id,ba_10,0.448259165,2.0900523,2.12924986,1.74288742
+All,competition,no campuses,5856,17,0.122296495,equal,date+town_id,65plus_10,7.94688816,4.66835133,3.06795955,3.65515643
+All,competition,no campuses,5856,17,0.122296495,equal,date+town_id,income_rank_10,-0.0874958368,0.731298325,0.848769599,1.06665271
+All,competition,no campuses,5856,17,0.122296495,equal,date+town_id,owner_10,3.25597821,2.020438,2.18639144,2.34651906
+All,competition,no campuses,5856,17,0.122296495,equal,date+town_id,hisp_10,-5.58118922,3.91012021,3.68617253,3.59774049
+All,competition,no campuses,5856,17,0.122296495,equal,date+town_id,nh_black_10,-8.45290331,4.57121565,4.4110827,3.2886528
+All,competition,no campuses,5856,17,0.122296495,equal,date+town_id,nh_asian_10,-13.1243995,3.15791562,4.32086417,7.64496388
+All,competition,no campuses,5856,17,0.122296495,equal,date+town_id,d_house,22.9538225,4.50309685,1.89956887,5.90101831
+All,competition,no campuses,5856,17,0.122296495,equal,date+town_id,r_house,-5.65048571,7.69420753,2.55210754,8.50516157
+All,competition,small MOE,5693,17,0.130271223,equal,date+town_id,middle_ba00_10,-4.06092668,1.56775614,1.08818741,3.90224869
+All,competition,small MOE,5693,17,0.130271223,equal,date+town_id,middle_log2_density,-3.48204832,0.937136524,0.796921592,1.82220737
+All,competition,small MOE,5693,17,0.130271223,equal,date+town_id,middle_mfg00_10,-4.09639729,5.17753065,3.27505867,5.11011801
+All,competition,small MOE,5693,17,0.130271223,equal,date+town_id,late_ba00_10,10.4290988,1.82640922,1.25594643,4.73574643
+All,competition,small MOE,5693,17,0.130271223,equal,date+town_id,late_log2_density,-3.25021987,1.3912757,1.03041353,1.68929592
+All,competition,small MOE,5693,17,0.130271223,equal,date+town_id,late_mfg00_10,-6.69997099,6.82415322,3.63444151,4.95080442
+All,competition,small MOE,5693,17,0.130271223,equal,date+town_id,ba_10,0.908327658,2.15261799,2.11943909,1.7940577
+All,competition,small MOE,5693,17,0.130271223,equal,date+town_id,65plus_10,10.2577489,5.50016287,3.13560319,4.13972808
+All,competition,small MOE,5693,17,0.130271223,equal,date+town_id,income_rank_10,0.949577645,0.81539098,0.926026135,0.840381287
+All,competition,small MOE,5693,17,0.130271223,equal,date+town_id,owner_10,2.17279918,2.90247684,2.22727627,2.27236944
+All,competition,small MOE,5693,17,0.130271223,equal,date+town_id,hisp_10,-5.32715965,4.70947436,3.87684042,3.40159914
+All,competition,small MOE,5693,17,0.130271223,equal,date+town_id,nh_black_10,-3.66170175,5.59784676,4.53181891,2.83547374
+All,competition,small MOE,5693,17,0.130271223,equal,date+town_id,nh_asian_10,-12.4640747,3.66755799,4.25944179,8.70123018
+All,competition,small MOE,5693,17,0.130271223,equal,date+town_id,d_house,25.313247,4.62447408,1.8805644,5.5092627
+All,competition,small MOE,5693,17,0.130271223,equal,date+town_id,r_house,-2.48821489,6.6012996,2.49397964,7.40167508
+All,competition,no 2020,5258,15,0.0755812226,equal,date+town_id,middle_ba00_10,-4.21793775,1.70841187,1.11856237,3.81293272
+All,competition,no 2020,5258,15,0.0755812226,equal,date+town_id,middle_log2_density,-3.77071072,1.05046462,0.843998032,1.8642574
+All,competition,no 2020,5258,15,0.0755812226,equal,date+town_id,middle_mfg00_10,-2.61030883,5.23727021,3.29060702,5.139893
+All,competition,no 2020,5258,15,0.0755812226,equal,date+town_id,late_ba00_10,4.04646245,2.2450274,1.29829766,2.95802875
+All,competition,no 2020,5258,15,0.0755812226,equal,date+town_id,late_log2_density,-2.18509449,1.73128077,1.12450174,1.97331031
+All,competition,no 2020,5258,15,0.0755812226,equal,date+town_id,late_mfg00_10,-0.402286182,6.93616889,3.72725562,4.60269169
+All,competition,no 2020,5258,15,0.0755812226,equal,date+town_id,ba_10,-1.07919928,1.70309465,2.18700316,1.74140577
+All,competition,no 2020,5258,15,0.0755812226,equal,date+town_id,65plus_10,6.40514433,4.39512934,3.05453678,3.54465687
+All,competition,no 2020,5258,15,0.0755812226,equal,date+town_id,income_rank_10,0.471906509,0.946481869,0.854516573,1.09927836
+All,competition,no 2020,5258,15,0.0755812226,equal,date+town_id,owner_10,2.51637341,1.95653293,2.15533074,2.57852002
+All,competition,no 2020,5258,15,0.0755812226,equal,date+town_id,hisp_10,-8.61675787,4.0209053,3.87539279,4.41436319
+All,competition,no 2020,5258,15,0.0755812226,equal,date+town_id,nh_black_10,-8.49293067,5.60341679,4.90235825,3.5479198
+All,competition,no 2020,5258,15,0.0755812226,equal,date+town_id,nh_asian_10,-11.5932648,4.70997559,4.55184063,9.04531034
+All,competition,no 2020,5258,15,0.0755812226,equal,date+town_id,d_house,25.5708823,6.21675601,2.06398336,7.02617797
+All,competition,no 2020,5258,15,0.0755812226,equal,date+town_id,r_house,-4.36824153,8.54501207,2.78778574,10.4210141
