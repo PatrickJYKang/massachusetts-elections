@@ -4,6 +4,8 @@ Which communities choose Democratic nominees in Massachusetts, and how has their
 This study compares 23 primary dates across all 351 municipalities, 54 statewide ballot questions,
 and survey evidence on political attitudes.
 
+**[Open the interactive election atlases](https://patrickjykang.github.io/massachusetts-elections/)** · [Census & the vote](https://patrickjykang.github.io/massachusetts-elections/atlas/) · [Primary participation](https://patrickjykang.github.io/massachusetts-elections/study/) · [Where Markey gained](https://patrickjykang.github.io/massachusetts-elections/dimensions/)
+
 **[Read the findings and methods](analysis/README.md)** · [Download the interactive report](https://github.com/PatrickJYKang/massachusetts-elections/raw/refs/heads/main/analysis/index.html) · [Explore the municipal data](analysis/municipal_panel.csv)
 
 Save the HTML report and open it in a browser to explore the maps and charts offline.
@@ -29,6 +31,9 @@ Open [the town comparison](analysis/dimensions/index.html) locally, or run
 * Among Massachusetts Democratic identifiers, the share describing themselves as liberal or very liberal rose from 61% in 2006–2012 to 70% in 2020–2024. Survey respondents and primary participants are distinct populations.
 
 ## Reproduce the study
+
+GitHub Pages publishes the three interactive reports when their files change on `main`.
+Run `python3 scripts/build_pages.py` to preview the site in `output/pages/` without changing the offline reports.
 
 With [uv](https://docs.astral.sh/uv/) installed, verify the published results from the project root.
 

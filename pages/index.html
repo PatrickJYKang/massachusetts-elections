@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Massachusetts election atlases · 2000–2026</title>
+<meta name="description" content="Explore Democratic primaries, Census data and ballot questions across all 351 cities and towns in Massachusetts.">
+<link rel="icon" href="__FAVICON__">
+<style>
+*{box-sizing:border-box}
+body{background:#f9f9f4;color:#132f3c;font:17px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;margin:0}
+main{max-width:1140px;margin:auto;padding:26px 40px 30px}
+a{color:#00655f;text-underline-offset:4px}
+a:focus-visible{outline:3px solid #d07834;outline-offset:5px}
+header,footer{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;font-size:14px}
+header{padding:4px 0 16px;border-bottom:2px solid #132f3c}
+header b,.tag{font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:700}
+.tag{color:#00655f}
+.lead{display:grid;grid-template-columns:1fr 1.06fr;align-items:center;gap:34px;padding:44px 0}
+h1,h2{font:normal clamp(44px,6.2vw,76px)/1.02 Georgia,serif;letter-spacing:-.047em;margin:12px 0 18px}
+p{margin:0 0 24px;color:#425b65;max-width:47ch}
+.go{display:inline-flex;align-items:center;gap:24px;padding:13px 20px;border-radius:5px;background:#00655f;color:white;text-decoration:none;font-size:16px;font-weight:650}
+.go:hover{background:#103e46}
+figure{margin:0}
+figure a{display:block;text-decoration:none}
+svg{width:100%;display:block}
+figcaption{font-size:14px;text-align:center;font-weight:600;margin:12px auto 0}
+.scale{display:flex;max-width:340px;margin:7px auto 0;font-size:12px;color:#425b65}
+.scale span{width:16.666%;text-align:center;white-space:nowrap;padding-top:4px;border-top:9px solid var(--sw)}
+.links{display:grid;grid-template-columns:1fr 1fr;gap:46px;border-top:1px solid #bcccca}
+.links a{display:block;padding:26px 0;text-decoration:none}
+.links a:hover h2{text-decoration:underline;text-decoration-thickness:1px}
+h2{display:flex;justify-content:space-between;gap:8px;font-size:clamp(24px,2.7vw,32px);letter-spacing:-.025em;color:#132f3c;margin:0 0 9px}
+h2 span{color:#00655f;font:normal 24px/1.1 sans-serif}
+.links p{margin:0;font-size:16px}
+footer{border-top:1px solid #bcccca;padding-top:18px;color:#526873}
+@media(max-width:760px){
+ main{padding:14px 20px 24px}
+ header{font-size:13px;padding:4px 0 11px}header b,.tag{font-size:11px}
+ .lead,.links{grid-template-columns:1fr;gap:0}
+ .lead{padding:23px 0 20px;gap:20px}
+ h1{margin:7px 0 10px;font-size:clamp(36px,10vw,49px)}
+ p{font-size:16px;margin-bottom:15px}
+ .go{justify-content:space-between;width:100%}
+ figure{width:100%;max-width:385px;margin:auto}
+ figcaption{font-size:13px;margin-top:6px}
+ .scale{font-size:11px}
+ .links a{padding:17px 0}.links a+a{border-top:1px solid #bcccca}
+ .links p{font-size:15px}footer{gap:10px}
+}
+</style>
+</head>
+<body>
+<main>
+<header><b>Massachusetts &nbsp; / &nbsp; 2000–2026</b><a href="https://github.com/PatrickJYKang/massachusetts-elections">GitHub ↗</a></header>
+<div class="lead">
+  <div>
+    <div class="tag">351 cities and towns</div>
+    <h1>Massachusetts<br>election atlases</h1>
+    <p>Choose a town and compare education, income and other Census data with primary results, turnout and ballot questions.</p>
+    <a class="go" href="atlas/">Explore Census &amp; the vote <span aria-hidden="true">→</span></a>
+  </div>
+  <figure>
+    <a href="atlas/" aria-label="Explore Markey’s change in Democratic Senate primary vote share by town"><!--MAP--></a>
+    <figcaption>Markey’s primary vote share, 2020–26<br>Change in percentage points</figcaption>
+    <div class="scale"><span style="--sw:#a44025">&lt;−10</span><span style="--sw:#d77850">−10 to 0</span><span style="--sw:#ecc3a4">0–8</span><span style="--sw:#a5d1bf">8–16</span><span style="--sw:#50a797">16–24</span><span style="--sw:#06655f">24+</span></div>
+  </figure>
+</div>
+<div class="links">
+  <a href="study/"><h2>Who chooses the nominees? <span aria-hidden="true">→</span></h2>
+    <p>Follow the changing geography of Democratic primary participation and the November vote.</p></a>
+  <a href="dimensions/"><h2>Where Markey gained <span aria-hidden="true">→</span></h2>
+    <p>Compare the Senate primary swing with town votes on labor, taxes and civil rights.</p></a>
+</div>
+<footer><span>Massachusetts election returns and U.S. Census data</span><a href="https://github.com/PatrickJYKang/massachusetts-elections/blob/main/analysis/README.md">Findings and methods ↗</a></footer>
+</main>
+</body>
+</html>
