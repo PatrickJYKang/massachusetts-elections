@@ -33,7 +33,13 @@ Open [the town comparison](analysis/dimensions/index.html) locally, or run
 ## Reproduce the study
 
 GitHub Pages publishes the three interactive reports when their files change on `main`.
-Run `python3 scripts/build_pages.py` to preview the site in `output/pages/` without changing the offline reports.
+The hosted reports download their data separately so they can show progress. The original HTML files in `analysis/` still work offline.
+To preview the hosted version, run these commands and open [the local site](http://127.0.0.1:8000/).
+
+```bash
+python3 scripts/build_pages.py
+python3 -m http.server 8000 --bind 127.0.0.1 --directory output/pages
+```
 
 With [uv](https://docs.astral.sh/uv/) installed, verify the published results from the project root.
 

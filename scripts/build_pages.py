@@ -1,9 +1,11 @@
 """Stage only the public interactives and their linked CSVs for GitHub Pages."""
 from bisect import bisect_right
+from hashlib import sha256
 from html import escape
 from html.parser import HTMLParser
 import json
 from pathlib import Path
+import re
 from shutil import copyfile
 from urllib.parse import urlsplit
 
@@ -25,9 +27,8 @@ class Links(HTMLParser):
                 self.local.add(link.path)
 
 
-def preview(atlas):
+def preview(payload):
     """Use the atlas's own geometry and point changes, without loading its JS on phones."""
-    payload = json.loads(atlas.split('const D=', 1)[1].splitlines()[0].rstrip(';'))
     colors = ['#a44025', '#d77850', '#ecc3a4', '#a5d1bf', '#50a797', '#06655f']
     paths = []
     for shape, change in zip(payload['shape'], payload['values']['markey_change'], strict=True):
@@ -37,6 +38,31 @@ def preview(atlas):
     return (f'<svg viewBox="0 0 1000 {payload["h"]}" aria-hidden="true" '
             'stroke="#fffefa" stroke-width="1.35" stroke-linejoin="round">'
             + ''.join(paths) + '</svg>')
+
+
+def split_report(html, dest):
+    """Deliver the interface first. Measure the same UTF-8 bytes the browser reads after decompression."""
+    before, script = html.split('<script>\n')
+    declaration, program = script.split('\n', 1)
+    name, raw = declaration.removeprefix('const ').split('=', 1)
+    if name not in ('D', 'data'):
+        raise ValueError(f'Unexpected report declaration in {dest}')
+    data = raw.removesuffix(';').encode('utf-8')
+    payload = json.loads(data)
+    if len(payload.get('names', payload.get('towns', []))) != 351:
+        raise ValueError(f'Incomplete municipal data in {dest}')
+    (dest / 'data.json').write_bytes(data)
+
+    loader = (ROOT / 'pages/loading.html').read_text(encoding='utf-8')
+    title = re.search(r'<h1>(.*?)</h1>', before).group(1)
+    loader = (loader.replace('__TITLE__', title)
+              .replace('__BYTES__', str(len(data)))
+              .replace('__VERSION__', sha256(data).hexdigest()[:16]))
+    # The study starts with a nav, the other two reports start with main.
+    before = re.sub(r'(?=<(?:main|nav)>)', lambda _: loader, before, count=1)
+    program, end = program.split('</script>')
+    html = f'{before}<script>\nloadReport(function ({name}) {{\n{program}\n}})\n</script>{end}'
+    return html, payload
 
 
 def stage(route, folder):
@@ -58,6 +84,8 @@ def stage(route, folder):
     else:
         html = html.replace('<main>', f'<main>{back}<br><br>', 1)
     assert back in html and ICON in html
+    html = html.replace(' All charts work offline.', '')
+    html, payload = split_report(html, dest)
     (dest / 'index.html').write_text(html, encoding='utf-8')
     links = Links()
     links.feed(html)
@@ -68,7 +96,7 @@ def stage(route, folder):
                 raise ValueError(href)
             (dest / href).parent.mkdir(parents=True, exist_ok=True)
             copyfile(source, dest / href)
-    return html
+    return payload
 
 
 def build():

@@ -1,0 +1,105 @@
+<style>
+#report-loader ~ main, #report-loader ~ nav {visibility:hidden}
+body:has(#report-loader) {overflow:hidden}
+#report-loader {
+  position:fixed; inset:0; z-index:100; display:grid; place-items:center;
+  padding:24px; overflow:auto; background:#f9f9f4; color:#132f3c;
+}
+#report-loader > div {width:min(100%, 28rem); min-width:0}
+#report-loader .region {font-size:12px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:#00655f}
+#report-loader .title {font:normal clamp(34px, 6vw, 46px)/1.08 Georgia, serif; letter-spacing:-.04em; margin:14px 0 30px}
+#report-loader .status {display:flex; justify-content:space-between; gap:12px; font-size:16px}
+#report-loader progress {display:block; width:100%; height:9px; margin:12px 0 0; border:none; border-radius:6px; appearance:none; background:#d7e4df; overflow:hidden}
+#report-loader progress::-webkit-progress-bar {background:#d7e4df}
+#report-loader progress::-webkit-progress-value {background:#00766f}
+#report-loader progress::-moz-progress-bar {background:#00766f}
+#report-loader [hidden] {display:none}
+#report-retry {background:#00655f; color:white; border:none; border-radius:5px; padding:12px 18px; margin:18px 18px 0 0; font-size:16px}
+#report-loader a {display:inline-block; margin-top:22px; font-size:15px}
+</style>
+<div id="report-loader">
+  <div>
+    <div class="region">Massachusetts &nbsp; / &nbsp; 2000–2026</div>
+    <div class="title">__TITLE__</div>
+    <div class="status">
+      <span role="status" id="report-status">Loading election data…</span>
+      <span id="report-percent" aria-hidden="true"></span>
+    </div>
+    <progress id="report-progress" max="__BYTES__" value="0" aria-label="Election data download"></progress>
+    <button id="report-retry" type="button" hidden>Try again</button>
+    <a href="../">← All atlases</a>
+    <noscript><style>#report-loader .status,#report-progress{display:none}</style>
+      <p>Enable JavaScript to explore the interactive results.</p>
+    </noscript>
+  </div>
+</div>
+<script>
+function loadReport(render) {
+  const loader = document.getElementById('report-loader')
+  const message = document.getElementById('report-status')
+  const bar = document.getElementById('report-progress')
+  const percent = document.getElementById('report-percent')
+  const retry = document.getElementById('report-retry')
+
+  async function download(cache) {
+    const controller = new AbortController()
+    let timer
+    function resetTimeout() {
+      clearTimeout(timer)
+      timer = setTimeout(() => controller.abort(), 30000)
+    }
+    resetTimeout()
+    try {
+      const response = await fetch('data.json?v=__VERSION__', {
+        signal: controller.signal, cache
+      })
+      if (!response.ok) throw new Error('HTTP ' + response.status)
+      if (!response.body?.getReader) {
+        bar.hidden = true
+        return await response.json()
+      }
+      const reader = response.body.getReader()
+      const bytes = new Uint8Array(bar.max)
+      let received = 0
+      while (true) {
+        const {done, value} = await reader.read()
+        if (done) break
+        resetTimeout()
+        bytes.set(value, received)
+        received += value.byteLength
+        bar.value = received
+        percent.textContent = Math.floor(received * 100 / bar.max) + '%'
+      }
+      if (received !== bar.max) throw new Error('Incomplete data download')
+      return JSON.parse(new TextDecoder().decode(bytes))
+    } finally {
+      clearTimeout(timer)
+    }
+  }
+
+  async function start(cache = 'default') {
+    message.textContent = 'Loading election data…'
+    bar.value = 0
+    bar.hidden = false
+    percent.textContent = ''
+    retry.hidden = true
+    let rendering = false
+    try {
+      const data = await download(cache)
+      if ((data?.names ?? data?.towns)?.length !== 351) throw new Error('Missing municipal data')
+      rendering = true
+      message.textContent = 'Preparing charts…'
+      render(data)
+      loader.remove()
+    } catch (error) {
+      console.error('Election report failed to load', error)
+      message.textContent = rendering ? 'The charts couldn’t load.' : 'The election data couldn’t load. Check your connection and try again.'
+      bar.hidden = true
+      percent.textContent = ''
+      retry.hidden = false
+      retry.onclick = rendering ? () => location.reload() : () => start('reload')
+    }
+  }
+  start()
+}
+</script>
