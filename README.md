@@ -9,6 +9,19 @@ and survey evidence on political attitudes.
 Save the HTML report and open it in a browser to explore the maps and charts offline.
 See the [analysis plan](docs/ANALYSIS_PLAN.md) and [election calendar](docs/PRIMARY_CALENDAR.csv) for the design.
 
+### How do local demographics line up with voting?
+
+Open [Census & the vote](analysis/atlas/index.html) locally to compare 45 Census characteristics
+with 414 election measures on linked maps. The [findings and methods](analysis/atlas/README.md)
+cover Markey’s vote counts, primary participation, ballot questions and comparisons between neighbors.
+Rebuild the atlas from the aggregate files with `uv run python scripts/census_atlas.py`.
+
+### Do economic and civil-rights votes predict different primary coalitions?
+
+The [follow-up study](analysis/dimensions/README.md) compares one score with two across 27 contests.
+Open [the town comparison](analysis/dimensions/index.html) locally, or run
+`uv run python scripts/dimensions.py` to rebuild it from the aggregate results.
+
 ## Main findings
 
 * The 83 municipalities with the highest college attainment in 2000 supplied 22.1% of Democratic state primary ballots in 2000–2006 and 27.2% in 2020–2026. The ten industrial cities in the study went from 9.4% to 6.3%.

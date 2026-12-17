@@ -1,0 +1,85 @@
+omitted,case,spec,adjust,one,two,gain
+Barnstable,regular,modern,none,9.41101271,8.54132522,0.869687486
+Barnstable,Markey swing,modern,none,14.3189383,7.23882647,7.08011182
+Barnstable,regular,modern,full,7.44411652,7.45553129,-0.0114147644
+Barnstable,Markey swing,modern,full,4.86204299,4.15115851,0.710884483
+Barnstable,Markey swing,through_2018,none,15.0398915,8.77826585,6.26162567
+Barnstable,Markey swing,through_2018,full,5.03303422,5.07083879,-0.037804574
+Berkshire,regular,modern,none,9.26039286,8.38177226,0.878620603
+Berkshire,Markey swing,modern,none,14.1148796,7.26529229,6.84958731
+Berkshire,regular,modern,full,7.42619396,7.44248205,-0.0162880912
+Berkshire,Markey swing,modern,full,4.65748455,4.01228327,0.645201289
+Berkshire,Markey swing,through_2018,none,14.8247173,8.51012733,6.31458998
+Berkshire,Markey swing,through_2018,full,4.78728406,4.84523967,-0.0579556156
+Bristol,regular,modern,none,9.40729037,8.60939933,0.797891043
+Bristol,Markey swing,modern,none,13.5031026,7.04531843,6.45778417
+Bristol,regular,modern,full,7.58790534,7.6057592,-0.0178538566
+Bristol,Markey swing,modern,full,4.57265545,4.0022711,0.570384349
+Bristol,Markey swing,through_2018,none,14.0636321,7.46000293,6.60362917
+Bristol,Markey swing,through_2018,full,4.81952265,4.61837095,0.201151702
+Dukes,regular,modern,none,9.32892219,8.4625034,0.866418782
+Dukes,Markey swing,modern,none,14.0083079,7.16331444,6.8449935
+Dukes,regular,modern,full,7.47140235,7.48367724,-0.0122748888
+Dukes,Markey swing,modern,full,4.74672308,4.08082095,0.665902124
+Dukes,Markey swing,through_2018,none,14.6939751,8.54094097,6.15303409
+Dukes,Markey swing,through_2018,full,4.92036121,4.94684404,-0.0264828281
+Essex,regular,modern,none,9.22375924,8.344259,0.879500234
+Essex,Markey swing,modern,none,13.3697211,6.64716875,6.72255231
+Essex,regular,modern,full,7.28417312,7.32217654,-0.0380034202
+Essex,Markey swing,modern,full,5.0713707,4.48711383,0.584256872
+Essex,Markey swing,through_2018,none,14.1643267,8.21907825,5.94524849
+Essex,Markey swing,through_2018,full,5.3319366,5.41217955,-0.080242949
+Franklin,regular,modern,none,9.26617597,8.38200388,0.884172085
+Franklin,Markey swing,modern,none,14.0491356,7.17044347,6.87869217
+Franklin,regular,modern,full,7.49672972,7.51161282,-0.0148831035
+Franklin,Markey swing,modern,full,4.76191268,4.06429277,0.697619914
+Franklin,Markey swing,through_2018,none,14.785673,8.49909631,6.28657664
+Franklin,Markey swing,through_2018,full,4.9451173,4.97967441,-0.0345571104
+Hampden,regular,modern,none,9.21230382,8.33385468,0.878449133
+Hampden,Markey swing,modern,none,13.7200749,7.27156709,6.44850776
+Hampden,regular,modern,full,7.40838813,7.40647292,0.00191521303
+Hampden,Markey swing,modern,full,4.89078641,4.02830458,0.862481829
+Hampden,Markey swing,through_2018,none,14.4397543,8.81517076,5.62458356
+Hampden,Markey swing,through_2018,full,5.03037609,5.05020411,-0.0198280153
+Hampshire,regular,modern,none,9.21454458,8.30279921,0.911745368
+Hampshire,Markey swing,modern,none,14.3663398,7.36173617,7.00460364
+Hampshire,regular,modern,full,7.49811489,7.51789969,-0.0197848004
+Hampshire,Markey swing,modern,full,4.74922849,4.11973006,0.629498434
+Hampshire,Markey swing,through_2018,none,15.1193734,8.76372315,6.35565027
+Hampshire,Markey swing,through_2018,full,4.98320855,4.98607654,-0.00286798938
+Middlesex,regular,modern,none,9.58024635,8.89546703,0.684779319
+Middlesex,Markey swing,modern,none,13.7008998,7.08760264,6.61329711
+Middlesex,regular,modern,full,8.0027437,8.03202609,-0.0292823916
+Middlesex,Markey swing,modern,full,7.17787509,6.4086902,0.769184882
+Middlesex,Markey swing,through_2018,none,13.8533271,8.6390734,5.21425373
+Middlesex,Markey swing,through_2018,full,7.1133744,7.02317869,0.0901957137
+Nantucket,regular,modern,none,9.32197968,8.45810871,0.863870977
+Nantucket,Markey swing,modern,none,13.9831006,7.18053464,6.80256595
+Nantucket,regular,modern,full,7.48640427,7.50101215,-0.0146078805
+Nantucket,Markey swing,modern,full,4.74683546,4.07878021,0.66805525
+Nantucket,Markey swing,through_2018,none,14.6744751,8.57426909,6.10020602
+Nantucket,Markey swing,through_2018,full,4.91876425,4.93918809,-0.0204238446
+Norfolk,regular,modern,none,9.58877156,8.76751952,0.821252034
+Norfolk,Markey swing,modern,none,14.638493,7.42953422,7.20895876
+Norfolk,regular,modern,full,7.96937085,8.00748785,-0.0381170026
+Norfolk,Markey swing,modern,full,4.84245421,4.22150415,0.620950068
+Norfolk,Markey swing,through_2018,none,15.3488906,9.12963555,6.21925505
+Norfolk,Markey swing,through_2018,full,5.21394192,5.26598664,-0.0520447204
+Plymouth,regular,modern,none,9.53451518,8.68149453,0.853020658
+Plymouth,Markey swing,modern,none,13.9971439,7.46527731,6.53186656
+Plymouth,regular,modern,full,7.72954438,7.75251689,-0.0229725097
+Plymouth,Markey swing,modern,full,4.81523649,4.20131298,0.613923504
+Plymouth,Markey swing,through_2018,none,14.6770538,8.80305379,5.87399997
+Plymouth,Markey swing,through_2018,full,4.95849854,5.00413372,-0.0456351824
+Suffolk,regular,modern,none,9.28851862,8.43449812,0.8540205
+Suffolk,Markey swing,modern,none,13.8128899,7.09168029,6.72120964
+Suffolk,regular,modern,full,7.42269393,7.45389258,-0.0311986588
+Suffolk,Markey swing,modern,full,4.59485199,4.2858416,0.309010389
+Suffolk,Markey swing,through_2018,none,14.9899409,9.05183571,5.93810518
+Suffolk,Markey swing,through_2018,full,4.77024091,4.76334981,0.00689109568
+Worcester,regular,modern,none,9.33268564,8.45954525,0.873140392
+Worcester,Markey swing,modern,none,14.2528366,7.31749223,6.93534433
+Worcester,regular,modern,full,7.4940513,7.49988896,-0.0058376595
+Worcester,Markey swing,modern,full,5.20069499,4.37461692,0.826078067
+Worcester,Markey swing,through_2018,none,14.8642206,8.58871319,6.27550738
+Worcester,Markey swing,through_2018,full,5.33070143,5.40452519,-0.073823762

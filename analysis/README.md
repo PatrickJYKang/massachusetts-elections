@@ -6,6 +6,9 @@
 
 The study covers all 351 municipalities. Election results extend through November 2026. Surveys have different coverage. Unless otherwise specified, the geography comparisons below average the four regular September state primaries in 2000–2006 and the four in 2020–2026, giving each date equal weight. We report the intervening six cycles, seven spring presidential primaries and two Senate specials separately.
 
+The [Census atlas](atlas/index.html) adds paired maps, a scatterplot and comparisons across shared town lines.
+Read [the findings](atlas/README.md) for evidence on Markey’s vote counts, age, turnout and housing.
+
 ## 1. What changed geographically?
 
 | Place group | Primary share, early | Primary share, late | Change | November Democratic change | Change in primary minus November gap |
@@ -65,6 +68,8 @@ The main screen captures 27 regular statewide Democratic contests with two candi
 [Voteview](choices/legislative_records.csv) places Markey to the left of Lynch on the first dimension in the 112th House. Later challengers served in a different chamber from Markey. The elections do not provide a constant ideological scale. We have not coded a comprehensive series of candidate endorsements or inferred individual ideological change from electoral maps.
 
 ## 4. Policy profiles of the towns
+
+The [one- versus two-dimensional test](dimensions/README.md) compares how well a single policy score and separate economic and civil-rights scores predict results in counties excluded from fitting. Open the [interactive comparison](dimensions/index.html) locally to inspect the results by town.
 
 [Codebook with ballot wording](policy/codebook.csv) · [Results](policy/results.csv) · [Question pairs](policy/pairs.csv) · [Candidate comparisons](policy/candidate_links.csv)
 

@@ -12,6 +12,8 @@ import policy
 import surveys
 import robustness
 import report
+import dimensions
+import census_atlas
 
 def verify():
     out=study.OUT
@@ -56,6 +58,8 @@ def verify():
     check('report payload', '__DATA__' not in source and len(source)>200000)
     status=load('checks/2026_refresh')
     check('fresh 2026 returns agree with snapshot',len(status)==56 and status.match.all())
+    check('issue scores and 28 held-out error calculations',dimensions.verify()==28)
+    check('Census atlas joins, counts and held-out predictions',census_atlas.verify()==19841)
     (out/'checks'/'tests.json').write_text(json.dumps(checks,indent=2)+'\n')
     dest=out/'checks'/'sha256.txt'
     with dest.open('w') as f:
@@ -74,7 +78,7 @@ if __name__=='__main__':
         print('Geography and participation',flush=True)
         geography.aggregates(a)
         geography.models(a)
-        for step in [choices.main,choices.precincts,policy.main,surveys.main,robustness.main,report.main]:
+        for step in [choices.main,choices.precincts,policy.main,surveys.main,robustness.main,dimensions.main,census_atlas.main,report.main]:
             print(step.__module__,step.__name__,flush=True)
             step()
     verify()

@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Census &amp; the vote · Massachusetts 2000–2026</title>
+<link rel="icon" href="data:,">
+<style>
+:root{--ink:#142f3c;--muted:#526873;--sea:#00655f;--rust:#a64220;--line:#d1d9d6;--paper:#f8f8f4;--white:#fffffd}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1260px;padding:0 32px 45px;margin:auto}a{color:var(--sea);text-underline-offset:3px}
+nav,.flex,.headrow{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+nav{font-weight:650;font-size:13px;border-bottom:1px solid var(--line);padding:17px 0}
+nav span{letter-spacing:.105em;text-transform:uppercase;font-size:11px}nav a{margin-left:15px}
+h1,h2,h3{font:normal clamp(38px,5vw,62px)/1.09 Georgia,serif;letter-spacing:-.04em;margin:0}
+h1{padding:23px 0 10px}h2{font-size:32px}h3{font-size:23px;letter-spacing:-.02em}
+p{margin:6px 0 14px}.sub,.note,footer,small{font-size:13px;color:var(--muted);line-height:1.5}
+.eyebrow,label{font-size:11px;letter-spacing:.08em;font-weight:700;text-transform:uppercase}
+label{display:block;margin-bottom:5px;color:var(--muted)}
+button,select{font:inherit;letter-spacing:normal;text-transform:none;color:var(--ink);background:var(--white);border:1px solid #aabcb9;border-radius:5px;cursor:pointer}
+button{font-size:14px;padding:7px 11px}select{font-size:15px;width:100%;padding:9px 8px;min-height:41px;max-width:100%;text-overflow:ellipsis}
+button:focus-visible,select:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #e6a84b;outline-offset:2px}
+button:hover{border-color:var(--sea);color:var(--sea);background:#eff7f4}
+button[aria-pressed=true]{color:white;background:var(--ink);border-color:var(--ink)}
+#examples{display:flex;gap:6px;flex-wrap:wrap;margin-top:9px}
+#examples button{border-radius:20px;padding:6px 13px;font-size:13px}
+#insight{font:20px/1.39 Georgia,serif;max-width:1010px;margin:15px 0 21px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.grid>*{min-width:0}
+.panel{background:var(--white);border:1px solid var(--line);border-radius:7px;padding:18px 19px}
+.mapbox{display:flex;flex-direction:column;justify-content:space-between}
+.x{color:var(--sea)}.y{color:var(--rust)}.maps{margin-top:12px}
+.headrow>div{min-width:0}.headrow select{max-width:62%;min-height:31px;padding:4px;font-size:13px}
+.headrow label{margin:0}.headrow{margin-bottom:8px}
+.caption{font-size:13px;line-height:1.35;color:var(--muted);min-height:34px;padding:6px 0}
+svg{display:block;width:100%;overflow:visible}svg [data-i]{cursor:crosshair}
+svg text{fill:var(--muted);font:13px -apple-system,BlinkMacSystemFont,sans-serif}
+.legend{display:flex;align-items:flex-start;flex-wrap:wrap;gap:2px;margin-top:5px}
+.legend span{flex:1 0 0;white-space:nowrap;text-align:center;color:var(--muted);font-size:11px;padding-top:4px;border-top:8px solid}
+.pin{pointer-events:none}.place{display:grid;grid-template-columns:1fr 1fr 1fr;align-items:center;gap:18px;border:1px solid var(--line);border-radius:7px;padding:15px 19px;margin-top:12px;background:#eef2ef}
+.place>*{min-width:0}.place b{font-size:24px;display:block;line-height:1.3}.place .active{font-size:14px;line-height:1.3}.place select{max-width:330px}
+#detail{font-size:14px;padding:10px 0 0;color:var(--muted)}#detail:empty{display:none}
+#mcounts{color:var(--ink);margin-top:5px;font-size:14px}
+#magnitude{border-left:3px solid var(--sea);background:#eef2ef;padding:13px 16px;margin-bottom:12px}
+#magnitude select{width:auto;font-size:14px;min-height:32px;padding:4px 8px}
+#difference{font:22px/1.35 Georgia,serif}
+section{border-top:1px solid #bccbc6;padding-top:23px;margin-top:26px}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);margin:16px 0 8px;gap:8px}.metrics>div{border-top:2px solid var(--sea);padding:10px 0}.metrics small,.metrics b{display:block}.metrics b{font:32px/1.2 Georgia,serif}
+#scatter{margin:5px 0}.note{margin:10px 0 0}#xycaption{text-align:center}
+#ranking button,.link{padding:0;color:var(--sea);background:none;border:0;text-align:left;line-height:1.25}
+#ranking button:hover,.link:hover{text-decoration:underline}#ranking select{font-size:14px;padding:5px;min-height:32px}
+table{border-collapse:collapse;width:100%;margin-top:11px}td,th{padding:7px 5px;border-bottom:1px solid #dde4df;font-size:13px;text-align:right}
+th{font-weight:600;color:var(--muted);font-size:12px}td:first-child,th:first-child{text-align:left;padding-left:0}
+tr.current{background:#e7f3ee}td:not(:first-child){white-space:nowrap}
+#trendwrap[hidden]{display:none}#trend{display:grid;grid-template-columns:repeat(auto-fit,minmax(65px,1fr));gap:5px;margin-top:14px}
+#trend button{font-size:13px;padding:5px 4px}#trend b{display:block;font-size:17px}
+details{margin-top:15px;font-size:14px}summary{cursor:pointer;font-weight:650;color:var(--sea);padding:5px 0}
+#tt{position:fixed;max-width:min(300px,92vw);background:var(--ink);color:white;padding:10px 14px;border-radius:6px;box-shadow:0 5px 10px #172f391a;pointer-events:none;z-index:10;font-size:13px}
+#tt b{display:block;font-size:15px;margin-bottom:4px}footer{margin-top:24px;border-top:1px solid var(--line);padding-top:18px}
+@media(max-width:850px){main{padding:0 16px 30px}.grid{grid-template-columns:1fr;gap:12px}.metrics{grid-template-columns:1fr 1fr}.place{grid-template-columns:1fr 1fr;gap:10px}.place>div:first-child{grid-column:1/-1}.place select{max-width:100%}nav a{margin:0 10px 0 0}.panel,.place{padding:14px}.caption{min-height:24px}#insight{font-size:18px}.metrics b{font-size:28px}select{font-size:16px}#examples button{padding:6px 10px}.legend span{font-size:10px}.headrow select{font-size:14px}.place .active{font-size:13px}h2{font-size:28px}td,th{font-size:12px;padding:7px 3px}#ranking button{font-size:13px}}
+</style>
+</head>
+<body>
+<main>
+<nav><span>Massachusetts &nbsp; / &nbsp; 351 municipalities &nbsp; / &nbsp; 2000–26</span>
+<div><a href="#compare">Compare</a><a href="#evidence">Correlations</a><a href="#methods">Methods</a></div></nav>
+<header>
+<h1>Census &amp; the vote</h1>
+<p class="sub">Explore 45 local characteristics alongside 414 measures of voting, registration and turnout. Start with a finding or choose a pair below.</p>
+<div id="examples" aria-label="Featured comparisons"></div>
+<p id="insight" aria-live="polite"></p>
+</header>
+<div class="grid maps" id="compare">
+<div class="panel mapbox">
+<div>
+<div class="headrow"><label for="x" class="x">01 &nbsp; Census</label><select id="mode" aria-label="Census period"></select></div>
+<select id="x"></select>
+<div class="caption" id="xinfo"></div>
+</div>
+<svg id="mapx" role="img" aria-label="Map of Census characteristic"></svg>
+<div id="legendx" class="legend"></div>
+</div>
+<div class="panel mapbox">
+<div>
+<div class="headrow"><label for="y" class="y">02 &nbsp; Election</label><select id="group" aria-label="Election category"></select></div>
+<select id="y"></select>
+<div class="caption" id="yinfo"></div>
+</div>
+<svg id="mapy" role="img" aria-label="Map of election results"></svg>
+<div id="legendy" class="legend"></div>
+</div>
+</div>
+<div class="place">
+<div><label for="town">Selected municipality</label><select id="town"></select></div>
+<div class="active"><span id="xname"></span><b id="xvalue" class="x"></b><small id="xmargin"></small></div>
+<div class="active"><span id="yname"></span><b id="yvalue" class="y"></b><small id="ybase"></small></div>
+</div>
+<div id="detail"></div>
+<div id="mcounts" hidden></div>
+<details id="nearby"><summary id="neartitle">Compare neighboring towns</summary>
+<p class="sub" id="nearnote"></p>
+<table><thead><tr><th>Municipality</th><th class="x">Census</th><th class="y">Election</th></tr></thead><tbody id="near"></tbody></table>
+</details>
+<div class="flex note"><span>Hover to compare both maps and the plot. Click a town to keep it selected. Gray means missing.</span><button id="download">Save this pair as CSV ↓</button></div>
+<section id="evidence">
+<h2>How closely do the maps line up?</h2>
+<div class="metrics" id="metrics"></div>
+<div id="magnitude">
+<div class="flex"><div><label for="increment" id="incLabel">Census difference</label>
+<select id="increment"></select></div><strong id="difference" aria-live="polite"></strong></div>
+<p id="magsub" class="note"></p>
+</div>
+<p id="controls" class="sub"></p>
+<div class="grid">
+<div class="panel">
+<h3>Town by town</h3>
+<p class="note" id="vertical"></p>
+<svg id="scatter" viewBox="0 0 540 326" role="img" aria-label="Town scatterplot"></svg>
+<div class="sub" id="xycaption"></div>
+<p class="note" id="scatternote"></p>
+</div>
+<div class="panel" id="ranking">
+<h3>Other patterns to investigate</h3>
+<p class="note" id="rankdesc"></p>
+<div class="grid" style="margin-top:10px;gap:7px">
+<select id="direction" aria-label="What to compare"><option value="x">Compare Census measures</option><option value="y">Compare election measures</option></select>
+<select id="sort" aria-label="Rank results by"><option value="partial_r">By adjusted strength</option><option value="r">By raw strength</option><option value="neighbor_r">By neighboring towns</option><option value="improvement">By error reduction</option></select>
+</div>
+<table><thead><tr><th id="rankhead"></th><th>Raw r</th><th id="stathead">Adj. r</th><th>Gain</th></tr></thead><tbody id="ranks"></tbody></table>
+<div class="flex note"><button class="link" id="more">Show more</button><span>Click a row label to map it.</span></div>
+</div></div>
+<details><summary>Check stability across Massachusetts</summary><p id="checks"></p></details>
+</section>
+<section id="trendwrap" hidden>
+<h2>Hold the Census map fixed</h2><p class="note" id="trendnote"></p>
+<div id="trend"></div>
+</section>
+<section id="methods">
+<h2>Reading the atlas</h2>
+<p>Each observation is a city or town. Census measures describe residents and households. They cannot tell us which individuals voted or changed their minds.</p>
+<details open><summary>What the numbers mean</summary>
+<p>The adjusted difference multiplies the estimated slope by your selected Census difference, holding the listed controls fixed. A comparison may extend beyond the observed range in similar towns. The range after omitting counties measures sensitivity to geography. It is not a confidence interval.</p>
+<p>To split the Markey swing, change the two candidate counts one at a time and average the two possible orders. The components add to the change in share before rounding. This arithmetic cannot identify voter switching. See the <a href="markey_groups.csv">county breakdown</a> and <a href="markey_gradients.csv">district-adjusted education estimates</a>.</p>
+<p>Weighted Pearson correlations run from −1 to +1. Positive values mean the two measures tend to rise together. The main weight is the denominator of each electoral rate. Changes use the geometric mean of both denominators. The equal-town check gives Boston and Gosnold identical weight.</p>
+<p>Adjusted correlations compare the residuals from two weighted linear regressions on the controls listed above. The prediction check trains on 13 counties and evaluates the remaining county, repeating for all 14. Gain is the percent reduction in pooled weighted root mean squared error from adding the selected characteristic. A negative value means larger errors. The tests reuse the same elections across many comparisons. Treat the rankings as exploratory leads.</p>
+</details>
+<details><summary>Years, estimates and denominators</summary>
+<p>For each election the map uses the latest of the 2000 Census and five-year American Community Survey windows ending in 2009, 2014, 2019 or 2024. College housing and vacancies use the decennial Census of that window’s decade. A change map compares the two windows at the endpoints. Several windows precede the votes by years. The most recent data describe 2020–24.</p>
+<p>Census margins of error are shown where available. Dollar changes compare town percentile ranks. Density uses log base two for the correlations and chart spacing. Tied municipal estimates share one color. The two maps have separate scales. Candidate shares use named votes. Ballot questions use literal Yes divided by Yes plus No. Blank rates use all ballots in the relevant contest. The November electorate and Democratic primary participants differ.</p>
+</details>
+</section>
+<footer>Sources include the U.S. Census Bureau, Massachusetts Elections Division, PD43+ and MassGIS. Local files include <a href="README.md">findings and specifications</a>, <a href="correlations.csv">all comparisons</a>, <a href="outcomes.csv">election definitions</a>, <a href="followups.csv">follow-up tests</a> and <a href="../index.html">the full study</a>.</footer>
+</main>
+<div id="tt" hidden></div>
+<script>
+const D=__PAYLOAD__
+
+const $=id=>document.getElementById(id), BA='pct_edu_ba_plus', entries=Object.entries
+const cases=[
+ ['Markey’s swing',BA,'markey_change','level','Markey gained the most ground in towns with lower college attainment. In Lawrence his share rose 43 points, even as he received 227 fewer votes.'],
+ ['Votes per 1,000',BA,'mrate_change','level','Markey’s share rose in 271 municipalities. In 258 of those places he received fewer votes per 1,000 registered voters. Fall River was one of the exceptions.'],
+ ['Primary turnout','pct_65plus','drate_sep_2026','level','Older towns tended to cast more Democratic primary ballots per 1,000 registered voters. That relationship grew stronger after accounting for education, density and past presidential votes.'],
+ ['Small lots','pct_renter_occ','yes_2026_7','level','Towns with more renters tended to favor allowing homes on smaller lots. Even among places with similar education, density and presidential voting, the association persisted.'],
+ ['Warren & cycling','pct_commute_bicycle','c136227_2','level','Warren did especially well in towns where cycling to work was common. Excluding the five highest cycling shares still leaves a sizable relationship. Many small towns have imprecise estimates.'],
+ ['Presidential shift',BA,'dem_2000_2024','level','The college map from 2000 already lines up closely with the next 24 years of change in presidential voting. Switch to the change in college attainment and the relationship is much weaker.'],
+ ['Aging towns','pct_65plus','drate_sep_2006_2026','delta','Towns that aged faster tended to see smaller declines or larger gains in Democratic primary participation. The Census and election windows overlap only partly.'],
+ ['November turnout','pct_poverty','turn_2026','level','Higher municipal poverty rates went with lower November turnout in all six elections from 2016 to 2026. The relationship survives comparisons within counties.']
+]
+const keys=Object.keys(D.results).sort((a,b)=>D.results[b].year-D.results[a].year||D.results[a].label.localeCompare(D.results[b].label))
+let x=BA,y='markey_change',mode='level',pin=D.names.indexOf('Lawrence'),X,Y,W,meta,stats,xlabel,ylabel,period,shown=8
+function fill(id,options,value){
+ const sel=$(id)
+ sel.replaceChildren(...options.map(([k,v])=>new Option(v,k)))
+ sel.value=value
+}
+function num(n,d=1){return n.toLocaleString('en-US',{maximumFractionDigits:d,minimumFractionDigits:d})}
+function signed(n,d=2){return (n>0?'+':'')+num(n,d)}
+function fmt(v,unit,short=false,change=false){
+ if(v===null||!Number.isFinite(v))return 'No estimate'
+ if(unit==='density')return num(2**v,0)+(short?'':' / mi²')
+ if(unit==='dollars')return '$'+(short?num(v/1000,v<10000?1:0)+'k':num(v,0))
+ const d=short?(Math.abs(v)>10?0:1):unit==='doublings'?2:1
+ const txt=change?signed(v,d):num(v,d)
+ return txt+({'%':'%','relative %':'%','points':short?'':' pp','per 1,000':short?'':' per 1,000','doublings':short?'':' doublings','ranks':short?'':' rank pts'}[unit]||'')
+}
+function xunit(){return D.money.includes(x)?(mode==='level'?'dollars':'ranks'):x==='log_density'?(mode==='level'?'density':'doublings'):mode==='level'?'%':'points'}
+const fx=(v,s=false)=>fmt(v,xunit(),s,mode==='delta'),fy=(v,s=false)=>fmt(v,meta.unit,s,meta.kind==='change'||meta.unit==='relative %')
+function dates(v,k){
+ if(D.dec.includes(k))return 'Census '+(Math.floor(v/10)*10)
+ return +v===2000?'Census 2000':(v-4)+'–'+String(v).slice(2)+' ACS'
+}
+function rec(key,feature){
+ const row=D.stats[key+'_'+mode]?.[feature]
+ return row?Object.fromEntries(D.fields.map((k,i)=>[k,row[i]])):null
+}
+function denominator(k){
+ const g=D.results[k].group
+ if(k.startsWith('rep_'))return 'Democratic comparison votes'
+ if(k.startsWith('dmix_'))return 'D + R primary ballots'
+ if(k.startsWith('no_pref_')||g==='Primary blanks')return 'Democratic ballots'
+ if(g==='Democratic candidates')return 'named-candidate votes'
+ if(g==='Ballot questions · Yes')return 'Yes + No votes'
+ if(g==='General elections')return 'D + R votes'
+ if(g==='Ballot questions · blank'||(g==='November turnout'&&!k.startsWith('turn_')))return 'ballots cast'
+ return 'registered voters'
+}
+function choose(a,b,m='level'){
+ x=a;y=b;meta=D.results[y]
+ mode=m==='delta'&&meta.delta?'delta':'level'
+ if(!rec(y,x))mode='level'
+ period=mode==='delta'?meta.delta:meta.vintage
+ X=D.frames[period][x];Y=D.values[y];W=D.weights[y];stats=rec(y,x)
+ xlabel=D.features[x]+(mode==='delta'?' · change':'')
+ ylabel=meta.label+(meta.group.endsWith('Yes')?' · Yes':meta.group.endsWith('blank')?' · blank':'')
+ fill('group',[...new Set(keys.map(k=>D.results[k].group))].sort().map(g=>[g,g]),meta.group)
+ fill('y',keys.filter(k=>D.results[k].group===meta.group).map(k=>[k,D.results[k].label]),y)
+ fill('mode',[['level','Census level'],...(meta.delta?[['delta','Change over time']]:[])],mode)
+ $('mode').disabled=!meta.delta
+ fill('x',entries(D.features).filter(([k])=>rec(y,k)),x)
+ $('xinfo').textContent=String(period).split('-').map(v=>dates(v,x)).join(' → ')+' · '+xlabel+(mode==='delta'?' ('+({points:'pp',ranks:'rank points',doublings:'doublings'}[xunit()])+')':'')
+ $('yinfo').textContent=ylabel+(meta.unit==='points'?' · change in pp':'')
+ const featured=cases.findIndex(c=>c[1]===x&&c[2]===y&&c[3]===mode)
+ $('examples').querySelectorAll('button').forEach((btn,i)=>btn.setAttribute('aria-pressed',i===featured))
+ $('insight').textContent=featured>=0?cases[featured][4]:xlabel+' and '+ylabel+' have a weighted correlation of '+signed(stats.r)+'. After adjustment it is '+signed(stats.partial_r)+'.'
+ map('x',X,fx,mode==='delta');map('y',Y,fy,meta.kind==='change'||meta.unit==='relative %')
+ scatter();readout(pin);nearby();metrics();shown=8;rank();trend();saveState()
+}
+function map(side,values,format,change){
+ const ordered=values.filter(Number.isFinite).sort((a,b)=>a-b)
+ const diverge=change&&ordered[0]<0&&ordered.at(-1)>0
+ const palette=diverge?['#324f87','#809ccb','#e1e1d6','#e29a61','#ac411a']:side==='x'?['#def0e8','#9cd2c4','#52aa9e','#167976','#004344']:['#f9e5d5','#f8c298','#e99157','#c45b29','#813119']
+ let cuts
+ if(diverge){
+  const neg=ordered.filter(v=>v<0),pos=ordered.filter(v=>v>0)
+  cuts=[neg[Math.floor(neg.length*.35)],neg[Math.floor(neg.length*.75)],0,pos[Math.floor(pos.length*.5)]]
+ }else{
+  const unique=[...new Set(ordered)]
+  cuts=[.2,.4,.6,.8].map(p=>unique[Math.floor(p*(unique.length-1))])
+ }
+ const svg=$('map'+side)
+ svg.setAttribute('viewBox','0 0 1000 '+D.h)
+ svg.setAttribute('aria-label',side==='x'?xlabel:ylabel)
+ svg.innerHTML=D.shape.map(({d},i)=>{
+  const v=values[i],color=v===null?'#b6b8bd':palette[cuts.filter(c=>c<v).length]
+  return '<path data-i="'+i+'" d="'+d+'" fill="'+color+'" stroke="#fff" stroke-width="1.05"/>'
+ }).join('')+'<g class="pin"><path fill="none" stroke="#142f3c" stroke-width="2.8"/><circle r="7" fill="#172c38" stroke="white" stroke-width="3"/></g>'
+ const labels=cuts.map(v=>format(v,true))
+ if(new Set(labels).size<4)cuts.forEach((v,i)=>{labels[i]=num(v,2)})
+ $('legend'+side).innerHTML=palette.map((c,i)=>'<span style="border-color:'+c+'">'+(i===4?'&gt; '+labels[3]:'≤ '+labels[i])+'</span>').join('')
+}
+function scatter(){
+ const indices=X.map((v,i)=>i).filter(i=>X[i]!==null&&Y[i]!==null)
+ const extent=arr=>[Math.min(...indices.map(i=>arr[i])),Math.max(...indices.map(i=>arr[i]))]
+ const [x0,x1]=extent(X),[y0,y1]=extent(Y),wmax=Math.max(...W)
+ const sx=v=>70+438*(v-x0)/(x1-x0),sy=v=>286-258*(v-y0)/(y1-y0)
+ const avg=arr=>indices.reduce((s,i)=>s+W[i]*arr[i],0)/indices.reduce((s,i)=>s+W[i],0)
+ const mx=avg(X),my=avg(Y)
+ const b=indices.reduce((s,i)=>s+W[i]*(X[i]-mx)*(Y[i]-my),0)/indices.reduce((s,i)=>s+W[i]*(X[i]-mx)**2,0)
+ let g='<defs><clipPath id="bounds"><rect x="70" y="28" width="438" height="258"/></clipPath></defs>'
+ for(let j=0;j<=4;j++){
+  const yy=y0+j*(y1-y0)/4,xx=x0+j*(x1-x0)/4
+  g+='<path stroke="#d8e0df" d="M70 '+sy(yy)+'H508 M'+sx(xx)+' 28V286"/><text x="61" y="'+(4+sy(yy))+'" text-anchor="end">'+fy(yy,true)+'</text><text x="'+sx(xx)+'" y="309" text-anchor="middle">'+fx(xx,true)+'</text>'
+ }
+ g+='<path clip-path="url(#bounds)" stroke="#ad4b28" stroke-width="2.4" d="M70 '+sy(my+b*(x0-mx))+'L508 '+sy(my+b*(x1-mx))+'"/>'
+ for(const i of indices.sort((a,b)=>W[b]-W[a])){
+  g+='<circle data-i="'+i+'" cx="'+sx(X[i])+'" cy="'+sy(Y[i])+'" r="'+(2.8+9*Math.sqrt(W[i]/wmax))+'" fill="#006a68" fill-opacity=".45" stroke="#fff" stroke-width=".55"/>'
+ }
+ $('scatter').innerHTML=g+'<circle class="pin" r="7" fill="#183345" stroke="white" stroke-width="2"/>'
+ $('vertical').textContent='↑ '+ylabel
+ $('xycaption').textContent=xlabel+' →'
+ $('scatternote').textContent='Larger dots have more weight. The line is the unadjusted weighted fit.'+(x==='log_density'?' Density uses a log₂ scale.':'')
+}
+function readout(i){
+ const [a,b]=D.shape[i].p
+ for(const id of ['mapx','mapy']){
+  const mark=$(id).querySelector('.pin')
+  mark.firstChild.setAttribute('d',D.shape[i].d)
+  mark.lastChild.setAttribute('transform','translate('+a+' '+b+')')
+ }
+ const circle=$('scatter').querySelector('[data-i="'+i+'"]'),ring=$('scatter').querySelector('.pin')
+ ring.style.display=circle?'':'none'
+ if(circle)ring.setAttribute('transform','translate('+circle.getAttribute('cx')+' '+circle.getAttribute('cy')+')')
+ $('town').value=i
+ $('xname').textContent=xlabel;$('yname').textContent=ylabel
+ $('xvalue').textContent=fx(X[i]);$('yvalue').textContent=fy(Y[i])
+ const moe=D.moe[period]?.[x]?.[i]
+ $('xmargin').textContent=mode==='delta'?[...period.split('-')].map(v=>fmt(D.frames[v][x][i],D.money.includes(x)?'dollars':x==='log_density'?'density':'%')).join(' → '):moe!=null&&X[i]!=null?'ACS margin ±'+fmt(moe,D.money.includes(x)?'dollars':'points'):dates(period,x)
+ $('ybase').textContent=meta.kind==='change'?[meta.before,meta.after].map(k=>fmt(D.values[k][i],D.results[k].unit)).join(' → '):num(W[i],0)+' '+denominator(y)
+ $('mcounts').hidden=y!=='markey_change'
+ if(y==='markey_change')$('mcounts').textContent='Of the '+signed(Y[i])+' point swing, Markey’s vote count contributed '+signed(D.marks.m_count_pp[i])+' points and the opponent’s count contributed '+signed(D.marks.opponent_count_pp[i])+' points.'
+ $('detail').textContent=(y==='markey_change'||y==='mrate_change')?D.names[i]+' · Markey received '+num(D.marks.m2020[i],0)+' votes in 2020 and '+num(D.marks.m2026[i],0)+' in 2026. Kennedy received '+num(D.marks.opponent2020[i],0)+' votes in 2020 and Moulton received '+num(D.marks.opponent2026[i],0)+' in 2026.':y.startsWith('rep_')?'Relative weight compares the town’s share of statewide Democratic primary ballots with its share of statewide Democratic votes in the comparison election. Zero means equal shares.':''
+}
+
+function magnitude(){
+ const step=Number($('increment').value),s=stats
+ const unit=meta.unit==='per 1,000'?' per 1,000 registered':meta.unit==='relative %'?' relative percentage points':' percentage points'
+ const coef=s.slope*step
+ const digits=Math.abs(coef)<.01?4:2
+ $('difference').textContent=signed(coef,digits)+unit
+ $('magsub').textContent='Adjusted difference in '+ylabel+'. Leaving out each county in turn gives '+signed(s.slope_min*step,digits)+' to '+signed(s.slope_max*step,digits)+'. Held-out prediction error (RMSE) changes from '+num(s.base_rmse,2)+' to '+num(s.rmse,2)+unit+'.'
+}
+$('increment').onchange=magnitude
+function metrics(){
+ const s=stats,controls=[],change=mode==='delta'
+ const u=xunit(),money=u==='dollars',log=x==='log_density'
+ const steps=money?[1000,10000,50000,100000]:log?[.5,1,2]:[1,5,10]
+ const defaultStep=money?(x==='med_home_value'?100000:10000):log?1:x===BA||x==='pct_renter_occ'?10:x==='pct_65plus'||x==='pct_poverty'?5:1
+ const stepLabel=n=>money?'+$'+num(n,0):log?(change?'+'+n+' log₂ units':num(2**n,n===.5?2:0)+'× density'):'+'+n+(u==='ranks'?' percentile ranks':n===1?' percentage point':' percentage points')
+ fill('increment',steps.map(n=>[n,stepLabel(n)]),defaultStep)
+ $('incLabel').textContent='Difference in '+xlabel
+ magnitude()
+ if(x!==BA||change)controls.push('college attainment')
+ if(x!=='log_density'||change)controls.push('log density')
+ const prior=Math.floor((meta.base-1)/4)*4
+ if(prior>=2000)controls.push('the '+prior+' Democratic presidential vote share')
+ if(change){
+  if(x!==BA&&x!=='log_density')controls.push('the Census characteristic')
+  controls.push('the election measure')
+ }
+ $('metrics').innerHTML=[['Weighted r',signed(s.r)],['Equal-town r',signed(s.town_r)],['Adjusted r',signed(s.partial_r)],['County test · error reduction',signed(s.improvement,1)+'%']].map(([k,v])=>'<div><small>'+k+'</small><b>'+v+'</b></div>').join('')
+ $('controls').textContent=s.n+' towns · Weights use '+(meta.kind==='change'?'the geometric mean of both years’ ':'')+denominator(meta.before||y)+'. Adjustment includes '+(change?'starting values for ':'')+new Intl.ListFormat('en').format(controls)+'. The adjusted correlation across '+s.edges+' shared borders is '+signed(s.neighbor_r)+'. Adding this measure reduced prediction error in '+s.counties_better+' of 14 held-out counties.'
+ $('checks').textContent='Adjusted r was '+signed(s.without_boston_r)+' without Boston and '+signed(s.county_r)+' with a separate intercept for each county. Leaving out one county at a time gave adjusted correlations from '+signed(s.loo_min)+' to '+signed(s.loo_max)+'.'+(change?'':' Substituting the 2000 Census gave a raw correlation of '+signed(s.fixed_2000_r)+'.')+(s.precision_n!=null&&s.precision_n<s.n?' After omitting unusually large margins of error, the weighted raw correlation was '+signed(s.precision_r)+' across '+s.precision_n+' towns.':'')
+}
+function rank(){
+ const byX=$('direction').value==='x',sort=$('sort').value
+ const rows=(byX?Object.keys(D.features):keys).map(k=>[k,byX?rec(y,k):rec(k,x)]).filter(z=>z[1])
+ const score=s=>sort==='improvement'?s[sort]:Math.abs(s[sort])
+ rows.sort((a,b)=>score(b[1])-score(a[1]))
+ $('rankdesc').textContent='Holding '+(byX?ylabel:xlabel)+' fixed. '+(sort==='improvement'?'Larger gains indicate lower held-out error.':'Ranked by absolute correlation.')+' Controls vary when education or density is tested.'
+ $('rankhead').textContent=byX?'Census measure':'Election measure'
+ $('stathead').textContent=sort==='neighbor_r'?'Local r':'Adj. r'
+ const body=$('ranks');body.replaceChildren()
+ for(const [k,s] of rows.slice(0,shown)){
+  const tr=body.insertRow(),btn=document.createElement('button')
+  if((byX?x:y)===k)tr.className='current'
+  btn.textContent=byX?D.features[k]:D.results[k].label+(D.results[k].group.endsWith('blank')?' · blank':D.results[k].group.endsWith('Yes')?' · Yes':'')
+  btn.onclick=()=>{choose(byX?k:x,byX?y:k,mode);$('compare').scrollIntoView()}
+  tr.insertCell().append(btn)
+  for(const v of [signed(s.r),signed(sort==='neighbor_r'?s.neighbor_r:s.partial_r),signed(s.improvement,1)+'%'])tr.insertCell().textContent=v
+ }
+ $('more').textContent=shown>=rows.length?'Show fewer':'Show more'
+ $('more').onclick=()=>{shown=shown>=rows.length?8:shown+20;rank()}
+}
+function trend(){
+ const list=keys.filter(k=>D.results[k].series===meta.series&&D.trends[k]).reverse()
+ $('trendwrap').hidden=list.length<2
+ $('trend').replaceChildren()
+ if(list.length<2)return
+ $('trendnote').textContent='Correlations with '+D.features[x]+' in 2000, using 2000 adult population weights in every year. The same towns and weights help separate changing electoral geography from demographic change. Select a year to see its original map and weights.'
+ for(const k of list){
+  const b=document.createElement('button'),v=D.trends[k][x]
+  b.innerHTML=D.results[k].year+'<b>'+signed(v)+'</b>'
+  b.title=D.results[k].label;b.setAttribute('aria-pressed',k===y)
+  b.style.borderBottom='4px solid '+(v>0?'#13887d':'#ca6838')
+  b.onclick=()=>{choose(x,k);$('compare').scrollIntoView()}
+  $('trend').append(b)
+ }
+}
+function saveState(){
+ const hash=new URLSearchParams({x,y,mode,town:D.names[pin]}).toString()
+ try{history.replaceState(null,'','#'+hash)}catch{}
+}
+function nearby(){
+ const neighbors=D.edges.filter(pair=>pair.includes(pin)).map(pair=>pair.find(k=>k!==pin))
+ neighbors.sort((a,b)=>D.names[a].localeCompare(D.names[b]))
+ $('neartitle').textContent='Compare '+D.names[pin]+' with neighboring towns'
+ $('nearnote').textContent=neighbors.length?'These municipalities share at least 100 meters of mapped boundary with '+D.names[pin]+'. Select any name to move to that town.':'No other town shares 100 meters of mapped boundary with '+D.names[pin]+'.'
+ const body=$('near');body.replaceChildren()
+ for(const i of [pin,...neighbors]){
+  const tr=body.insertRow(),btn=document.createElement('button')
+  if(i===pin)tr.className='current'
+  btn.className='link';btn.textContent=D.names[i];btn.onclick=()=>select(i)
+  tr.insertCell().append(btn);tr.insertCell().textContent=fx(X[i]);tr.insertCell().textContent=fy(Y[i])
+ }
+}
+function select(i){
+ pin=i;readout(i);nearby();saveState()
+}
+for(const id of ['mapx','mapy','scatter']){
+ const el=$(id),tt=$('tt')
+ el.addEventListener('pointermove',e=>{
+  const v=e.target.dataset.i
+  if(v===undefined||e.pointerType==='touch'){tt.hidden=true;readout(pin);return}
+  const i=Number(v)
+  readout(i);tt.hidden=false
+  tt.innerHTML='<b>'+D.names[i]+' · '+D.counties[i]+'</b>'+xlabel+' &nbsp; '+fx(X[i])+'<br>'+ylabel+' &nbsp; '+fy(Y[i])
+  tt.style.left=Math.max(5,Math.min(e.clientX+12,innerWidth-tt.offsetWidth-8))+'px'
+  tt.style.top=Math.max(5,Math.min(e.clientY+15,innerHeight-tt.offsetHeight-8))+'px'
+ })
+ el.onpointerleave=()=>{tt.hidden=true;readout(pin)}
+ el.onclick=e=>{if(e.target.dataset.i!==undefined){select(Number(e.target.dataset.i));tt.hidden=true}}
+}
+$('download').onclick=()=>{
+ const rows=[['town_id','municipality','county',x+' ('+period+')',y,'weight','census_unit','election_unit']]
+ D.names.forEach((name,i)=>rows.push([i+1,name,D.counties[i],X[i],Y[i],W[i],xunit()==='density'?'log2 people per square mile':xunit(),meta.unit]))
+ const csv=rows.map(row=>row.map(v=>'"'+String(v??'').replaceAll('"','""')+'"').join(',')).join('\r\n')
+ const a=document.createElement('a')
+ a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}))
+ a.download=x+'_'+period+'_'+y+'.csv'
+ a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)
+}
+for(const [title,a,b,m] of cases){
+ const btn=document.createElement('button');btn.textContent=title;btn.onclick=()=>choose(a,b,m)
+ $('examples').append(btn)
+}
+$('group').onchange=e=>choose(x,keys.find(k=>D.results[k].group===e.target.value))
+$('y').onchange=e=>choose(x,e.target.value,mode)
+$('x').onchange=e=>choose(e.target.value,y,mode)
+$('mode').onchange=e=>choose(x,y,e.target.value)
+$('town').onchange=e=>select(+e.target.value)
+$('sort').onchange=$('direction').onchange=()=>{shown=8;rank()}
+const params=new URLSearchParams(location.hash.slice(1))
+if(D.names.includes(params.get('town')))pin=D.names.indexOf(params.get('town'))
+fill('town',D.names.map((n,i)=>[i,n+' · '+D.counties[i]]).sort((a,b)=>a[1].localeCompare(b[1])),pin)
+choose(Object.hasOwn(D.features,params.get('x'))?params.get('x'):x,keys.includes(params.get('y'))?params.get('y'):y,params.get('mode'))
+</script>
+</body>
+</html>

@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Where Markey gained · Massachusetts Democratic primaries</title>
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}body{background:#faf9f4;color:#142f38;font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums;margin:0}
+main{max-width:1100px;margin:auto;padding:35px 30px 55px}header{border-top:3px solid #142f38;padding:22px 0 8px}h1,h2,h3{line-height:1.1;font:normal 38px/1.1 Georgia,serif;margin:9px 0 16px;letter-spacing:-.03em}
+h1{font-size:clamp(36px,5vw,58px)}h3{font-size:28px}p{max-width:825px;margin:12px 0}.lead{font:21px/1.43 Georgia,serif}
+a{color:#00696c;text-underline-offset:3px}.eyebrow,label{font-weight:650;color:#00696c;text-transform:uppercase;font-size:12px;letter-spacing:.09em}
+section{padding-top:24px;margin-top:23px;border-top:1px solid #b7c5c0}
+.box{padding:18px 21px;border:1px solid #d2d8cd;background:#fffefb;border-radius:6px;margin:20px 0}
+.ctrl{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:14px}select{margin-top:5px;width:100%;min-height:40px;padding:8px 9px;background:#fffefb;color:#142f38;border:1px solid #96aba9;border-radius:4px;font-size:15px}button{border:1px solid #96aba9;background:transparent;color:#153d46;border-radius:5px;font-size:14px;padding:7px 11px;cursor:pointer}
+select:focus-visible,button:focus-visible{outline:solid 3px #e5b376}button:hover{background:#e5efeb}.plots{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:22px}.plots>div,.ctrl>*{min-width:0}
+.plotTitle{font-weight:650;font-size:16px}.sub{color:#4b636a;font-size:14px}.legend{display:flex;align-items:center;flex-wrap:wrap;gap:14px;margin-top:16px;font-size:13px}.legend span:before{content:"";display:inline-block;width:10px;height:10px;margin-right:5px;border-radius:50%;background:var(--color)}
+svg{width:100%;display:block}svg text{font:12px -apple-system,BlinkMacSystemFont,sans-serif;fill:#425e66}svg circle{cursor:pointer}
+#suggest{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:18px}#readout{border-top:1px solid #d2d8cd;padding:18px 0 0}
+.kicker{font-size:14px;color:#00696c;font-weight:600;margin-bottom:4px}.values{display:grid;grid-template-columns:1fr 1fr;column-gap:28px}.values>div{min-width:0}
+.pair{display:flex;justify-content:space-between;align-items:baseline;gap:10px;border-bottom:1px solid #e7e6de;font-size:14px;padding:6px 0}.pair span+span{font-weight:600}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:10px 0}td,th{padding:10px 6px;text-align:right;border-bottom:1px solid #d7ddd7}td:first-child,th:first-child{text-align:left;padding-left:0}th{font-weight:500;color:#4b636a;font-size:13px}
+.scroll{overflow:auto}.positive{color:#00696c;font-weight:600}.negative{color:#a43f1a;font-weight:600}.rule{border-left:3px solid #00696c;padding-left:15px;font:19px/1.5 Georgia,serif;margin:20px 0}
+summary{cursor:pointer;margin:16px 0;color:#00696c;font-weight:600}footer{margin:30px 0 0;padding-top:20px;border-top:1px solid #d7ddd7}
+@media(max-width:750px){main{padding:22px 15px}.ctrl,.plots,.values{grid-template-columns:1fr}.box{padding:14px}.values{row-gap:13px}select{font-size:16px}td,th{padding:7px 4px}table{font-size:14px}.lead{font-size:19px}}
+</style>
+<main>
+<header><div class="eyebrow">Massachusetts · 351 municipalities · 2000–2026</div>
+<h1>Where Markey gained</h1>
+<p class="lead">New Bedford and Marblehead voted much alike on a combined measure of policy preferences. Separate labor and redistribution from civil rights and the towns look very different. In 2026, Markey gained 38 points in New Bedford and lost 24 in Marblehead.</p>
+<p>The two measures help explain the electoral map. Much of the same information is already present in a town’s college attainment and population density.</p></header>
+<div class="box">
+<div class="ctrl">
+<label>Ballot questions<select id="bank"><option value="modern">Six measures, 2014–24</option><option value="through_2018">Only measures before 2020</option></select></label>
+<label>Geography<select id="place"><option>Statewide</option><option>Three counties</option><option>Essex</option><option>Plymouth</option><option>Bristol</option></select></label>
+<label>Town<select id="city"></select></label>
+</div>
+<div class="legend"><span style="--color:#934e20">Essex</span><span style="--color:#006b70">Plymouth</span><span style="--color:#764f97">Bristol</span><span style="--color:#92a2a6">Other counties</span></div>
+<div class="plots">
+<div><div class="plotTitle">Combined policy score</div><div class="sub">Less support ⟶ More support on both</div><div id="common"></div></div>
+<div><div class="plotTitle">Economic minus civil-rights score</div><div class="sub">Civil rights stronger ⟶ Economic support stronger</div><div id="contrast"></div></div>
+</div>
+<p class="sub">Both vertical axes show the change in Markey’s two-candidate share, in percentage points. Scores use statewide standard deviations. The correlations weight towns by adult population in 2000. Select a point or choose a town above.</p>
+<div id="suggest"></div>
+<div id="readout" aria-live="polite"></div>
+<p class="sub" id="predNote"></p>
+</div>
+<section>
+<div class="eyebrow">Vote shares by policy profile</div>
+<h2>Who backed the same candidate twice?</h2>
+<p>We grouped municipalities by whether they scored above or below the statewide average on each measure. The groups come entirely from ballot questions. Each result pools named-candidate votes within that group.</p>
+<div class="scroll"><table><thead><tr><th>Economic / Civil rights</th><th>Towns</th><th>Markey<br>2020</th><th>Markey<br>2026</th><th>Change</th><th>Sanders<br>2020</th><th>Warren<br>2020</th></tr></thead><tbody id="profiles"></tbody></table></div>
+<p class="sub" id="caption"></p>
+</section>
+<section>
+<div class="eyebrow">Model comparison · statewide</div>
+<h2>How much does a second score help?</h2>
+<p>For each primary, fit the model in 13 counties, predict the remaining county and repeat for all 14. Compare the errors for one combined score and two separate scores. Lower error is better. The town selection above does not change these statewide tests.</p>
+<div class="scroll"><table><thead><tr><th>Test</th><th>One score</th><th>Two scores</th><th>Improvement</th></tr></thead><tbody id="models"></tbody></table></div>
+<p class="sub">Errors are measured in percentage points. For the first three rows, average the root mean squared error across contests. For the last four, score the change in Markey’s share directly. Local controls include education, income, density, manufacturing, earlier Democratic voting and prior House districts.</p>
+<p class="rule">Using only pre-2020 questions, two scores reduced the error in Markey’s swing by 42%. With local controls, that advantage disappeared.</p>
+<details><summary>All 27 regular primaries, using the six modern measures</summary>
+<div class="scroll"><table><thead><tr><th>Contest</th><th>One</th><th>Two</th><th>Improvement</th></tr></thead><tbody id="races"></tbody></table></div>
+<p class="sub">The comparison across 27 contests is retrospective. Only the earlier-question test uses exclusively ballot measures from years before each contest. County validation still uses other towns’ results from the same primary.</p>
+</details>
+</section>
+<footer class="sub">Source · Massachusetts ElectionStats and Census. Policy measures refer to general-election voters. The returns cannot tell us which individuals changed their vote or the reasons for their choice. <a href="README.md">Methods and results</a> · <a href="validation.csv">Model estimates</a> · <a href="town_scores.csv">Town scores</a></footer>
+</main>
+<script>
+const data=__PAYLOAD__;
+const byId=k=>document.getElementById(k),fmt=(x,n=1)=>x.toFixed(n),pc=x=>fmt(x)+'%',signed=x=>(x>0?'+':'')+fmt(x);
+const color={Essex:'#934e20',Plymouth:'#006b70',Bristol:'#764f97'};
+const bank=()=>byId('bank').value,place=()=>byId('place').value;
+const blocks={modern:[[[20144,'Earned sick time'],[20221,'Millionaires’ surtax'],[20243,'Rideshare unions'],[20245,'Tipped minimum wage']],[[20183,'Gender identity protections'],[20224,'Driver’s license eligibility']]],through_2018:[[[20063,'Family child care bargaining'],[20144,'Earned sick time']],[[20002,'Keep voting rights during incarceration'],[20022,'Retain bilingual instruction'],[20183,'Gender identity protections']]]};
+const towns=()=>data.towns.filter(t=>place()==='Statewide'||t.county_name===place()||(place()==='Three counties'&&color[t.county_name]));
+const current=()=>data.towns.find(t=>t.town_name===byId('city').value);
+const cells=arr=>'<tr>'+arr.map(v=>'<td>'+v+'</td>').join('')+'</tr>';
+const row=(a,b)=>'<div class="pair"><span>'+a+'</span><span>'+b+'</span></div>';
+const pick=name=>{byId('city').value=name;update()};
+function populate(){
+ let old=byId('city').value, options=towns().map(t=>t.town_name).sort();
+ byId('city').replaceChildren(...options.map(n=>new Option(n,n)));
+ if(options.includes(old))byId('city').value=old;
+ else byId('city').value=({Essex:'Marblehead',Plymouth:'Brockton'})[place()]||'New Bedford';
+ update()
+}
+function draw(k,sel,list){
+ let root=byId(k),w=root.clientWidth,h=300,score=bank()+'_'+k;
+ const dmin=k==='common'?-2:bank()==='modern'?-3:-5,dmax=k==='common'?3:4;
+ const X=x=>42+(w-62)*(x-dmin)/(dmax-dmin),Y=y=>39+205*(45-y)/70;
+ const avg=f=>list.reduce((a,t)=>a+f(t)*t.adults,0)/list.reduce((a,t)=>a+t.adults,0);
+ const mx=avg(t=>t[score]),my=avg(t=>t.swing);
+ const cor=avg(t=>(t[score]-mx)*(t.swing-my))/Math.sqrt(avg(t=>(t[score]-mx)**2)*avg(t=>(t.swing-my)**2));
+ let s='<svg viewBox="0 0 '+w+' '+h+'" role="img" aria-label="Markey swing and '+k+' score, correlation '+fmt(cor,2)+'">';
+ s+='<text x="4" y="19">Markey change (points)</text><text x="'+(w-8)+'" y="19" text-anchor="end">r = '+fmt(cor,2)+'</text>';
+ for(let y=-20;y<=40;y+=10)s+='<path d="M40 '+Y(y)+'H'+(w-10)+'" stroke="'+(y===0?'#849399':'#e4e5df')+'"/><text text-anchor="end" x="33" y="'+(Y(y)+4)+'">'+(y>0?'+':'')+y+'</text>';
+ s+='<path d="M'+X(0)+' 38 V245" stroke="#91a7a6" stroke-dasharray="3 4"/>';
+ for(let x=dmin;x<=dmax;x++)if(w>=335||x%2===0||k==='common')s+='<text x="'+X(x)+'" y="261" text-anchor="middle">'+x+'</text>';
+ const ordered=list.slice().sort((a,b)=>Number(!!color[a.county_name])-Number(!!color[b.county_name]));
+ for(let t of ordered.concat([sel])){
+ let chosen=t===sel;
+ s+='<circle data-id="'+t.town_id+'" cx="'+X(t[score])+'" cy="'+Y(t.swing)+'" r="'+(chosen?6:color[t.county_name]?4.2:3.3)+'" fill="'+(color[t.county_name]||'#91a3a7')+'" stroke="'+(chosen?'#142f38':'#fffefb')+'" stroke-width="'+(chosen?2:0.5)+'" opacity="'+(chosen?1:color[t.county_name]?.9:.58)+'"><title>'+t.town_name+' · '+fmt(t[score],2)+' · '+signed(t.swing)+' points</title></circle>'
+ }
+ s+='<text x="'+(w/2)+'" y="287" text-anchor="middle">'+sel.town_name+' · '+fmt(sel[score],2)+' SD</text></svg>';
+ root.innerHTML=s;
+ root.onclick=e=>{if(e.target.dataset.id)pick(data.towns.find(t=>t.town_id==e.target.dataset.id).town_name)}
+}
+function update(){
+ let sel=current(),list=towns(),k=bank();
+ draw('common',sel,list);draw('contrast',sel,list);
+ const buttons=['Marblehead','New Bedford','Brockton','Hingham','Lawrence','Fall River','Cambridge'].filter(n=>list.some(t=>t.town_name===n));
+ byId('suggest').replaceChildren(...buttons.map(n=>{let b=document.createElement('button');b.textContent=n;b.onclick=()=>pick(n);return b}));
+ const groups=blocks[k].map((items,i)=>'<div><div class="kicker">'+(i?'Civil rights':'Labor and redistribution')+'</div>'+items.map(([id,n])=>row(String(id).slice(0,4)+' · '+n,pc(sel[id]))).join('')+'</div>');
+ byId('readout').innerHTML='<h3>'+sel.town_name+' · '+signed(sel.swing)+' points</h3><p>Markey took <b>'+pc(sel.markey20)+'</b> against Kennedy in 2020 and <b>'+pc(sel.markey26)+'</b> against Moulton in 2026.</p><div class="values">'+groups.join('')+'</div>';
+ byId('predNote').textContent='Without using any primary returns from '+sel.county_name+' County, the combined score estimates a change of '+signed(sel[k+'_one'])+' points here. The two scores estimate '+signed(sel[k+'_two'])+' points.';
+ byId('profiles').innerHTML=data.profiles.filter(g=>g.spec===k&&g.area===place()).map(g=>cells([g.economic+' / '+g.civil,g.towns,pc(g.Markey2020),pc(g.Markey2026),signed(g.change),pc(g.Sanders2020),pc(g.Warren2020)])).join('');
+ byId('caption').textContent=place()+' · '+list.length+' municipalities. Only populated groups are shown. The 2020 presidential primary is a separate election from the Senate primary.';
+}
+const summary=(name,rs)=>{
+ let mean=f=>rs.reduce((s,r)=>s+r[f],0)/rs.length,a=mean('one'),b=mean('two');
+ return cells([name,fmt(a,2),fmt(b,2),'<span class="'+(a>b?'positive':'negative')+'">'+signed(100*(1-b/a))+'%</span>'])
+};
+const regular=k=>data.races.filter(r=>r.spec===k&&r.regular);
+const swing=k=>data.races.filter(r=>r.spec===k&&r.eid===202026);
+byId('models').innerHTML=[['27 primaries, modern questions',regular('modern')],['Same, plus education and density',regular('modern_education')],['11 primaries, strictly earlier questions',regular('strictly_prior')],['Markey swing, modern questions',swing('modern')],['Same, plus local controls',swing('modern_full')],['Markey swing, pre-2020 questions',swing('through_2018')],['Same, plus local controls',swing('through_2018_full')]].map(([s,r])=>summary(s,r)).join('');
+byId('races').innerHTML=regular('modern').sort((a,b)=>a.date.localeCompare(b.date)).map(r=>summary(r.date.slice(0,4)+' · '+r.office,[r])).join('');
+byId('bank').onchange=update;byId('place').onchange=populate;byId('city').onchange=update;
+populate();window.addEventListener('resize',update);
+</script></html>

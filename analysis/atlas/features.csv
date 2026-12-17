@@ -1,0 +1,46 @@
+feature,label,unit
+pct_edu_ba_plus,Bachelor’s or higher · ages 25+,%
+pct_edu_grad,Graduate degree · ages 25+,%
+pct_edu_ba,Bachelor’s only · ages 25+,%
+pct_edu_some_college,Some college or associate degree · ages 25+,%
+pct_edu_hs,High school only · ages 25+,%
+pct_edu_lt_hs,Less than high school · ages 25+,%
+pct_renter_occ,Renter-occupied households,%
+med_home_value,Median owner-occupied home value,dollars
+med_hh_income,Median household income,dollars
+per_capita_income,Income per person,dollars
+pct_poverty,Poverty rate,%
+unemployment_rate,Unemployment rate,%
+pct_under18,Residents under 18,%
+pct_18_29,Residents aged 18–29,%
+pct_30_44,Residents aged 30–44,%
+pct_45_64,Residents aged 45–64,%
+pct_65plus,Residents aged 65+,%
+pct_foreign_born,Foreign-born residents,%
+pct_naturalized,Naturalized residents,%
+pct_noncitizen,Noncitizen residents,%
+pct_hisp,Hispanic or Latino residents,%
+pct_nh_asian,Asian residents · non-Hispanic,%
+pct_nh_black,Black residents · non-Hispanic,%
+pct_nh_white,White residents · non-Hispanic,%
+pct_commute_transit,Public transit to work,%
+pct_commute_walked,Walk to work,%
+pct_commute_bicycle,Cycle to work,%
+pct_commute_drove_alone,Drive alone to work,%
+pct_commute_wfh,Work from home,%
+pct_occ_service,Service occupations,%
+pct_occ_sales_office,Sales and office occupations,%
+pct_occ_prod_transp_moving,"Production, transport and moving jobs",%
+pct_ind_manufacturing,Manufacturing employment,%
+pct_ind_construction,Construction employment,%
+pct_ind_retail,Retail employment,%
+pct_ind_transp_util,"Transport, warehousing and utilities",%
+pct_ind_information,Information sector,%
+pct_ind_finance_re,"Finance, insurance and real estate",%
+pct_ind_prof_sci_mgmt_admin,Professional and business services,%
+pct_ind_educ_health_social,"Education, health and social services",%
+pct_ind_arts_ent_food,"Arts, recreation, lodging and food",%
+pct_ind_public_admin,Public administration,%
+pct_gq_college,College housing residents,%
+pct_vacant,Vacant housing units,%
+log_density,Population density,log2 people per sq mi

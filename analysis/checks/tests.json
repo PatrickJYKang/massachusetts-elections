@@ -22,5 +22,7 @@
   "survey crosstabs": true,
   "models fit": true,
   "report payload": true,
-  "fresh 2026 returns agree with snapshot": true
+  "fresh 2026 returns agree with snapshot": true,
+  "issue scores and 28 held-out error calculations": true,
+  "Census atlas joins, counts and held-out predictions": true
 }
